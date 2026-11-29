@@ -1901,6 +1901,20 @@
     "title": "De'Longhi Magnifica S Smart Bean to Cup Machine ECAM250.33.TB - Refurbished",
     "tracking_status": "active"
   },
+  "daily|uk|v1|145494450074|0": {
+    "article_slug": "best-food-processors-worth-buying-uk-2026-daily-2026-11-29",
+    "last_attempt_date": "2026-11-29",
+    "observations": [
+      {
+        "currency": "GBP",
+        "date": "2026-11-29",
+        "price": 69.99,
+        "ts": "2026-11-29T00:38:01.869686+00:00"
+      }
+    ],
+    "title": "Kenwood FDP65.860WH MultiPro Express 4 in 1 Food Processor Jug Blender & Chopper",
+    "tracking_status": "active"
+  },
   "daily|uk|v1|145494458996|0": {
     "article_slug": "best-blenders-worth-buying-uk",
     "last_attempt_date": "2026-11-25",
@@ -2426,6 +2440,20 @@
     ],
     "title": "16L Large Air Fryer Oven Oil‑Free Low‑Fat Healthy Roast Baking Kitchen Cooker",
     "tracking_status": "ended"
+  },
+  "daily|uk|v1|147522361351|0": {
+    "article_slug": "best-food-processors-worth-buying-uk-2026-daily-2026-11-29",
+    "last_attempt_date": "2026-11-29",
+    "observations": [
+      {
+        "currency": "GBP",
+        "date": "2026-11-29",
+        "price": 54.99,
+        "ts": "2026-11-29T00:38:01.869686+00:00"
+      }
+    ],
+    "title": "Kenwood FDP31.170GY Food MultiPro Compact Food Processor & Blender Slate Grey",
+    "tracking_status": "active"
   },
   "daily|uk|v1|147522383445|0": {
     "article_slug": "best-cordless-vacuums-worth-buying-uk-2026",
@@ -2979,7 +3007,7 @@
   },
   "daily|uk|v1|167955152520|0": {
     "article_slug": "best-value-garden-tool-sets-worth-buying-uk",
-    "last_attempt_date": "2026-11-15",
+    "last_attempt_date": "2026-11-29",
     "observations": [
       {
         "currency": "GBP",
@@ -3004,6 +3032,12 @@
         "date": "2026-11-15",
         "price": 30.41,
         "ts": "2026-11-15T02:31:59.442587+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-11-29",
+        "price": 33.44,
+        "ts": "2026-11-29T00:37:48.794383+00:00"
       }
     ],
     "title": "Draper Heritage 7-Piece Stainless Steel Garden Tool Set Ash Handles",
@@ -3237,7 +3271,7 @@
   },
   "daily|uk|v1|177799085415|0": {
     "article_slug": "best-beauty-sets-worth-buying-uk",
-    "last_attempt_date": "2026-11-15",
+    "last_attempt_date": "2026-11-29",
     "observations": [
       {
         "currency": "GBP",
@@ -3247,7 +3281,7 @@
       }
     ],
     "title": "Fyne Cosmetics Art Beauty  Self Care Bundle Gift Set 10 Item Glass Skin Sold Out",
-    "tracking_status": "active"
+    "tracking_status": "ended"
   },
   "daily|uk|v1|177918042521|477464839737": {
     "article_slug": "best-smartwatches-worth-buying-uk",
@@ -3277,7 +3311,7 @@
   },
   "daily|uk|v1|178019965133|0": {
     "article_slug": "best-beauty-sets-worth-buying-uk",
-    "last_attempt_date": "2026-11-15",
+    "last_attempt_date": "2026-11-29",
     "observations": [
       {
         "currency": "GBP",
@@ -3287,7 +3321,7 @@
       }
     ],
     "title": "Fyne Art Beauty Self Care Gift Set | RRP £90",
-    "tracking_status": "active"
+    "tracking_status": "ended"
   },
   "daily|uk|v1|178067114628|477557009146": {
     "article_slug": "best-loungewear-worth-buying-uk",
@@ -3707,7 +3741,7 @@
   },
   "daily|uk|v1|187636670092|0": {
     "article_slug": "best-security-cameras-worth-buying-uk",
-    "last_attempt_date": "2026-11-15",
+    "last_attempt_date": "2026-11-29",
     "observations": [
       {
         "currency": "GBP",
@@ -3732,6 +3766,12 @@
         "date": "2026-11-15",
         "price": 77.99,
         "ts": "2026-11-15T02:31:59.442587+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-11-29",
+        "price": 58.49,
+        "ts": "2026-11-29T00:37:48.794383+00:00"
       }
     ],
     "title": "Yale Smart Outdoor Camera FullHD CCTV Home Security Camera NoSubscription Refurb",
@@ -3987,7 +4027,7 @@
   },
   "daily|uk|v1|198218212453|0": {
     "article_slug": "best-security-cameras-worth-buying-uk",
-    "last_attempt_date": "2026-11-14",
+    "last_attempt_date": "2026-11-29",
     "observations": [
       {
         "currency": "GBP",
@@ -4024,6 +4064,12 @@
         "date": "2026-11-14",
         "price": 26.95,
         "ts": "2026-11-14T03:02:38.714000+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-11-29",
+        "price": 26.95,
+        "ts": "2026-11-29T00:37:48.794383+00:00"
       }
     ],
     "title": "8MP Wireless IP Camera WIFI Outdoor CCTV PTZ Smart Home Security Cam Audio 4K UK",
@@ -4031,7 +4077,7 @@
   },
   "daily|uk|v1|198251370445|497367675075": {
     "article_slug": "prime-big-deal-days-ssds-uk-2026",
-    "last_attempt_date": "2026-11-14",
+    "last_attempt_date": "2026-11-29",
     "observations": [
       {
         "currency": "GBP",
@@ -4068,6 +4114,12 @@
         "date": "2026-11-14",
         "price": 49.99,
         "ts": "2026-11-14T03:02:38.714000+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-11-29",
+        "price": 49.99,
+        "ts": "2026-11-29T00:37:48.794383+00:00"
       }
     ],
     "title": "Solid State Drive SSD 120GB 128GB 240GB 256GB 480GB 512GB SATA Laptop Lot 2.5\"",
@@ -4075,7 +4127,7 @@
   },
   "daily|uk|v1|198657030777|497606577093": {
     "article_slug": "best-security-cameras-worth-buying-uk",
-    "last_attempt_date": "2026-11-14",
+    "last_attempt_date": "2026-11-29",
     "observations": [
       {
         "currency": "GBP",
@@ -4121,7 +4173,7 @@
   },
   "daily|uk|v1|204626609859|0": {
     "article_slug": "best-storage-bins-worth-buying-uk-2026",
-    "last_attempt_date": "2026-11-14",
+    "last_attempt_date": "2026-11-29",
     "observations": [
       {
         "currency": "GBP",
@@ -4146,6 +4198,12 @@
         "date": "2026-11-14",
         "price": 89.99,
         "ts": "2026-11-14T03:02:38.714000+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-11-29",
+        "price": 85.49,
+        "ts": "2026-11-29T00:37:48.794383+00:00"
       }
     ],
     "title": "10 x 80L Plastic XL Storage Boxes Clear With Lids Organise The Home & Office",
@@ -4217,7 +4275,7 @@
   },
   "daily|uk|v1|206066026902|0": {
     "article_slug": "best-soundbars-worth-buying-uk-2026",
-    "last_attempt_date": "2026-11-15",
+    "last_attempt_date": "2026-11-29",
     "observations": [
       {
         "currency": "GBP",
@@ -4257,7 +4315,7 @@
       }
     ],
     "title": "Sennheiser AMBEO Soundbar Mini 3D Dolby Atmos Compact – Brand New",
-    "tracking_status": "active"
+    "tracking_status": "unavailable"
   },
   "daily|uk|v1|206080495925|0": {
     "article_slug": "best-gaming-headsets-worth-buying-uk",
@@ -4347,7 +4405,7 @@
   },
   "daily|uk|v1|206284382636|0": {
     "article_slug": "best-pressure-washers-worth-buying-uk",
-    "last_attempt_date": "2026-11-15",
+    "last_attempt_date": "2026-11-29",
     "observations": [
       {
         "currency": "GBP",
@@ -4378,6 +4436,12 @@
         "date": "2026-11-15",
         "price": 159.99,
         "ts": "2026-11-15T02:31:59.442587+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-11-29",
+        "price": 159.99,
+        "ts": "2026-11-29T00:37:48.794383+00:00"
       }
     ],
     "title": "SwitZer 7HP Petrol Pressure Jet Washer 2200PSI 20M Hose Patio Cleaner High Power",
@@ -4523,7 +4587,7 @@
   },
   "daily|uk|v1|224181819752|0": {
     "article_slug": "best-security-cameras-worth-buying-uk",
-    "last_attempt_date": "2026-11-15",
+    "last_attempt_date": "2026-11-29",
     "observations": [
       {
         "currency": "GBP",
@@ -4566,6 +4630,12 @@
         "date": "2026-11-15",
         "price": 39.99,
         "ts": "2026-11-15T02:31:59.442587+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-11-29",
+        "price": 39.99,
+        "ts": "2026-11-29T00:37:48.794383+00:00"
       }
     ],
     "title": "ANRAN 5MP Wireless WIFI IP CCTV Camera Smart Home Security Night Vision Indoor",
@@ -4573,7 +4643,7 @@
   },
   "daily|uk|v1|224294305978|0": {
     "article_slug": "affordable-homeware-for-students-uk",
-    "last_attempt_date": "2026-11-15",
+    "last_attempt_date": "2026-11-29",
     "observations": [
       {
         "currency": "GBP",
@@ -4586,6 +4656,12 @@
         "date": "2026-11-15",
         "price": 10.45,
         "ts": "2026-11-15T02:31:59.442587+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-11-29",
+        "price": 10.45,
+        "ts": "2026-11-29T00:37:48.794383+00:00"
       }
     ],
     "title": "12 X LARGE SPACE SAVING STORAGE VACUUM BAGS CLOTHES BEDDING ORGANISER UNDER BED",
@@ -4619,7 +4695,7 @@
   },
   "daily|uk|v1|226773369289|0": {
     "article_slug": "best-wireless-earbuds-worth-buying-uk",
-    "last_attempt_date": "2026-11-15",
+    "last_attempt_date": "2026-11-29",
     "observations": [
       {
         "currency": "GBP",
@@ -4662,6 +4738,12 @@
         "date": "2026-11-15",
         "price": 21.0,
         "ts": "2026-11-15T02:31:59.442587+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-11-29",
+        "price": 21.0,
+        "ts": "2026-11-29T00:37:48.794383+00:00"
       }
     ],
     "title": "Sports Ear Hook Wireless Earbuds Over Ear Running Gym Headphones Bluetooth Tws",
@@ -6805,7 +6887,7 @@
   },
   "daily|uk|v1|297376555401|0": {
     "article_slug": "best-leaf-blowers-worth-buying-uk",
-    "last_attempt_date": "2026-11-14",
+    "last_attempt_date": "2026-11-29",
     "observations": [
       {
         "currency": "GBP",
@@ -6827,7 +6909,7 @@
       }
     ],
     "title": "Hyundai Cordless Leaf Blower 4 in 1 20V 200Km/h Speed 2Ah Battery & Charger",
-    "tracking_status": "active"
+    "tracking_status": "unavailable"
   },
   "daily|uk|v1|298045897594|0": {
     "article_slug": "best-soundbars-worth-buying-uk-2026",
@@ -6859,13 +6941,19 @@
   },
   "daily|uk|v1|298165383461|0": {
     "article_slug": "best-smart-light-switches-worth-buying-uk",
-    "last_attempt_date": "2026-11-14",
+    "last_attempt_date": "2026-11-29",
     "observations": [
       {
         "currency": "GBP",
         "date": "2026-11-14",
         "price": 13.19,
         "ts": "2026-11-14T03:02:49.039466+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-11-29",
+        "price": 13.19,
+        "ts": "2026-11-29T00:37:48.794383+00:00"
       }
     ],
     "title": "SONOFF Smart Light Switch 2.4GHz Wi-Fi 3-Gang Wall Switch Timer & Voice Control",
@@ -6873,7 +6961,7 @@
   },
   "daily|uk|v1|298343250681|0": {
     "article_slug": "best-leaf-blowers-worth-buying-uk",
-    "last_attempt_date": "2026-11-14",
+    "last_attempt_date": "2026-11-29",
     "observations": [
       {
         "currency": "GBP",
@@ -6892,6 +6980,12 @@
         "date": "2026-11-14",
         "price": 35.99,
         "ts": "2026-11-14T03:02:38.714000+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-11-29",
+        "price": 35.99,
+        "ts": "2026-11-29T00:37:48.794383+00:00"
       }
     ],
     "title": "Hyundai 3 in 1 Leaf Blower Vacuum Shredder Mulcher 3000W 34L Bag 10m Cable",
@@ -7507,7 +7601,7 @@
   },
   "daily|uk|v1|318414619206|0": {
     "article_slug": "best-bluetooth-speakers-worth-buying-uk",
-    "last_attempt_date": "2026-11-14",
+    "last_attempt_date": "2026-11-29",
     "observations": [
       {
         "currency": "GBP",
@@ -7520,6 +7614,12 @@
         "date": "2026-11-14",
         "price": 69.0,
         "ts": "2026-11-14T03:02:38.714000+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-11-29",
+        "price": 69.0,
+        "ts": "2026-11-29T00:37:48.794383+00:00"
       }
     ],
     "title": "Ultimate Ears BOOM 3 Wireless Bluetooth Speaker - Lagoon Blue",
@@ -8337,7 +8437,7 @@
   },
   "daily|uk|v1|358402874644|0": {
     "article_slug": "best-bluetooth-speakers-worth-buying-uk",
-    "last_attempt_date": "2026-11-14",
+    "last_attempt_date": "2026-11-29",
     "observations": [
       {
         "currency": "GBP",
@@ -8353,7 +8453,7 @@
       }
     ],
     "title": "Majority Pulse 2 Bluetooth PARTY SPEAKER MIC NOT INCLUDED",
-    "tracking_status": "active"
+    "tracking_status": "unavailable"
   },
   "daily|uk|v1|358479024834|0": {
     "article_slug": "best-soundbars-worth-buying-uk-2026",
@@ -9067,6 +9167,20 @@
     "title": "Tefal FW402HG0 4.5L Pizza Oven Air Fryer Easy Fry XL Capacity 2200w Grey",
     "tracking_status": "unavailable"
   },
+  "daily|uk|v1|366633980134|0": {
+    "article_slug": "best-food-processors-worth-buying-uk-2026-daily-2026-11-29",
+    "last_attempt_date": "2026-11-29",
+    "observations": [
+      {
+        "currency": "GBP",
+        "date": "2026-11-29",
+        "price": 59.99,
+        "ts": "2026-11-29T00:38:01.869686+00:00"
+      }
+    ],
+    "title": "Kenwood FDP65.180SI 2-in-1 Food Processor Multipro Express 1000w 3L Silver",
+    "tracking_status": "active"
+  },
   "daily|uk|v1|366715779749|0": {
     "article_slug": "best-tvs-worth-buying-uk-2026",
     "last_attempt_date": "2026-11-21",
@@ -9261,7 +9375,7 @@
   },
   "daily|uk|v1|384169464922|0": {
     "article_slug": "best-bluetooth-speakers-worth-buying-uk",
-    "last_attempt_date": "2026-11-14",
+    "last_attempt_date": "2026-11-29",
     "observations": [
       {
         "currency": "GBP",
@@ -9274,6 +9388,12 @@
         "date": "2026-11-14",
         "price": 46.99,
         "ts": "2026-11-14T03:02:38.714000+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-11-29",
+        "price": 46.05,
+        "ts": "2026-11-29T00:37:48.794383+00:00"
       }
     ],
     "title": "Anker Soundcore3 Bluetooth Speaker Stereo Sound Party Cast 24H Playtime IPX7 App",
@@ -10259,7 +10379,7 @@
   },
   "daily|uk|v1|800484897301|0": {
     "article_slug": "best-robot-vacuum-cleaners-worth-buying-uk-2026",
-    "last_attempt_date": "2026-11-14",
+    "last_attempt_date": "2026-11-29",
     "observations": [
       {
         "currency": "GBP",
@@ -10272,10 +10392,16 @@
         "date": "2026-10-09",
         "price": 189.0,
         "ts": "2026-10-09T03:54:50.664153+01:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-11-29",
+        "price": 189.0,
+        "ts": "2026-11-29T00:37:48.794383+00:00"
       }
     ],
     "title": "Hoover Robot Vacuum Cleaner & Mop Turbo Slim HG2 Hydro Pro - BOX DAMAGED",
-    "tracking_status": "unavailable"
+    "tracking_status": "active"
   },
   "daily|uk|v1|800505456978|0": {
     "article_slug": "easy-grip-cutlery-uk",
@@ -10295,6 +10421,20 @@
       }
     ],
     "title": "3 Pieces Adaptive Cutlery Set Easy Grip Utensils with Nonslip Handle for Elderly",
+    "tracking_status": "active"
+  },
+  "daily|uk|v1|800551799781|0": {
+    "article_slug": "best-food-processors-worth-buying-uk-2026-daily-2026-11-29",
+    "last_attempt_date": "2026-11-29",
+    "observations": [
+      {
+        "currency": "GBP",
+        "date": "2026-11-29",
+        "price": 104.99,
+        "ts": "2026-11-29T00:38:01.869686+00:00"
+      }
+    ],
+    "title": "Kenwood FDM73.850SS MultiPro OneTouch Food Processor & Blender 3L 1000w Silver",
     "tracking_status": "active"
   },
   "daily|uk|v1|800564539359|0": {
@@ -11237,6 +11377,20 @@
     "title": "Cuisinart DCC-500FR Programmable Coffee Maker, Black - Certified Refurbished",
     "tracking_status": "active"
   },
+  "daily|us|v1|135565217443|0": {
+    "article_slug": "best-air-purifiers-worth-buying-us-2026-daily-2026-11-29",
+    "last_attempt_date": "2026-11-29",
+    "observations": [
+      {
+        "currency": "USD",
+        "date": "2026-11-29",
+        "price": 159.99,
+        "ts": "2026-11-29T00:38:14.525369+00:00"
+      }
+    ],
+    "title": "Shark R-HP302-SD Never Change Air Purifier Odor Neutralizer White Scratch & Dent",
+    "tracking_status": "active"
+  },
   "daily|us|v1|135666597401|0": {
     "article_slug": "best-steam-mops-worth-buying-us",
     "last_attempt_date": "2026-11-26",
@@ -11423,6 +11577,20 @@
       }
     ],
     "title": "Shark Ip3251 Cordless Vacuum Cleaner Powerdetect Clean/ Empty System Dark Gray",
+    "tracking_status": "active"
+  },
+  "daily|us|v1|135937995511|0": {
+    "article_slug": "best-air-purifiers-worth-buying-us-2026-daily-2026-11-29",
+    "last_attempt_date": "2026-11-29",
+    "observations": [
+      {
+        "currency": "USD",
+        "date": "2026-11-29",
+        "price": 119.99,
+        "ts": "2026-11-29T00:38:14.525369+00:00"
+      }
+    ],
+    "title": "Shark R-UA205 Nanoseal HEPA Air Purifier,1350 Sq.Ft.,White-Certified Refurbished",
     "tracking_status": "active"
   },
   "daily|us|v1|136009238820|0": {
@@ -12507,7 +12675,7 @@
   },
   "daily|us|v1|158205973055|0": {
     "article_slug": "best-projectors-worth-buying-us",
-    "last_attempt_date": "2026-11-13",
+    "last_attempt_date": "2026-11-29",
     "observations": [
       {
         "currency": "USD",
@@ -12520,6 +12688,12 @@
         "date": "2026-11-13",
         "price": 378.0,
         "ts": "2026-11-13T03:21:36.402558+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-11-29",
+        "price": 368.0,
+        "ts": "2026-11-29T00:38:01.914009+00:00"
       }
     ],
     "title": "Optoma Photon Life PK31 4K UHD 3LED Compact Home Entertainment Projector",
@@ -12561,7 +12735,7 @@
   },
   "daily|us|v1|164808049794|464290224764": {
     "article_slug": "best-security-cameras-worth-buying-us",
-    "last_attempt_date": "2026-11-13",
+    "last_attempt_date": "2026-11-29",
     "observations": [
       {
         "currency": "USD",
@@ -12592,6 +12766,12 @@
         "date": "2026-11-13",
         "price": 289.99,
         "ts": "2026-11-13T03:21:36.402558+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-11-29",
+        "price": 289.99,
+        "ts": "2026-11-29T00:38:01.914009+00:00"
       }
     ],
     "title": "ANRAN Home Outdoor Wireless Security WiFi Camera System CCTV 5MP HD NVR 2TB HDD",
@@ -12599,7 +12779,7 @@
   },
   "daily|us|v1|166181985612|0": {
     "article_slug": "best-coffee-machines-worth-buying-us-2026",
-    "last_attempt_date": "2026-11-13",
+    "last_attempt_date": "2026-11-29",
     "observations": [
       {
         "currency": "USD",
@@ -12624,10 +12804,16 @@
         "date": "2026-10-19",
         "price": 207.78,
         "ts": "2026-10-19T02:04:49.734376+01:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-11-29",
+        "price": 211.9,
+        "ts": "2026-11-29T00:38:01.914009+00:00"
       }
     ],
     "title": "Cuisinart Burr Grind & Brew 12 Cup Automatic Coffee Maker, Stainless 12 Cup, New",
-    "tracking_status": "unavailable"
+    "tracking_status": "active"
   },
   "daily|us|v1|166293611867|0": {
     "article_slug": "best-electric-blankets-worth-buying-us-2026-daily-2026-11-23",
@@ -12645,7 +12831,7 @@
   },
   "daily|us|v1|166512483033|0": {
     "article_slug": "approved-retailer-slow-cookers-us-2026-10-05",
-    "last_attempt_date": "2026-11-13",
+    "last_attempt_date": "2026-11-29",
     "observations": [
       {
         "currency": "USD",
@@ -12749,7 +12935,7 @@
   },
   "daily|us|v1|167001855558|0": {
     "article_slug": "best-gaming-headsets-worth-buying-us",
-    "last_attempt_date": "2026-11-13",
+    "last_attempt_date": "2026-11-29",
     "observations": [
       {
         "currency": "USD",
@@ -12768,6 +12954,12 @@
         "date": "2026-11-13",
         "price": 39.95,
         "ts": "2026-11-13T03:21:36.402558+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-11-29",
+        "price": 39.95,
+        "ts": "2026-11-29T00:38:01.914009+00:00"
       }
     ],
     "title": "Honcam RGB 2.4G Wireless Gaming Headset for Nintendo Switch for PS5/PS4/PC/Xbox",
@@ -12839,7 +13031,7 @@
   },
   "daily|us|v1|167031735841|0": {
     "article_slug": "best-soundbars-worth-buying-us-2026",
-    "last_attempt_date": "2026-11-13",
+    "last_attempt_date": "2026-11-29",
     "observations": [
       {
         "currency": "USD",
@@ -12870,6 +13062,12 @@
         "date": "2026-11-13",
         "price": 124.0,
         "ts": "2026-11-13T03:21:36.402558+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-11-29",
+        "price": 94.0,
+        "ts": "2026-11-29T00:38:01.914009+00:00"
       }
     ],
     "title": "Bose Solo Soundbar 2 Home Theater, Certified Refurbished",
@@ -12877,7 +13075,7 @@
   },
   "daily|us|v1|167051732325|0": {
     "article_slug": "best-gaming-headsets-worth-buying-us",
-    "last_attempt_date": "2026-11-13",
+    "last_attempt_date": "2026-11-29",
     "observations": [
       {
         "currency": "USD",
@@ -12896,6 +13094,12 @@
         "date": "2026-11-13",
         "price": 50.0,
         "ts": "2026-11-13T03:21:36.402558+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-11-29",
+        "price": 50.0,
+        "ts": "2026-11-29T00:38:01.914009+00:00"
       }
     ],
     "title": "Logitech Astro A20 Gen 2 Wireless Gaming Headset PlayStation Blue",
@@ -13051,7 +13255,7 @@
   },
   "daily|us|v1|168310739877|467834930780": {
     "article_slug": "best-smartwatches-worth-buying-us",
-    "last_attempt_date": "2026-11-13",
+    "last_attempt_date": "2026-11-29",
     "observations": [
       {
         "currency": "USD",
@@ -13082,6 +13286,12 @@
         "date": "2026-11-13",
         "price": 177.99,
         "ts": "2026-11-13T03:21:36.402558+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-11-29",
+        "price": 176.99,
+        "ts": "2026-11-29T00:38:01.914009+00:00"
       }
     ],
     "title": "Samsung Galaxy Watch 8 LTE 40mm Unlocked  Smartwatch L325U - Excellent",
@@ -14125,6 +14335,20 @@
     "title": "HOBBY CRAFT HISPANO HA-1112 MIL BUCHON  1/48 HC1542 Model Kit New Sealed*",
     "tracking_status": "active"
   },
+  "daily|us|v1|189043628550|0": {
+    "article_slug": "best-air-purifiers-worth-buying-us-2026-daily-2026-11-29",
+    "last_attempt_date": "2026-11-29",
+    "observations": [
+      {
+        "currency": "USD",
+        "date": "2026-11-29",
+        "price": 98.99,
+        "ts": "2026-11-29T00:38:14.525369+00:00"
+      }
+    ],
+    "title": "Honeywell HFD230B QuietClean Air Purifier with Permanent Filter Medium- Large",
+    "tracking_status": "active"
+  },
   "daily|us|v1|189059999810|0": {
     "article_slug": "best-coffee-machines-worth-buying-us-2026",
     "last_attempt_date": "2026-11-20",
@@ -14727,13 +14951,19 @@
   },
   "daily|us|v1|198769046211|0": {
     "article_slug": "best-hair-straighteners-worth-buying-us",
-    "last_attempt_date": "2026-11-13",
+    "last_attempt_date": "2026-11-29",
     "observations": [
       {
         "currency": "USD",
         "date": "2026-11-13",
         "price": 75.0,
         "ts": "2026-11-13T03:21:48.244674+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-11-29",
+        "price": 63.75,
+        "ts": "2026-11-29T00:38:01.914009+00:00"
       }
     ],
     "title": "Pro Nano Titanium 2\" Ultra-Sleek Hair Straightener Flat Iron BNT134T BaByliss",
@@ -15045,7 +15275,7 @@
   },
   "daily|us|v1|206515413167|0": {
     "article_slug": "best-hair-straighteners-worth-buying-us",
-    "last_attempt_date": "2026-11-13",
+    "last_attempt_date": "2026-11-29",
     "observations": [
       {
         "currency": "USD",
@@ -15055,7 +15285,7 @@
       }
     ],
     "title": "L'ange Hair Le Duo Airflow Styler",
-    "tracking_status": "active"
+    "tracking_status": "ended"
   },
   "daily|us|v1|206562589425|0": {
     "article_slug": "best-air-fryers-worth-buying-us-2026",
@@ -16337,6 +16567,20 @@
       }
     ],
     "title": "HOMZ 12-Quart Plastic Storage Bins with Snap-on Lids, White Lid, 4 Pack",
+    "tracking_status": "active"
+  },
+  "daily|us|v1|255889459585|0": {
+    "article_slug": "best-air-purifiers-worth-buying-us-2026-daily-2026-11-29",
+    "last_attempt_date": "2026-11-29",
+    "observations": [
+      {
+        "currency": "USD",
+        "date": "2026-11-29",
+        "price": 89.99,
+        "ts": "2026-11-29T00:38:14.525369+00:00"
+      }
+    ],
+    "title": "Home Large Room Air Purifier with Medical Filters for Allergies Smoke Pet",
     "tracking_status": "active"
   },
   "daily|us|v1|256249356502|0": {
@@ -19663,7 +19907,7 @@
   },
   "daily|us|v1|335660329742|0": {
     "article_slug": "best-hair-straighteners-worth-buying-us",
-    "last_attempt_date": "2026-11-13",
+    "last_attempt_date": "2026-11-29",
     "observations": [
       {
         "currency": "USD",
@@ -19673,7 +19917,7 @@
       }
     ],
     "title": "Cordless Hair Straightener Brush Ion Heated Straightening Comb USB Rechargeable",
-    "tracking_status": "active"
+    "tracking_status": "ended"
   },
   "daily|us|v1|335999325826|0": {
     "article_slug": "best-blenders-worth-buying-us",
@@ -20435,13 +20679,19 @@
   },
   "daily|us|v1|364425849087|0": {
     "article_slug": "best-hair-straighteners-worth-buying-us",
-    "last_attempt_date": "2026-11-13",
+    "last_attempt_date": "2026-11-29",
     "observations": [
       {
         "currency": "USD",
         "date": "2026-11-13",
         "price": 35.1,
         "ts": "2026-11-13T03:21:48.244674+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-11-29",
+        "price": 35.1,
+        "ts": "2026-11-29T00:38:01.914009+00:00"
       }
     ],
     "title": "Dyson Corrale Hair Straightener Power Supply Charging Cable Power Cord 100-240V",
@@ -22065,7 +22315,7 @@
   },
   "daily|us|v1|396444411634|0": {
     "article_slug": "best-pressure-washers-worth-buying-us",
-    "last_attempt_date": "2026-11-13",
+    "last_attempt_date": "2026-11-29",
     "observations": [
       {
         "currency": "USD",
@@ -22090,6 +22340,12 @@
         "date": "2026-11-13",
         "price": 249.99,
         "ts": "2026-11-13T03:21:36.402558+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-11-29",
+        "price": 249.99,
+        "ts": "2026-11-29T00:38:01.914009+00:00"
       }
     ],
     "title": "Efurden Gas Pressure Washer Gas Powered Washer 3500 PSI 2.3 GPM 212cc 4 Nozzles",
@@ -22505,7 +22761,7 @@
   },
   "daily|us|v1|398397137681|0": {
     "article_slug": "best-slow-cookers-worth-buying-us",
-    "last_attempt_date": "2026-11-13",
+    "last_attempt_date": "2026-11-29",
     "observations": [
       {
         "currency": "USD",
@@ -22545,7 +22801,7 @@
   },
   "daily|us|v1|398401667589|0": {
     "article_slug": "best-coffee-machines-worth-buying-us-2026",
-    "last_attempt_date": "2026-11-13",
+    "last_attempt_date": "2026-11-29",
     "observations": [
       {
         "currency": "USD",
@@ -22689,7 +22945,7 @@
   },
   "daily|us|v1|406591827525|0": {
     "article_slug": "best-robot-vacuum-cleaners-worth-buying-us-2026",
-    "last_attempt_date": "2026-11-13",
+    "last_attempt_date": "2026-11-29",
     "observations": [
       {
         "currency": "USD",
@@ -22720,6 +22976,12 @@
         "date": "2026-11-13",
         "price": 379.99,
         "ts": "2026-11-13T03:21:36.402558+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-11-29",
+        "price": 349.99,
+        "ts": "2026-11-29T00:38:01.914009+00:00"
       }
     ],
     "title": "Roborock Qrevo Pro Robot Vacuum,7000Pa,Hot Water Mop Wahshing - Certified Refurb",
@@ -22727,7 +22989,7 @@
   },
   "daily|us|v1|406646450930|0": {
     "article_slug": "best-robot-vacuum-cleaners-worth-buying-us-2026",
-    "last_attempt_date": "2026-11-13",
+    "last_attempt_date": "2026-11-29",
     "observations": [
       {
         "currency": "USD",
@@ -22758,6 +23020,12 @@
         "date": "2026-11-13",
         "price": 749.99,
         "ts": "2026-11-13T03:21:36.402558+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-11-29",
+        "price": 699.99,
+        "ts": "2026-11-29T00:38:01.914009+00:00"
       }
     ],
     "title": "Roborock Saros 10 Robot Vacuum,22000Pa,AI Obstacle Avoidance,Heat-Wash & Dry Mop",
@@ -22817,7 +23085,7 @@
   },
   "daily|us|v1|407109926357|677285696445": {
     "article_slug": "approved-retailer-slow-cookers-us-2026-10-05",
-    "last_attempt_date": "2026-11-13",
+    "last_attempt_date": "2026-11-29",
     "observations": [
       {
         "currency": "USD",
@@ -22848,6 +23116,12 @@
         "date": "2026-11-13",
         "price": 33.19,
         "ts": "2026-11-13T03:21:36.402558+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-11-29",
+        "price": 33.19,
+        "ts": "2026-11-29T00:38:01.914009+00:00"
       }
     ],
     "title": "6.7/9 Quart Slow Cooker",
@@ -22855,7 +23129,7 @@
   },
   "daily|us|v1|407109926357|677285696446": {
     "article_slug": "approved-retailer-slow-cookers-us-2026-10-05",
-    "last_attempt_date": "2026-11-13",
+    "last_attempt_date": "2026-11-29",
     "observations": [
       {
         "currency": "USD",
@@ -22886,6 +23160,12 @@
         "date": "2026-11-13",
         "price": 38.99,
         "ts": "2026-11-13T03:21:36.402558+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-11-29",
+        "price": 38.99,
+        "ts": "2026-11-29T00:38:01.914009+00:00"
       }
     ],
     "title": "6.7/9 Quart Slow Cooker",
@@ -23189,7 +23469,7 @@
   },
   "daily|us|v1|820197059961|0": {
     "article_slug": "best-ssds-worth-buying-us-2026",
-    "last_attempt_date": "2026-11-13",
+    "last_attempt_date": "2026-11-29",
     "observations": [
       {
         "currency": "USD",
@@ -23220,6 +23500,12 @@
         "date": "2026-11-13",
         "price": 69.99,
         "ts": "2026-11-13T03:21:36.402558+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-11-29",
+        "price": 69.99,
+        "ts": "2026-11-29T00:38:01.914009+00:00"
       }
     ],
     "title": "Crucial CT500MX200SSD1 500GB MX200 2.5\" SATA III SSD Solid State Drive",
