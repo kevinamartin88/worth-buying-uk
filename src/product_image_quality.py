@@ -94,9 +94,20 @@ def checked_product_image(url: str) -> tuple[str, int, int]:
                 try:
                     width, height = image_dimensions(candidate)
                     break
-                except (requests.Timeout, requests.ConnectionError):
-                    if attempt == 2:
+                except (requests.Timeout, requests.ConnectionError, requests.HTTPError) as exc:
+                    response = getattr(exc, "response", None)
+                    status = getattr(response, "status_code", None)
+                    transient = isinstance(exc, (requests.Timeout, requests.ConnectionError)) or (
+                        isinstance(exc, requests.HTTPError)
+                        and status is not None
+                        and (status == 429 or status >= 500)
+                    )
+                    if not transient or attempt == 2:
                         raise
+                    LOG.warning(
+                        "[product-image-retry] Retrying same retailer image after %s (attempt %s/3): %s",
+                        status or type(exc).__name__, attempt + 1, candidate,
+                    )
                     time.sleep(attempt + 1)
             if max(width, height) < MIN_SOURCE_EDGE:
                 raise ValueError(f"only {width}x{height}; need at least {MIN_SOURCE_EDGE}px on the long edge")
