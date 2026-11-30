@@ -1,0 +1,68 @@
+/* The approved homepage visual language, scoped to inner pages. */
+body.wb-inner-page { background:#fff!important; color:#182e45; }
+body.wb-inner-page .centered-top-container,
+body.wb-inner-page .centered-top-placeholder,
+body.wb-inner-page .sidebar-container,
+body.wb-inner-page #PopularPosts1,
+body.wb-inner-page #footer { display:none!important; }
+body.wb-inner-page .page,body.wb-inner-page .page_body,
+body.wb-inner-page .centered,body.wb-inner-page .centered-bottom {
+  width:100%!important;max-width:none!important;min-width:0!important;
+  margin:0!important;padding:0!important;background:#fff!important;
+}
+body.wb-inner-page #page_body { max-width:1100px!important;width:calc(100% - 48px)!important;margin:36px auto!important;padding:0!important; }
+body.wb-inner-page .post-outer-container { background:#fff!important;border:0!important;border-radius:0!important;box-shadow:none!important;padding:0!important;margin:0 0 36px!important; }
+body.wb-inner-page .post-outer-container:before { display:none!important; }
+html body.wb-inner-page #Blog1 .post-outer-container { border:0!important;border-radius:0!important;box-shadow:none!important;padding:0!important;background:white!important; }
+html body.wb-inner-page #Blog1 .post-outer-container:before,
+html body.wb-inner-page #Blog1 .post-outer-container:after { display:none!important;content:none!important; }
+html body.wb-inner-page.wb-hub-page #Blog1 .post-body>div>ul>li>a:first-child { color:#182e45!important;text-decoration:none!important; }
+body.wb-inner-page .post { padding:0!important; }
+body.wb-inner-page .post-title { font:normal 42px/1.15 Georgia,serif!important;color:#182e45!important;letter-spacing:-.5px;margin:0 0 20px!important; }
+body.wb-inner-page .post-body { font:16px/1.75 'Segoe UI',Arial,sans-serif!important;color:#405768!important; }
+body.wb-inner-page .post-body h2,body.wb-inner-page .post-body h3 { color:#182e45!important;line-height:1.25; }
+body.wb-inner-page .post-body h2 { font-family:Georgia,serif;font-weight:normal;font-size:29px; }
+body.wb-inner-page .post-body a { color:#007f7d; }
+#wb-site-header,#wb-site-footer { font:15px/1.6 'Segoe UI',Arial,sans-serif;color:#182e45;background:white; }
+#wb-site-header *,#wb-site-footer * { box-sizing:border-box; }
+#wb-site-header { border-bottom:1px solid #dce4e8; }
+#wb-site-header .wb-shell-wrap,#wb-site-footer .wb-shell-wrap { max-width:1220px;width:calc(100% - 72px);margin:auto; }
+#wb-site-header .wb-shell-top { display:flex;align-items:center;gap:30px;padding:24px 0 18px; }
+#wb-site-header img { width:265px;height:78px;object-fit:contain;object-position:left;border:0;box-shadow:none; }
+#wb-site-header[data-market=us] img { object-fit:cover; }
+#wb-site-header .wb-shell-strap { margin-left:auto;color:#5a6b78;font-size:14px; }
+#wb-site-header a,#wb-site-footer a { color:#182e45;text-decoration:none; }
+#wb-site-header .wb-shell-find { color:#007f7d;font-weight:650;white-space:nowrap; }
+#wb-site-header nav { display:flex;gap:29px;overflow-x:auto;padding:10px 0 16px;white-space:nowrap;background:transparent!important;box-shadow:none!important;border:0!important; }
+#wb-site-header nav a { background:transparent!important;padding:0!important;color:#182e45!important;font-size:14px; }
+#wb-site-header nav a:last-child { margin-left:auto;color:#007f7d!important; }
+#wb-site-header a:hover,#wb-site-footer a:hover { color:#007f7d; }
+#wb-site-footer { border-top:1px solid #dce4e8;padding:25px 0;margin-top:40px; }
+#wb-site-footer .wb-shell-wrap { display:flex;gap:25px;align-items:center;justify-content:space-between;flex-wrap:wrap; }
+#wb-site-footer p { margin:0;color:#5a6b78;font-size:13px; }
+#wb-site-footer nav { display:flex;gap:22px;font-size:13px; }
+body.wb-hub-page .post-body>div { max-width:none!important; }
+body.wb-hub-page .post-body>div>ul { display:grid;grid-template-columns:repeat(2,minmax(0,1fr));list-style:none!important;padding:0!important;gap:20px; }
+body.wb-hub-page .post-body>div>ul>li { display:grid;grid-template-columns:minmax(0,1fr) 112px;align-content:start;column-gap:16px;border:1px solid #dce4e8;border-radius:12px;padding:22px;margin:0!important;background:#fff; }
+body.wb-hub-page .post-body>div>ul>li>a:first-child { grid-column:1;grid-row:1;color:#182e45!important;font:normal 24px/1.25 Georgia,serif!important; }
+body.wb-hub-page .post-body>div>ul>li>a:first-child strong { font-weight:normal; }
+body.wb-hub-page .post-body>div>ul>li>p { grid-column:1;font:14px/1.6 'Segoe UI',Arial,sans-serif!important;color:#5a6b78;margin:10px 0!important; }
+body.wb-hub-page .post-body>div>ul>li>small { grid-column:1;font-size:12px;color:#6c7c86; }
+body.wb-hub-page .post-body>div>ul>li>br { display:none; }
+.wb-hub-visual { grid-column:2;grid-row:1 / span 4;align-self:center;display:flex;align-items:center;justify-content:center; }
+.wb-hub-visual img { width:112px;height:130px;object-fit:contain;box-shadow:none!important;border:0!important;background:white; }
+.wb-hub-visual svg { width:64px;height:64px;padding:12px;border-radius:14px;background:#e5f3f0;color:#007f7d; }
+.wb-hub-read { grid-column:1;font-size:14px;font-weight:700;text-decoration:underline; }
+@media(max-width:750px) {
+  #wb-site-header .wb-shell-wrap,#wb-site-footer .wb-shell-wrap { width:calc(100% - 32px); }
+  #wb-site-header .wb-shell-top { flex-wrap:wrap;gap:12px;padding:16px 0 8px; }
+  #wb-site-header img { width:220px;height:55px; }
+  #wb-site-header .wb-shell-strap { display:none; }
+  #wb-site-header .wb-shell-find { font-size:13px; }
+  #wb-site-header nav { gap:22px; }
+  body.wb-inner-page #page_body { width:calc(100% - 32px)!important;margin:26px auto!important; }
+  body.wb-inner-page .post-title { font-size:32px!important; }
+  body.wb-hub-page .post-body>div>ul { grid-template-columns:1fr; }
+  body.wb-hub-page .post-body>div>ul>li { grid-template-columns:minmax(0,1fr) 90px;padding:18px;gap:10px; }
+  .wb-hub-visual img { width:90px;height:110px; }
+}
