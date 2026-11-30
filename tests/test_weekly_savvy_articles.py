@@ -4,9 +4,31 @@ from datetime import date, timedelta
 from src.article_copy import clean_article_disclosures
 
 from generate_weekly_savvy_articles import (
+    ADVICE_HEADLINES,
+    ANGLES,
+    THEMES,
+    advice_headline,
     build_article,
     selected_topic_for_date,
 )
+
+
+def test_every_advice_title_combination_uses_a_complete_editorial_phrase():
+    assert set(ADVICE_HEADLINES) == {theme['slug'] for theme in THEMES}
+    headlines = {advice_headline(theme, angle[0]) for theme in THEMES for angle in ANGLES}
+    assert len(headlines) == 52
+    assert all(headline.startswith('How to ') for headline in headlines)
+    assert all(' for Protecting' not in headline and 'Shop for ' not in headline for headline in headlines)
+    assert advice_headline(next(t for t in THEMES if t['slug'] == 'delivery-condition'), 'before-you-shop') == 'How to protect yourself when a delivery arrives'
+
+
+def test_delivery_titles_are_natural_and_keep_existing_publication_identity():
+    for market, region in [('uk', 'UK'), ('us', 'US')]:
+        article = build_article(market, date(2026, 11, 30))
+        assert article['title'] == f'Savvy Buyer Monday: How to protect yourself when a delivery arrives ({region})'
+        assert article['slug'] == f'savvy-buyer-monday-delivery-condition-before-you-shop-{market}-2026-11-30'
+        assert article['pinterest_title'] == article['title']
+        assert article['x_image_title'] == 'How to protect yourself when a delivery arrives'
 
 
 def test_rotation_provides_52_distinct_monday_and_saturday_topics() -> None:
@@ -81,5 +103,6 @@ def test_published_savvy_guides_keep_advice_first_and_one_footer_disclosure():
                 assert published.index("About this guide") < published.index("Affiliate links:")
             assert published.count("Affiliate links:") == 1
             assert clean_article_disclosures(published) == published
+
 
 
