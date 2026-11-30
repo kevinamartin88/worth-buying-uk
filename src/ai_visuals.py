@@ -361,18 +361,30 @@ def _style_marker(output: Path) -> Path:
     return output.with_name(output.name + ".style")
 
 
+def _hero_copy_fingerprint(article: dict) -> str:
+    copy = {key: article.get(key) for key in (
+        "title", "x_image_title", "hero_image_kicker", "pinterest_subtitle",
+        "hero_visual_revision", "_promotion"
+    )}
+    return hashlib.sha256(json.dumps(copy, sort_keys=True).encode()).hexdigest()
+
+
 def _is_current_style(output: Path, article: dict) -> bool:
     marker = _style_marker(output)
     if not output.exists() or not marker.exists():
         return False
     try:
-        return marker.read_text(encoding="utf-8").strip() == _article_style_version(article)
+        copy_marker = output.with_name(output.name + ".copy")
+        copy_current = (not copy_marker.exists() or
+                        copy_marker.read_text(encoding="utf-8").strip() == _hero_copy_fingerprint(article))
+        return (copy_current and marker.read_text(encoding="utf-8").strip() == _article_style_version(article))
     except OSError:
         return False
 
 
 def _write_style_marker(output: Path, article: dict) -> None:
     _style_marker(output).write_text(_article_style_version(article) + "\n", encoding="utf-8")
+    output.with_name(output.name + ".copy").write_text(_hero_copy_fingerprint(article) + "\n", encoding="utf-8")
 
 
 def _visual_direction(article: dict) -> str:
@@ -930,6 +942,36 @@ def _air_fryer_product_candidate(article: dict) -> tuple[str, str] | None:
     return None
 
 
+def _save_clean_product_hero(image_bytes: bytes, output: Path, article: dict, market: str) -> None:
+    """Keep the real product intact, with the short editorial headline and open space."""
+    canvas = Image.new("RGB", (OUTPUT_WIDTH, OUTPUT_HEIGHT), "white")
+    with Image.open(io.BytesIO(image_bytes)) as source:
+        product = source.convert("RGBA")
+        product.thumbnail((680, 680), Image.Resampling.LANCZOS)
+        canvas.paste(product, (60 + (680 - product.width) // 2,
+                               (OUTPUT_HEIGHT - product.height) // 2), product)
+    draw = ImageDraw.Draw(canvas)
+    x, width = 810, 680
+    brand_font = _load_font(29, bold=True)
+    draw.text((x, 100), _brand_name(market), font=brand_font, fill=NAVY)
+    kicker = _overlay_kicker(article)
+    kicker_font = _fit_single_line_font(draw, kicker, max_width=width - 40,
+                                        start_size=25, minimum_size=18)
+    kw, kh = _measure(draw, kicker, kicker_font)
+    draw.rounded_rectangle((x, 170, x + kw + 40, 170 + kh + 26), radius=14, fill=TEAL)
+    draw.text((x + 20, 180), kicker, font=kicker_font, fill=WHITE)
+    title_font, lines = _fit_title(draw, _overlay_title(article), max_width=width)
+    y = 290
+    step = _measure(draw, "Ag", title_font)[1] + 22
+    for line in lines:
+        draw.text((x, y), line, font=title_font, fill=NAVY)
+        y += step
+    draw.rounded_rectangle((x, y + 22, x + 190, y + 30), radius=4, fill=YELLOW)
+    output.parent.mkdir(parents=True, exist_ok=True)
+    canvas.save(output, format="JPEG", quality=91, optimize=True)
+    _write_style_marker(output, article)
+
+
 def _save_air_fryer_product_hero(
     image_bytes: bytes,
     output: Path,
@@ -937,20 +979,7 @@ def _save_air_fryer_product_hero(
     market: str,
 ) -> None:
     """Build a deterministic hero from a real basket-style product image."""
-    with Image.open(io.BytesIO(image_bytes)) as product:
-        product = product.convert("RGB")
-        canvas = Image.new("RGB", (OUTPUT_WIDTH, OUTPUT_HEIGHT), (244, 247, 250))
-        panel = Image.new("RGB", (900, OUTPUT_HEIGHT), (255, 255, 255))
-        fitted = ImageOps.contain(
-            product,
-            (820, 820),
-            method=Image.Resampling.LANCZOS,
-        )
-        x = max(0, (panel.width - fitted.width) // 2)
-        y = max(0, (panel.height - fitted.height) // 2)
-        panel.paste(fitted, (x, y))
-        canvas.paste(panel, (0, 0))
-        _save_branded_image(canvas, output, article, market)
+    _save_clean_product_hero(image_bytes, output, article, market)
 
 
 def _generate_air_fryer_product_hero(

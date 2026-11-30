@@ -162,45 +162,10 @@ def create_hero(article, market, picks, output=None):
             payload.extend(chunk)
             if len(payload) > MAX_BYTES:
                 raise ValueError("Product photo exceeds image limit")
-    canvas = Image.new("RGB", (1600, 900), "#082f5b")
-    draw = ImageDraw.Draw(canvas)
-    draw.rounded_rectangle((840, 140, 1500, 800), radius=25, fill="white")
-    with Image.open(BytesIO(payload)) as product:
-        product = product.convert("RGB")
-        product.thumbnail((600, 600), Image.Resampling.LANCZOS)  # Never enlarge.
-        canvas.paste(product, (1170 - product.width // 2, 470 - product.height // 2))
-    logo_path = ROOT / "assets" / "brand" / ("worth-buying-uk-logo.png" if market == "uk" else "worth-buying-usa-logo.png")
-    with Image.open(logo_path) as logo:
-        logo = logo.convert("RGBA")
-        white = Image.new("RGB", logo.size, "white")
-        white.paste(logo, mask=logo.getchannel("A"))
-        bounds = ImageChops.difference(white, Image.new("RGB", logo.size, "white")).convert("L").point(lambda v: 255 if v > 20 else 0).getbbox()
-        if bounds:
-            logo = logo.crop(bounds)
-        logo.thumbnail((540, 110), Image.Resampling.LANCZOS)
-        draw.rounded_rectangle((70, 55, 660, 205), radius=16, fill="white")
-        canvas.paste(logo, (95, 75), logo)
-    font_path = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
-    font = ImageFont.truetype(font_path, 48)
-    words = article["title"].split()
-    lines, line = [], ""
-    for word in words:
-        test = (line + " " + word).strip()
-        if draw.textbbox((0, 0), test, font=font)[2] > 690 and line:
-            lines.append(line)
-            line = word
-        else:
-            line = test
-    lines.append(line)
-    if len(lines) > 7:
-        raise ValueError("Hero title needs editorial shortening")
-    for index, line in enumerate(lines):
-        draw.text((75, 280 + index * 65), line, font=font, fill="white")
-    small = ImageFont.truetype(font_path, 27)
-    draw.text((75, 810), "PRACTICAL CHECKS · CURRENT LISTINGS", font=small, fill="#7de2dc")
+    # Keep the real retailer photograph with the short editorial image headline.
+    from src.ai_visuals import _save_clean_product_hero
     target = Path(output) if output is not None else ROOT / "assets" / "ai" / market / (article["slug"] + ".jpg")
-    target.parent.mkdir(parents=True, exist_ok=True)
-    canvas.save(target, "JPEG", quality=92)
+    _save_clean_product_hero(bytes(payload), target, article, market)
 
 
 def build_article(brief, market, picks, today):
