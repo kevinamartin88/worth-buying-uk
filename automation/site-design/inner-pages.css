@@ -118,3 +118,7 @@ html body .wb-social-rail .wb-social-name {
   html body .wb-social-rail .wb-social-link{box-sizing:border-box!important;flex:0 1 calc(50% - 4px)!important;min-width:0!important;padding:6px 4px!important;gap:7px!important;}
   html body .wb-social-rail .wb-social-name{font-size:13px!important;}
 }
+
+/* Visible, prominent footer social buttons. */
+html body .wb-social-rail .wb-social-name{opacity:1!important;visibility:visible!important;color:#172e4f!important;background:transparent!important;transform:none!important;box-shadow:none!important;pointer-events:auto!important;}
+html body .wb-social-rail{gap:18px!important;padding:24px 0!important;}html body .wb-social-rail a.wb-social-link{min-height:58px!important;padding:10px 20px!important;background:#142e57!important;color:#fff!important;border-radius:10px!important;font-size:23px!important;font-weight:700!important;gap:12px!important;}html body .wb-social-rail a.wb-social-link .wb-social-name{font-size:16px!important;font-weight:600!important;line-height:1.4!important;color:#fff!important;opacity:1!important;}html body .wb-social-rail a.wb-social-link span[aria-hidden="true"]{width:38px!important;height:38px!important;font-size:23px!important;}@media(max-width:650px){html body .wb-social-rail{gap:12px!important;}html body .wb-social-rail a.wb-social-link{flex:0 1 calc(50% - 6px)!important;padding:10px 8px!important;gap:8px!important;}html body .wb-social-rail a.wb-social-link .wb-social-name{font-size:14px!important;}}
