@@ -77,3 +77,7 @@ body.wb-inner-page.page-view #Blog1 .post-body>div { max-width:none!important; }
   #wb-site-header .wb-shell-wrap,#wb-site-footer .wb-shell-wrap { width:calc(100% - 32px); }
   body.wb-inner-page #page_body { width:calc(100% - 32px)!important; }
 }
+
+/* Remove the legacy reading-column cap, retaining photo and table frames. */
+html body.wb-inner-page #Blog1 .post-body { max-width:none!important;width:auto!important;margin-left:0!important;margin-right:0!important; }
+html body.wb-inner-page #Blog1 .post-body>div:not(.wb-product-image-frame):not(.wb-article-hero):not(.wb-comparison-scroll) { max-width:none!important;margin-left:0!important;margin-right:0!important; }
