@@ -1,6 +1,6 @@
 {
   "uk": {
-    "date": "2026-11-23",
+    "date": "2026-11-30",
     "dates": [
       "2026-10-03",
       "2026-10-05",
@@ -13,14 +13,15 @@
       "2026-11-02",
       "2026-11-09",
       "2026-11-16",
-      "2026-11-23"
+      "2026-11-23",
+      "2026-11-30"
     ],
-    "slug": "savvy-buyer-monday-subscriptions-finance-avoid-traps-uk-2026-11-23",
-    "title": "Savvy Buyer Monday: Common Traps to Avoid for Checking Subscriptions And Payment Plans (UK)",
-    "week": "2026-W48"
+    "slug": "savvy-buyer-monday-delivery-condition-before-you-shop-uk-2026-11-30",
+    "title": "Savvy Buyer Monday: Before You Shop for Protecting Yourself At Delivery (UK)",
+    "week": "2026-W49"
   },
   "us": {
-    "date": "2026-11-23",
+    "date": "2026-11-30",
     "dates": [
       "2026-10-03",
       "2026-10-05",
@@ -33,10 +34,11 @@
       "2026-11-02",
       "2026-11-09",
       "2026-11-16",
-      "2026-11-23"
+      "2026-11-23",
+      "2026-11-30"
     ],
-    "slug": "savvy-buyer-monday-subscriptions-finance-avoid-traps-us-2026-11-23",
-    "title": "Savvy Buyer Monday: Common Traps to Avoid for Checking Subscriptions And Payment Plans (US)",
-    "week": "2026-W48"
+    "slug": "savvy-buyer-monday-delivery-condition-before-you-shop-us-2026-11-30",
+    "title": "Savvy Buyer Monday: Before You Shop for Protecting Yourself At Delivery (US)",
+    "week": "2026-W49"
   }
 }
