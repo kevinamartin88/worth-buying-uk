@@ -2185,7 +2185,9 @@ def build_article(
     )
 
     trend_title_phrase = trend_keyword_for_title(topic, trend_signal)
-    title_subject = trend_title_phrase or display
+    # Search queries remain keyword evidence, not sentence-ready headlines.
+    # Curated regional subjects preserve grammar, plurals and brand spelling.
+    title_subject = display
     title = ctr_title(title_subject, region, year, picks if live else [])
     source_sha = f"{datetime.now(LONDON_TZ).date().isoformat()}-{key}-{market}-daily-v7"
     primary_keyword = f"best {title_subject.lower()} {region.lower()} {year}"
@@ -2426,7 +2428,6 @@ def main() -> None:
             slug_override=unique_slug,
         )
         if refreshing:
-            article["title"] = article["title"] + " | " + now.strftime("%-d %B %Y") + " Buying Update"
             article["pinterest_title"] = article["title"]
             article["_seo"]["description"] = str(article["_seo"].get("description") or "") + " Updated " + today + "."
         target = article_dir / f"{article['slug']}.json"
@@ -2490,6 +2491,7 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+
 
 
 

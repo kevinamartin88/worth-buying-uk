@@ -20,7 +20,7 @@ def item(price, feedback=99.5, count=5000, condition="New"):
 
 def test_ctr_title_uses_current_shortlist_and_price_range():
     rows = [item(49), item(79), item(129)]
-    assert ctr_title("Air Fryers", "UK", 2026, rows) == "3 Best Air Fryers UK 2026: Picks from £49–£129"
+    assert ctr_title("Air Fryers", "UK", 2026, rows) == "3 Air Fryers to Compare in the UK (2026): £49–£129"
     description = ctr_description("Air Fryers", "UK", 2026, rows)
     assert "Amazon and eBay checks" in description
     assert len(description) <= 155
@@ -34,6 +34,17 @@ def test_pick_badges_and_scores_are_data_led():
     assert "Best value" in labels
     scores = [worth_buying_score(row, rows, flags[i]) for i, row in enumerate(rows)]
     assert all(50 <= score <= 98 for score in scores)
+
+
+def test_titles_do_not_count_a_plural_topic_as_one_product_or_join_from_to_a_range():
+    for region in ('UK', 'USA'):
+        for count in (0, 1, 2, 4):
+            title = ctr_title('USB-C Chargers', region, 2026, [item(30)] * count)
+            assert 'USB-C Chargers' in title
+            assert f'in the {region}' in title or f'for the {region}' in title
+            assert 'Picks from' not in title
+            if count < 3:
+                assert title.startswith('USB-C Chargers Buying Guide')
 
 
 def test_pros_cons_and_buyer_fit_do_not_claim_hands_on_testing():
@@ -61,3 +72,4 @@ def test_traffic_opportunity_rewards_seasonality_and_longer_intent():
         query="tv",
     )
     assert seasonal > broad
+

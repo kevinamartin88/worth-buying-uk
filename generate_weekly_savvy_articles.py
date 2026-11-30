@@ -177,6 +177,35 @@ ANGLES = (
     ("final-checklist", "The Final Five-Minute Checklist", "make a calm final check before committing money"),
 )
 
+# Complete editorial phrases avoid joining a preposition to a gerund, such as
+# "Before You Shop for Protecting Yourself At Delivery". Keep slugs and the
+# rotation independent of headlines so copy fixes never create duplicate posts.
+ADVICE_HEADLINES = {
+    "fake-discounts": "How to spot fake discounts",
+    "reviews": "How to read product reviews critically",
+    "total-cost": "How to calculate the full cost of owning a product",
+    "returns-warranties": "How to check returns and warranties",
+    "refurbished-used": "How to buy refurbished, open-box or used products",
+    "seller-checks": "How to check an unfamiliar seller",
+    "specifications": "How to compare product specifications",
+    "price-comparison": "How to compare prices fairly",
+    "repairability": "How to check repairability and product support",
+    "safety-authenticity": "How to check product safety and authenticity",
+    "subscriptions-finance": "How to check subscriptions and payment plans",
+    "delivery-condition": "How to protect yourself when a delivery arrives",
+    "needs-checklist": "How to turn your needs into a buying checklist",
+}
+
+
+def advice_headline(theme: dict, angle_slug: str) -> str:
+    headline = ADVICE_HEADLINES.get(theme["slug"], "Practical shopping checks")
+    suffix = {
+        "compare-options": "A comparison checklist",
+        "avoid-traps": "Common traps to avoid",
+        "final-checklist": "Your final checklist",
+    }.get(angle_slug)
+    return f"{headline}: {suffix}" if suffix else headline
+
 
 def slugify(value: str) -> str:
     return re.sub(r"[^a-z0-9]+", "-", value.casefold()).strip("-")
@@ -231,7 +260,8 @@ def build_article(market: str, publish_date: date) -> dict:
     region = details["region"]
     edition = publish_date.strftime("%A")
     edition_slug = edition.casefold()
-    title = f"Savvy Buyer {edition}: {angle_title} for {theme['name'].title()} ({region})"
+    headline = advice_headline(theme, angle_slug)
+    title = f"Savvy Buyer {edition}: {headline} ({region})"
     slug = slugify(
         f"savvy-buyer-{edition_slug}-{theme['slug']}-{angle_slug}-{market}-{publish_date.isoformat()}"
     )
@@ -286,11 +316,11 @@ def build_article(market: str, publish_date: date) -> dict:
         "pinterest_enabled": True,
         "pinterest_title": title,
         "pinterest_subtitle": f"A practical buying checklist for {theme['name']}",
-        "x_image_title": f"Savvy Buyer: {angle_title}",
+        "x_image_title": headline,
         "x_kicker": f"SAVVY BUYER {edition.upper()}",
         "x_subtitle": f"This week's guide to {theme['name']}",
         "x_text": (
-            f"🛒 Savvy Buyer {edition}: {angle_title}\n\n"
+            f"🛒 Savvy Buyer {edition}: {headline}\n\n"
             f"A practical guide to {theme['name']}—what to check, warning signs to notice, "
             f"and a five-minute checklist before you buy.\n\nRead the full guide 👇\n{{url}}\n"
             "#BuyingTips #SavvyShopping"
@@ -375,3 +405,4 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+
