@@ -473,6 +473,9 @@ def related_guides(
 ) -> list[dict]:
     state = load_json(published_state_path(market))
     article_dir = published_article_dir(market)
+    from src.site_pages import article_topic, TOPIC_TO_CLUSTER
+    current_topic = article_topic({'title': display}, current_slug)
+    current_cluster = TOPIC_TO_CLUSTER.get(current_topic, '')
     target_tokens = meaningful_tokens(display, query, category)
     candidates: list[tuple[int, str, dict]] = []
 
@@ -487,6 +490,7 @@ def related_guides(
             continue
 
         candidate_category = str(entry.get("primary_category", "")).strip()
+        source_article = {}
         source_file = str(entry.get("source_file", "")).strip()
         if source_file:
             source_path = article_dir / source_file
@@ -502,15 +506,21 @@ def related_guides(
                 except (OSError, json.JSONDecodeError):
                     pass
 
-        score = 0
-        if candidate_category and candidate_category == category:
+        candidate_topic = article_topic({**source_article, 'title': title}, slug)
+        candidate_cluster = TOPIC_TO_CLUSTER.get(candidate_topic, '')
+        same_topic = bool(current_topic and current_topic == candidate_topic)
+        same_cluster = bool(current_cluster and current_cluster == candidate_cluster)
+        specific_category = category not in {'Home & Kitchen', 'Seasonal'} and candidate_category == category
+        if not (same_topic or same_cluster or specific_category):
+            continue
+        score = 8 * int(same_topic) + 4 * int(same_cluster)
+        if specific_category:
             score += 5
 
         candidate_tokens = meaningful_tokens(title, candidate_category)
         score += len(target_tokens & candidate_tokens) * 2
 
-        # Keep a few useful same-market fallbacks even when the topic overlap is
-        # weak, but always rank genuinely related guides first.
+        # Match product context before using title words to rank related guides.
         candidates.append(
             (
                 score,
@@ -2491,6 +2501,7 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+
 
 
 
