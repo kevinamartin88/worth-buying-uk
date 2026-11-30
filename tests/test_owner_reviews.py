@@ -1,5 +1,6 @@
 from datetime import date
 import json
+import pytest
 
 from src.owner_reviews import owner_review_html, EVIDENCE_PATH
 
@@ -114,6 +115,40 @@ def test_comparison_and_owner_feedback_fail_open_when_optional_research_is_missi
     assert reviews.product_comparison_html([None, None], 'uk') == ''
 
 
+@pytest.mark.parametrize('market,host', [('uk', 'www.ebay.co.uk'), ('us', 'www.ebay.com')])
+def test_new_comparison_keeps_condition_and_listing_button_readable(market, host):
+    from html.parser import HTMLParser
+    from src.owner_reviews import product_comparison_html
+    class TableMarkup(HTMLParser):
+        def __init__(self):
+            super().__init__()
+            self.elements, self.headings = [], []
+            self.in_heading = False
+        def handle_starttag(self, tag, attrs):
+            self.elements.append((tag, dict(attrs)))
+            if tag == 'th':
+                self.in_heading = True
+                self.headings.append('')
+        def handle_endtag(self, tag):
+            if tag == 'th':
+                self.in_heading = False
+        def handle_data(self, data):
+            if self.in_heading:
+                self.headings[-1] += data
+    rows = [{'title': 'First product', 'condition': 'Certified - Refurbished',
+             'itemWebUrl': 'https://' + host + '/itm/123'},
+            {'title': 'Second product', 'condition': 'New'}]
+    markup = TableMarkup()
+    markup.feed(product_comparison_html(rows, market, evidence=[]))
+    wrapper = next(attrs for tag, attrs in markup.elements if attrs.get('class') == 'wb-comparison-scroll')
+    assert wrapper['tabindex'] == '0' and 'overflow-x:auto' in wrapper['style']
+    assert 'min-width:1080px' in next(attrs['style'] for tag, attrs in markup.elements if tag == 'table')
+    assert markup.headings == ['Product', 'Specification differences', 'Included package', 'Condition', 'Sources']
+    assert all('word-break:normal' in attrs['style'] for tag, attrs in markup.elements if tag in ('th','td'))
+    assert 'min-width:140px' in [attrs['style'] for tag, attrs in markup.elements if tag == 'th'][3]
+    assert 'white-space:nowrap' in next(attrs['style'] for tag, attrs in markup.elements if tag == 'a')
+
+
 def test_curated_guide_refresh_keeps_research_but_not_old_daily_promotion():
     from src.owner_reviews import preserve_researched_guide
     previous = {'slug': 'guide', 'title': 'Researched guide', 'content_html': '<p>Linked customer reports</p>',
@@ -128,3 +163,4 @@ def test_curated_guide_refresh_keeps_research_but_not_old_daily_promotion():
     assert result['_promotion'] == fresh['_promotion'] and result['source_sha'] == 'new-source'
     assert result['slug'] == 'guide' and result['_generator']['pick_count'] == 2
     assert preserve_researched_guide(fresh, {**previous, 'slug': 'different'}) == fresh
+

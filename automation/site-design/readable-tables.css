@@ -1,0 +1,37 @@
+/* Scoped article-table presentation; no publisher or content changes. */
+.post-body div:has(> table),
+.post-body section:has(> table) {
+  max-width: 100% !important;
+  overflow-x: auto !important;
+  -webkit-overflow-scrolling: touch;
+}
+.post-body table {
+  table-layout: auto !important;
+  min-width: 620px !important;
+  max-width: none !important;
+}
+.post-body table th,
+.post-body table td {
+  word-break: normal !important;
+  overflow-wrap: normal !important;
+  hyphens: none !important;
+  vertical-align: top !important;
+  line-height: 1.6 !important;
+  white-space: normal !important;
+}
+.post-body table th { min-width: 140px; }
+.post-body table a {
+  white-space: nowrap !important;
+  word-break: normal !important;
+  overflow-wrap: normal !important;
+  display: inline-block;
+  width: auto !important;
+  min-width: max-content !important;
+  max-width: none !important;
+}
+.post-body table:has(th:nth-child(5)) { min-width: 1080px !important; }
+.post-body table:has(th:nth-child(5)) th:nth-child(1) { min-width: 200px; }
+.post-body table:has(th:nth-child(5)) th:nth-child(2) { min-width: 320px; }
+.post-body table:has(th:nth-child(5)) th:nth-child(3) { min-width: 160px; }
+.post-body table:has(th:nth-child(5)) th:nth-child(4) { min-width: 140px; }
+.post-body table:has(th:nth-child(5)) th:nth-child(5) { min-width: 160px; }

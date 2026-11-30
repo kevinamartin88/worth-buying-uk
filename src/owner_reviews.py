@@ -68,7 +68,7 @@ def _product_comparison_html(items, market, *, evidence=None, today=None):
         source_url = str(item.get('itemWebUrl') or '')
         source_parts = urlsplit(source_url)
         allowed = {'ebay.co.uk', 'www.ebay.co.uk'} if market == 'uk' else {'ebay.com', 'www.ebay.com'}
-        source = (f'<a href="{esc(source_url)}" rel="sponsored nofollow" data-wb-retailer="ebay" '
+        source = (f'<a href="{esc(source_url)}" style="white-space:nowrap;word-break:normal;display:inline-block" rel="sponsored nofollow" data-wb-retailer="ebay" '
                   'data-wb-placement="comparison-source">Listing details</a>'
                   if source_parts.scheme == 'https' and source_parts.hostname in allowed
                   and not source_parts.username and not source_parts.password else '')
@@ -76,14 +76,14 @@ def _product_comparison_html(items, market, *, evidence=None, today=None):
             source += f' · <a href="{esc(spec_source)}">Product specifications</a>'
         cells = [esc(item.get('title') or 'Product'), esc(details or 'Compare the exact model specification on the listing'),
                  esc(package or 'Confirm the contents shown by this seller'), esc(condition), source]
-        rows.append('<tr>' + ''.join('<td style="border:1px solid #dfe6ee;padding:10px;vertical-align:top">'+cell+'</td>' for cell in cells) + '</tr>')
+        rows.append('<tr>' + ''.join('<td style="border:1px solid #dfe6ee;padding:10px;vertical-align:top;word-break:normal;overflow-wrap:normal;hyphens:none">'+cell+'</td>' for cell in cells) + '</tr>')
     headings = ['Product', 'Specification differences', 'Included package', 'Condition', 'Sources']
     return ('<section class="wb-product-comparison"><h2>Compare the products side by side</h2>'
             '<p>Match the model, specification and included package before comparing price. '
             'Listing details are seller-stated; linked product specifications are identified separately. '
             'Seller feedback describes the transaction, not product performance.</p>'
-            '<div style="overflow-x:auto"><table style="width:100%;min-width:720px;border-collapse:collapse"><thead><tr>'
-            + ''.join(f'<th scope="col" style="text-align:left;padding:10px;background:#f6f8fb;color:#082f5b">{h}</th>' for h in headings)
+            '<div class="wb-comparison-scroll" role="region" aria-label="Product comparison" tabindex="0" style="max-width:100%;overflow-x:auto"><table style="width:100%;min-width:1080px;table-layout:auto;border-collapse:collapse"><thead><tr>'
+            + ''.join(f'<th scope="col" style="text-align:left;min-width:{width}px;padding:10px;background:#f6f8fb;color:#082f5b;word-break:normal;overflow-wrap:normal;hyphens:none">{h}</th>' for h, width in zip(headings, (200, 320, 160, 140, 160)))
             + '</tr></thead><tbody>' + ''.join(rows) + '</tbody></table></div></section>')
 
 
