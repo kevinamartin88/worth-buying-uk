@@ -361,18 +361,31 @@ def _style_marker(output: Path) -> Path:
     return output.with_name(output.name + ".style")
 
 
+def _hero_copy_fingerprint(article: dict) -> str:
+    # Track visual copy independently of the JPG's previous text overlay.
+    copy = {key: article.get(key) for key in (
+        "title", "x_image_title", "hero_image_kicker", "pinterest_subtitle",
+        "hero_visual_revision", "_promotion"
+    )}
+    return hashlib.sha256(json.dumps(copy, sort_keys=True).encode()).hexdigest()
+
+
 def _is_current_style(output: Path, article: dict) -> bool:
     marker = _style_marker(output)
     if not output.exists() or not marker.exists():
         return False
     try:
-        return marker.read_text(encoding="utf-8").strip() == _article_style_version(article)
+        copy_marker = output.with_name(output.name + ".copy")
+        copy_current = (not copy_marker.exists() or
+                        copy_marker.read_text(encoding="utf-8").strip() == _hero_copy_fingerprint(article))
+        return (copy_current and marker.read_text(encoding="utf-8").strip() == _article_style_version(article))
     except OSError:
         return False
 
 
 def _write_style_marker(output: Path, article: dict) -> None:
     _style_marker(output).write_text(_article_style_version(article) + "\n", encoding="utf-8")
+    output.with_name(output.name + ".copy").write_text(_hero_copy_fingerprint(article) + "\n", encoding="utf-8")
 
 
 def _visual_direction(article: dict) -> str:
@@ -930,6 +943,36 @@ def _air_fryer_product_candidate(article: dict) -> tuple[str, str] | None:
     return None
 
 
+def _save_clean_product_hero(image_bytes: bytes, output: Path, article: dict, market: str) -> None:
+    """Keep the real product intact, with the short editorial headline and open space."""
+    canvas = Image.new("RGB", (OUTPUT_WIDTH, OUTPUT_HEIGHT), "white")
+    with Image.open(io.BytesIO(image_bytes)) as source:
+        product = source.convert("RGBA")
+        product.thumbnail((680, 680), Image.Resampling.LANCZOS)
+        canvas.paste(product, (60 + (680 - product.width) // 2,
+                               (OUTPUT_HEIGHT - product.height) // 2), product)
+    draw = ImageDraw.Draw(canvas)
+    x, width = 810, 680
+    brand_font = _load_font(29, bold=True)
+    draw.text((x, 100), _brand_name(market), font=brand_font, fill=NAVY)
+    kicker = _overlay_kicker(article)
+    kicker_font = _fit_single_line_font(draw, kicker, max_width=width - 40,
+                                        start_size=25, minimum_size=18)
+    kw, kh = _measure(draw, kicker, kicker_font)
+    draw.rounded_rectangle((x, 170, x + kw + 40, 170 + kh + 26), radius=14, fill=TEAL)
+    draw.text((x + 20, 180), kicker, font=kicker_font, fill=WHITE)
+    title_font, lines = _fit_title(draw, _overlay_title(article), max_width=width)
+    y = 290
+    step = _measure(draw, "Ag", title_font)[1] + 22
+    for line in lines:
+        draw.text((x, y), line, font=title_font, fill=NAVY)
+        y += step
+    draw.rounded_rectangle((x, y + 22, x + 190, y + 30), radius=4, fill=YELLOW)
+    output.parent.mkdir(parents=True, exist_ok=True)
+    canvas.save(output, format="JPEG", quality=91, optimize=True)
+    _write_style_marker(output, article)
+
+
 def _save_air_fryer_product_hero(
     image_bytes: bytes,
     output: Path,
@@ -937,242 +980,5 @@ def _save_air_fryer_product_hero(
     market: str,
 ) -> None:
     """Build a deterministic hero from a real basket-style product image."""
-    with Image.open(io.BytesIO(image_bytes)) as product:
-        product = product.convert("RGB")
-        canvas = Image.new("RGB", (OUTPUT_WIDTH, OUTPUT_HEIGHT), (244, 247, 250))
-        panel = Image.new("RGB", (900, OUTPUT_HEIGHT), (255, 255, 255))
-        fitted = ImageOps.contain(
-            product,
-            (820, 820),
-            method=Image.Resampling.LANCZOS,
-        )
-        x = max(0, (panel.width - fitted.width) // 2)
-        y = max(0, (panel.height - fitted.height) // 2)
-        panel.paste(fitted, (x, y))
-        canvas.paste(panel, (0, 0))
-        _save_branded_image(canvas, output, article, market)
+    _save_clean_product_hero(image_bytes, output, article, market)
 
-
-def _generate_air_fryer_product_hero(
-    article: dict,
-    market: str,
-    output: Path,
-) -> bool:
-    candidate = _air_fryer_product_candidate(article)
-    if candidate is None:
-        return False
-
-    image_url, title = candidate
-    response = requests.get(
-        image_url,
-        timeout=REQUEST_TIMEOUT,
-        headers={"User-Agent": "WorthBuyingVisualGenerator/4.3"},
-    )
-    response.raise_for_status()
-    _save_air_fryer_product_hero(response.content, output, article, market)
-    print(f"[air-fryer-product-hero] {title}")
-    return True
-
-
-def image_request_payload(article: dict, market: str) -> dict:
-    """Use the selected model's input contract, not another model's options."""
-    prompt = build_prompt(article, market)
-    if MODEL == "@cf/black-forest-labs/flux-1-schnell":
-        # Schnell has no negative_prompt input. Put visual exclusions in the
-        # supported prompt and avoid asking it to reproduce an article headline.
-        subject = re.sub(r"\b(?:best|worth buying|buying update)\b", "", str(article.get("title", "household products")), flags=re.I)
-        subject = re.sub(r"\b20\d\d\b|[£$]\d+(?:[.,]\d+)?", "", subject)
-        prompt = ("Photograph only: no text, lettering, words, numbers, logos, labels, captions, "
-                  "banners, graphic panels or watermarks anywhere. "
-                  f"Photograph the physical products described by this subject: {subject[:250]}. "
-                  + _visual_direction(article)[:1100]
-                  + " Natural lighting, realistic materials, restrained commercial photography. "
-                  "Place the products on the left; leave the right side as simple photographic background. "
-                  "Do not design a poster, cover, infographic or advertisement. No typography.")
-        return {"prompt": prompt[:2048], "steps": 4}
-    return {"prompt": prompt, "negative_prompt": negative_prompt(article),
-            "width": GEN_WIDTH, "height": GEN_HEIGHT, "seed": _seed_for(article, market)}
-
-
-def _generate_verified_product_hero(article: dict, market: str, output=None) -> bool:
-    """Prefer an actual advertised product over a synthesized product scene."""
-    from html.parser import HTMLParser
-    from src.product_image_quality import checked_product_image, is_ebay_image
-    from cloud_editorial import create_hero
-    class Photos(HTMLParser):
-        def __init__(self):
-            super().__init__()
-            self.photos = []
-        def handle_starttag(self, tag, attrs):
-            data = dict(attrs)
-            if tag == 'img' and data.get('alt') and is_ebay_image(data.get('src', '')):
-                self.photos.append(data)
-    photos = Photos()
-    photos.feed(article.get('content_html', ''))
-    for photo in photos.photos:
-        try:
-            url, _, _ = checked_product_image(photo['src'])
-            create_hero(article, market, [{'item': {'image': {'imageUrl': url}}}], output=output)
-            print('[verified-product-hero]', article['slug'])
-            return True
-        except (requests.RequestException, RuntimeError, ValueError, OSError):
-            continue
-    return False
-
-
-def generate_image(
-    article: dict,
-    market: str,
-    output: Path,
-    account_id: str,
-    api_token: str,
-    force: bool = False,
-) -> bool:
-    if output.exists() and not force:
-        if _is_current_style(output, article):
-            return False
-        # The saved JPG already contains its previous text overlay. Regenerate
-        # the clean AI background before applying a changed layout, otherwise
-        # old and new headlines would be layered on top of one another.
-
-    source = curated_background(article, market)
-    if source:
-        # Dates, titles and Prime cleanup reuse the reviewed photo, even on force.
-        with Image.open(source) as image:
-            _save_branded_image(image, output, article, market)
-        return True
-
-    # Air-fryer guides use a verified basket-style retailer product photo
-    # rather than trusting a generative model to distinguish a drawer air fryer
-    # from an oven-style appliance. If no suitable product photo is available,
-    # refuse generation when neither a reviewed source nor product photo exists.
-    if _has_any(_topic_haystack(article), "air fryer", "air-fryer"):
-        try:
-            if _generate_air_fryer_product_hero(article, market, output):
-                return True
-        except Exception as exc:
-            print(
-                f"[air-fryer-product-hero-warning] {article.get('slug', '')}: "
-                f"{type(exc).__name__}: {exc}"
-            )
-
-    if _has_any(_topic_haystack(article), "air fryer", "air-fryer"):
-        raise RuntimeError("No reviewed air-fryer source or suitable retailer photo; refusing diffusion fallback")
-
-    if _generate_verified_product_hero(article, market, output):
-        _write_style_marker(output, article)
-        return True
-
-    if not account_id or not api_token:
-        raise RuntimeError(
-            "Cloudflare credentials are required to generate a new AI background."
-        )
-
-    endpoint = (
-        f"https://api.cloudflare.com/client/v4/accounts/{account_id}"
-        f"/ai/run/{MODEL}"
-    )
-    payload = image_request_payload(article, market)
-
-    response = requests.post(
-        endpoint,
-        json=payload,
-        timeout=REQUEST_TIMEOUT,
-        headers={
-            "Authorization": f"Bearer {api_token}",
-            "Content-Type": "application/json",
-            "User-Agent": "WorthBuyingVisualGenerator/4.2",
-        },
-    )
-    response.raise_for_status()
-
-    image_bytes = _extract_image_bytes(response)
-    _save_generated_image(image_bytes, output, article, market)
-    return True
-
-
-def _make_safe_fallback_hero(article: dict, market: str, target: Path) -> None:
-    """Reliable non-photographic fallback; never invent a picture of a product."""
-    from PIL import ImageDraw, ImageFont
-    import textwrap
-
-    canvas = Image.new("RGB", (OUTPUT_WIDTH, OUTPUT_HEIGHT), NAVY)
-    draw = ImageDraw.Draw(canvas)
-    draw.rectangle((0, 0, OUTPUT_WIDTH, 26), fill=TEAL)
-    draw.rounded_rectangle((90, 115, 1510, 790), radius=45, fill=DEEP_NAVY, outline=TEAL, width=5)
-    try:
-        font = ImageFont.truetype("DejaVuSans-Bold.ttf", 83)
-        small = ImageFont.truetype("DejaVuSans.ttf", 34)
-    except OSError:
-        font = ImageFont.load_default()
-        small = font
-    title = str(article.get("title") or article.get("slug") or "Buying guide").strip()
-    lines = textwrap.wrap(title, width=27, break_long_words=False)[:5]
-    y = 255
-    for line in lines:
-        draw.text((150, y), line, fill=WHITE, font=font)
-        y += 105
-    draw.text((150, 165), "WORTH BUYING " + market.upper(), fill=TEAL, font=small)
-    draw.text((150, 710), "Independent buying guide | Compare current retailer offers", fill=MUTED_WHITE, font=small)
-    target.parent.mkdir(parents=True, exist_ok=True)
-    canvas.save(target, "JPEG", quality=92, optimize=True)
-
-
-def generate_market(market: str, force: bool = False) -> int:
-    if market not in {"uk", "us"}:
-        raise ValueError("market must be 'uk' or 'us'")
-
-    account_id = os.getenv("CLOUDFLARE_ACCOUNT_ID", "").strip()
-    api_token = os.getenv("CLOUDFLARE_API_TOKEN", "").strip()
-
-    article_dir = ROOT / ("articles" if market == "uk" else "articles-us")
-    output_dir = ROOT / "assets" / "ai" / market
-    if not article_dir.exists():
-        return 0
-
-    count = 0
-    for path in sorted(article_dir.glob("*.json")):
-        article = json.loads(path.read_text(encoding="utf-8"))
-        if article.get("ai_visual_enabled", True) is False:
-            continue
-        if str(article.get("mode", "publish")).strip().lower() != "publish":
-            continue
-
-        slug = str(article["slug"]).strip()
-        target = output_dir / f"{slug}.jpg"
-
-        if (not target.exists() and (not account_id or not api_token)
-                and not curated_configuration(market, slug)):
-            print(
-                f"[ai-visual-skip] {slug}: Cloudflare credentials are not configured "
-                "and no existing AI background is available."
-            )
-            continue
-
-        try:
-            changed = generate_image(
-                article,
-                market,
-                target,
-                account_id=account_id,
-                api_token=api_token,
-                force=force,
-            )
-        except Exception as exc:
-            # Visuals enhance publishing but must never block a valid article.
-            print(f"[ai-visual-warning] {slug}: {type(exc).__name__}: {exc}")
-            try:
-                _make_safe_fallback_hero(article, market, target)
-                count += 1
-                print(f"[ai-visual-fallback] {target.relative_to(ROOT)}: safe branded artwork")
-            except Exception as fallback_exc:
-                print(f"[ai-visual-fallback-error] {slug}: {fallback_exc}")
-            continue
-
-        if changed:
-            count += 1
-            print(f"[ai-visual] {target.relative_to(ROOT)}")
-        else:
-            print(f"[ai-visual-skip] {target.relative_to(ROOT)} already has current branding")
-
-    return count
