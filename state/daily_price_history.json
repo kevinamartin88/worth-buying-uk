@@ -11647,7 +11647,7 @@
   },
   "daily|us|v1|135834794086|0": {
     "article_slug": "best-cordless-vacuums-worth-buying-us-2026",
-    "last_attempt_date": "2026-11-23",
+    "last_attempt_date": "2026-11-30",
     "observations": [
       {
         "currency": "USD",
@@ -11726,6 +11726,12 @@
         "date": "2026-11-23",
         "price": 249.0,
         "ts": "2026-11-23T09:10:44.898488+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-11-30",
+        "price": 249.0,
+        "ts": "2026-11-30T21:32:34.130705+00:00"
       }
     ],
     "title": "Shark Ip3251 Cordless Vacuum Cleaner Powerdetect Clean/ Empty System Dark Gray",
@@ -11925,6 +11931,20 @@
     "title": "LawnMaster MEB1216K Electric Lawn Mower 16-Inch 12AMP Corded Lightweight Compact",
     "tracking_status": "active"
   },
+  "daily|us|v1|137189643702|0": {
+    "article_slug": "best-cordless-vacuums-worth-buying-us-2026",
+    "last_attempt_date": "2026-11-30",
+    "observations": [
+      {
+        "currency": "USD",
+        "date": "2026-11-30",
+        "price": 107.99,
+        "ts": "2026-11-30T21:32:34.130705+00:00"
+      }
+    ],
+    "title": "Kenmore DS1030 2-in-1 Cordless Vacuum Cleaner  LED 2-SpeedSuction Pet Hair White",
+    "tracking_status": "active"
+  },
   "daily|us|v1|137227272209|0": {
     "article_slug": "best-steam-mops-worth-buying-us",
     "last_attempt_date": "2026-11-26",
@@ -12075,13 +12095,19 @@
   },
   "daily|us|v1|137718426188|0": {
     "article_slug": "best-coffee-machines-worth-buying-us-2026",
-    "last_attempt_date": "2026-11-20",
+    "last_attempt_date": "2026-11-30",
     "observations": [
       {
         "currency": "USD",
         "date": "2026-11-20",
         "price": 79.99,
         "ts": "2026-11-20T14:56:05.120761+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-11-30",
+        "price": 79.99,
+        "ts": "2026-11-30T21:32:45.181477+00:00"
       }
     ],
     "title": "Ninja R-CFP150CO DualBrew Grounds & Pods Hot & Iced Coffee Maker - Refurbished",
@@ -15209,6 +15235,20 @@
     "title": "KAUKKO Men Canvas Backpack Rucksack Bag Camping Travel School Satchel Outdoor ",
     "tracking_status": "active"
   },
+  "daily|us|v1|204158812500|0": {
+    "article_slug": "best-ssds-worth-buying-us-2026",
+    "last_attempt_date": "2026-11-30",
+    "observations": [
+      {
+        "currency": "USD",
+        "date": "2026-11-30",
+        "price": 129.99,
+        "ts": "2026-11-30T21:32:38.101236+00:00"
+      }
+    ],
+    "title": "PNY - CS900 1TB Internal SSD SATA",
+    "tracking_status": "active"
+  },
   "daily|us|v1|205117450775|0": {
     "article_slug": "best-lawn-mowers-worth-buying-us",
     "last_attempt_date": "2026-11-22",
@@ -15585,7 +15625,7 @@
   },
   "daily|us|v1|206677160893|0": {
     "article_slug": "best-air-fryers-worth-buying-us-2026",
-    "last_attempt_date": "2026-11-23",
+    "last_attempt_date": "2026-11-30",
     "observations": [
       {
         "currency": "USD",
@@ -15616,6 +15656,12 @@
         "date": "2026-11-23",
         "price": 58.99,
         "ts": "2026-11-23T09:10:50.669575+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-11-30",
+        "price": 58.99,
+        "ts": "2026-11-30T21:32:41.780991+00:00"
       }
     ],
     "title": "PowerXL 8qt Air Max Air Fryer",
@@ -15673,6 +15719,20 @@
       }
     ],
     "title": "Nintendo Switch V1 32GB Handheld Home Video Game Console Only HAC-001*",
+    "tracking_status": "active"
+  },
+  "daily|us|v1|206731280031|0": {
+    "article_slug": "best-air-fryers-worth-buying-us-2026",
+    "last_attempt_date": "2026-11-30",
+    "observations": [
+      {
+        "currency": "USD",
+        "date": "2026-11-30",
+        "price": 127.49,
+        "ts": "2026-11-30T21:32:41.780991+00:00"
+      }
+    ],
+    "title": "Cuisinart Air Fryer Toaster Oven 7-in-1 1800W CTOA-122NAS",
     "tracking_status": "active"
   },
   "daily|us|v1|221605928059|0": {
@@ -17707,6 +17767,20 @@
     "title": "Car Windshield 14'' Long Mount Holder Suction Cup Gooseneck 360°Cell Phone Stand",
     "tracking_status": "active"
   },
+  "daily|us|v1|287249017899|0": {
+    "article_slug": "best-coffee-machines-worth-buying-us-2026",
+    "last_attempt_date": "2026-11-30",
+    "observations": [
+      {
+        "currency": "USD",
+        "date": "2026-11-30",
+        "price": 59.99,
+        "ts": "2026-11-30T21:32:45.181477+00:00"
+      }
+    ],
+    "title": "bella PRO MultiBrew 12-Cup Drip & Single-Serve Coffee Maker - Black Stainless OB",
+    "tracking_status": "active"
+  },
   "daily|us|v1|287307047444|0": {
     "article_slug": "best-refurbished-cordless-drills-worth-buying-us",
     "last_attempt_date": "2026-11-18",
@@ -18013,7 +18087,7 @@
   },
   "daily|us|v1|298655037705|0": {
     "article_slug": "best-coffee-machines-worth-buying-us-2026",
-    "last_attempt_date": "2026-11-23",
+    "last_attempt_date": "2026-11-30",
     "observations": [
       {
         "currency": "USD",
@@ -18026,6 +18100,12 @@
         "date": "2026-11-23",
         "price": 197.41,
         "ts": "2026-11-23T09:10:53.589652+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-11-30",
+        "price": 197.41,
+        "ts": "2026-11-30T21:32:45.181477+00:00"
       }
     ],
     "title": "Professional Espresso Coffee Maker for Home,with Milk Frother for Latte",
@@ -18827,9 +18907,37 @@
     "title": "2Pcs Usb Power Cord Compatible With Fire Tv Stick,roku Streaming Stick",
     "tracking_status": "active"
   },
+  "daily|us|v1|314891212200|0": {
+    "article_slug": "best-ssds-worth-buying-us-2026",
+    "last_attempt_date": "2026-11-30",
+    "observations": [
+      {
+        "currency": "USD",
+        "date": "2026-11-30",
+        "price": 227.99,
+        "ts": "2026-11-30T21:32:38.101236+00:00"
+      }
+    ],
+    "title": "Netac Internal SSD 2TB Solid State Drive M.2 2280 PCIe Gen3.0 NVMe 3100MB/s",
+    "tracking_status": "active"
+  },
+  "daily|us|v1|315351046468|0": {
+    "article_slug": "best-ssds-worth-buying-us-2026",
+    "last_attempt_date": "2026-11-30",
+    "observations": [
+      {
+        "currency": "USD",
+        "date": "2026-11-30",
+        "price": 88.2,
+        "ts": "2026-11-30T21:32:38.101236+00:00"
+      }
+    ],
+    "title": "Netac 1TB Portable SSD USB3.0 Gen2 10Gbps Type-C External Solid State Drive",
+    "tracking_status": "active"
+  },
   "daily|us|v1|315403607769|0": {
     "article_slug": "best-coffee-machines-worth-buying-us-2026",
-    "last_attempt_date": "2026-11-23",
+    "last_attempt_date": "2026-11-30",
     "observations": [
       {
         "currency": "USD",
@@ -18902,6 +19010,12 @@
         "date": "2026-11-23",
         "price": 79.95,
         "ts": "2026-11-23T09:10:53.589652+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-11-30",
+        "price": 79.95,
+        "ts": "2026-11-30T21:32:45.181477+00:00"
       }
     ],
     "title": "Ninja CFP105 DualBrew Hot & Iced Coffee Maker (Black)",
@@ -19875,6 +19989,20 @@
     "title": "ZOSI 8CH AI H.265+ 5MP Lite DVR 1080P Outdoor CCTV Home Security Camera System",
     "tracking_status": "active"
   },
+  "daily|us|v1|327271846548|0": {
+    "article_slug": "best-air-fryers-worth-buying-us-2026",
+    "last_attempt_date": "2026-11-30",
+    "observations": [
+      {
+        "currency": "USD",
+        "date": "2026-11-30",
+        "price": 110.0,
+        "ts": "2026-11-30T21:32:41.780991+00:00"
+      }
+    ],
+    "title": "Ninja FN103CO CRISPi Portable Glass Air Fryer, 5-in-1 Cooking System",
+    "tracking_status": "active"
+  },
   "daily|us|v1|327284424055|516059795042": {
     "article_slug": "affordable-homeware-for-students-us",
     "last_attempt_date": "2026-11-18",
@@ -20127,7 +20255,7 @@
   },
   "daily|us|v1|327448407121|0": {
     "article_slug": "best-cordless-vacuums-worth-buying-us-2026",
-    "last_attempt_date": "2026-11-23",
+    "last_attempt_date": "2026-11-30",
     "observations": [
       {
         "currency": "USD",
@@ -20146,6 +20274,12 @@
         "date": "2026-11-23",
         "price": 109.95,
         "ts": "2026-11-23T09:10:44.898488+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-11-30",
+        "price": 109.95,
+        "ts": "2026-11-30T21:32:34.130705+00:00"
       }
     ],
     "title": "Shark IX140 Lightweight Cordless Pet Stick Vacuum Blue",
@@ -22187,6 +22321,20 @@
     "title": "eufy Video Doorbell Add-On Chime Indoor Chime For eufy Doorbell E340/C30/C31",
     "tracking_status": "active"
   },
+  "daily|us|v1|389765280109|0": {
+    "article_slug": "best-air-fryers-worth-buying-us-2026",
+    "last_attempt_date": "2026-11-30",
+    "observations": [
+      {
+        "currency": "USD",
+        "date": "2026-11-30",
+        "price": 69.99,
+        "ts": "2026-11-30T21:32:41.780991+00:00"
+      }
+    ],
+    "title": "Rosewill 8-in-1 Portable Glass Air Fryer, 5.5QT & 1.6QT Dual Transparent Glass C",
+    "tracking_status": "active"
+  },
   "daily|us|v1|389768357407|0": {
     "article_slug": "best-bluetooth-speakers-worth-buying-us",
     "last_attempt_date": "2026-11-28",
@@ -23641,6 +23789,20 @@
     "title": "🔥Air Purifier for Home Bedroom Office Large Room Up to 2400Ft² Dust W/ 2 Filter",
     "tracking_status": "active"
   },
+  "daily|us|v1|800168869176|0": {
+    "article_slug": "best-ssds-worth-buying-us-2026",
+    "last_attempt_date": "2026-11-30",
+    "observations": [
+      {
+        "currency": "USD",
+        "date": "2026-11-30",
+        "price": 39.99,
+        "ts": "2026-11-30T21:32:38.101236+00:00"
+      }
+    ],
+    "title": "PNY CS900 250GB 2.5\" SATA III INTERNAL Solid State Drive (SSD) - SSD7CS900-250-R",
+    "tracking_status": "active"
+  },
   "daily|us|v1|800423363420|0": {
     "article_slug": "best-battery-chargers-worth-buying-us-2026-daily-2026-11-25",
     "last_attempt_date": "2026-11-25",
@@ -23887,13 +24049,19 @@
   },
   "daily|us|v1|860069680306|0": {
     "article_slug": "best-cordless-vacuums-worth-buying-us-2026",
-    "last_attempt_date": "2026-11-23",
+    "last_attempt_date": "2026-11-30",
     "observations": [
       {
         "currency": "USD",
         "date": "2026-11-23",
         "price": 89.95,
         "ts": "2026-11-23T09:10:44.898488+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-11-30",
+        "price": 89.95,
+        "ts": "2026-11-30T21:32:34.130705+00:00"
       }
     ],
     "title": "Hoover Excelerate Cordless Stick Vacuum Cleaner with Included Tools - BH59000V",
