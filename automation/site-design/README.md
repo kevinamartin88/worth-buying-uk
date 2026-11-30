@@ -21,3 +21,11 @@ All existing content links remain ordinary links. If category-photo enrichment f
 ## Publishing protections
 
 The existing UK/USA publishing workflows, concurrency queue, generation schedules, publication state and promotion tokens remain authoritative. Do not create an extra daily publishing run to test styling. Validate optional image fallback and table behavior with the existing content tests, then inspect normal publishing results. No new service dependency or required approval is introduced into daily publishing.
+
+## Reach and natural titles (30 November 2026)
+
+Both homepages now retain five permanent links to the detailed, sourced Amazon comparisons, alongside their automatic recent-post feed. Homepage WebSite and Organization structured data identifies the regional brand. Every recent-post card uses a real retailer product photo or a clean topic illustration when no suitable product photograph is available; text-heavy hero banners remain excluded. Older advice titles receive readable card labels without changing article URLs.
+
+Daily titles use curated regional product-category names rather than treating raw search queries as grammatical phrases. Advice titles use 13 complete editorial headlines and four angle variants, preserving all existing slugs and rotation dates. Reviewed offer, event and market-watch templates already use complete title phrases. Do not title-case customer search queries or retailer model names blindly. A copy correction must preserve the subject, product count, supported claims, brand spelling, regional wording and publication identity. No network grammar-checking dependency or new publishing gate is required.
+
+`homepage-uk.html` and `homepage-us.html` are deployment snapshots. They were installed through Blogger HTML2; editing a snapshot does not deploy it automatically.
