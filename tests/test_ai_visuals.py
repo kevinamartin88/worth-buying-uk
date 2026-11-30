@@ -3,6 +3,44 @@ from PIL import Image, ImageDraw
 from src import ai_visuals
 
 
+def test_new_guide_uses_verified_photo_before_curated_scene(monkeypatch, tmp_path):
+    from unittest.mock import Mock
+    photo = Mock(return_value=True)
+    monkeypatch.setattr(ai_visuals, '_generate_verified_product_hero', photo)
+    monkeypatch.setattr(ai_visuals, 'curated_background', Mock(side_effect=AssertionError('Scene must not replace a product photo')))
+    monkeypatch.setattr(ai_visuals.requests, 'post', Mock(side_effect=AssertionError('No generated lifestyle scene')))
+    monkeypatch.setattr(ai_visuals, '_write_style_marker', Mock())
+    article = {'slug': 'new-smartwatches', 'title': 'Smartwatches buying guide'}
+    assert ai_visuals.generate_image(article, 'uk', tmp_path / 'hero.jpg', '', '')
+    photo.assert_called_once()
+
+
+def test_missing_photo_creates_clean_fallback_without_credentials_or_generation(monkeypatch, tmp_path):
+    from unittest.mock import Mock
+    monkeypatch.setattr(ai_visuals, '_generate_verified_product_hero', lambda *args: False)
+    monkeypatch.setattr(ai_visuals.requests, 'post', Mock(side_effect=AssertionError('No generated product')))
+    article = {'slug': 'new-advice', 'title': 'A clearer buying decision'}
+    output = tmp_path / 'hero.jpg'
+    assert ai_visuals.generate_image(article, 'us', output, '', '')
+    with Image.open(output) as image:
+        assert image.size == (ai_visuals.OUTPUT_WIDTH, ai_visuals.OUTPUT_HEIGHT)
+        assert all(channel > 235 for channel in image.getpixel((10, 100)))
+    assert ai_visuals.generate_image(article, 'us', output, '', '') is False
+
+
+def test_market_builds_new_hero_without_cloudflare_credentials(monkeypatch, tmp_path):
+    import json
+    folder = tmp_path / 'articles'
+    folder.mkdir()
+    (folder / 'new.json').write_text(json.dumps({'slug': 'new-guide', 'title': 'New guide', 'mode': 'publish'}))
+    monkeypatch.setattr(ai_visuals, 'ROOT', tmp_path)
+    monkeypatch.delenv('CLOUDFLARE_ACCOUNT_ID', raising=False)
+    monkeypatch.delenv('CLOUDFLARE_API_TOKEN', raising=False)
+    monkeypatch.setattr(ai_visuals, '_generate_verified_product_hero', lambda *args: False)
+    assert ai_visuals.generate_market('uk') == 1
+    assert (tmp_path / 'assets/ai/uk/new-guide.jpg').is_file()
+
+
 def test_flux_schnell_payload_matches_provider_contract(monkeypatch):
     monkeypatch.setattr(ai_visuals, "MODEL", "@cf/black-forest-labs/flux-1-schnell")
     monkeypatch.setattr(ai_visuals, "build_prompt", lambda *args: "x" * 2500)
