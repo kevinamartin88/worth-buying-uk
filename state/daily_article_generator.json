@@ -1,9 +1,9 @@
 {
   "uk": {
-    "authority_cluster": "Kitchen & Small Appliances",
+    "authority_cluster": "Motoring",
     "content_action": "created",
-    "date": "2026-11-29",
-    "day": "Sunday",
+    "date": "2026-11-30",
+    "day": "Monday",
     "demand_score": null,
     "google_cached": false,
     "google_observed_at": null,
@@ -17,18 +17,18 @@
     "shopping_current": null,
     "shopping_momentum": null,
     "shopping_relative_to_anchor": null,
-    "slug": "best-food-processors-worth-buying-uk-2026-daily-2026-11-29",
-    "title": "4 Best Food Processors UK 2026: Picks from £55–£105 | 29 November 2026 Buying Update",
-    "topic": "food-processors",
+    "slug": "best-dash-cams-worth-buying-uk-2026-daily-2026-11-30",
+    "title": "4 Best Dash Cams UK 2026: Picks from £50–£79 | 30 November 2026 Buying Update",
+    "topic": "dash-cams",
     "trend_traffic": null,
-    "weekend_focus": "sunday-home",
-    "weekend_priority": true
+    "weekend_focus": null,
+    "weekend_priority": false
   },
   "us": {
-    "authority_cluster": "Cleaning & Home Climate",
+    "authority_cluster": "Gaming & Entertainment",
     "content_action": "created",
-    "date": "2026-11-29",
-    "day": "Sunday",
+    "date": "2026-11-30",
+    "day": "Monday",
     "demand_score": null,
     "google_cached": false,
     "google_observed_at": null,
@@ -42,11 +42,11 @@
     "shopping_current": null,
     "shopping_momentum": null,
     "shopping_relative_to_anchor": null,
-    "slug": "best-air-purifiers-worth-buying-us-2026-daily-2026-11-29",
-    "title": "4 Best Air Purifiers USA 2026: Picks from $90–$160 | 29 November 2026 Buying Update",
-    "topic": "air-purifiers",
+    "slug": "best-game-controllers-worth-buying-us-2026-daily-2026-11-30",
+    "title": "4 Best Game Controllers USA 2026: Picks from $45–$130 | 30 November 2026 Buying Update",
+    "topic": "game-controllers",
     "trend_traffic": null,
-    "weekend_focus": "sunday-home",
-    "weekend_priority": true
+    "weekend_focus": null,
+    "weekend_priority": false
   }
 }

@@ -521,13 +521,19 @@
   },
   "daily|uk|v1|127101502493|0": {
     "article_slug": "best-electric-toothbrushes-worth-buying-uk",
-    "last_attempt_date": "2026-11-16",
+    "last_attempt_date": "2026-11-30",
     "observations": [
       {
         "currency": "GBP",
         "date": "2026-11-16",
         "price": 25.0,
         "ts": "2026-11-16T02:41:09.807541+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-11-30",
+        "price": 25.0,
+        "ts": "2026-11-30T00:38:28.278566+00:00"
       }
     ],
     "title": "Oral-B Vitality Pro Lilac Electric Toothbrush Rechargeable with Smart Timer + 2",
@@ -925,13 +931,19 @@
   },
   "daily|uk|v1|127900764764|0": {
     "article_slug": "best-electric-toothbrushes-worth-buying-uk",
-    "last_attempt_date": "2026-11-16",
+    "last_attempt_date": "2026-11-30",
     "observations": [
       {
         "currency": "GBP",
         "date": "2026-11-16",
         "price": 40.0,
         "ts": "2026-11-16T02:41:09.807541+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-11-30",
+        "price": 40.0,
+        "ts": "2026-11-30T00:38:28.278566+00:00"
       }
     ],
     "title": "Oral-B Vitality Pro Black & Lilac Electric Toothbrush Rechargeable with Smart",
@@ -4171,6 +4183,48 @@
     "title": "TCL C1 Smart Projector Full HD 1080p Portable Home Cinema Google TV Netflix 120\"",
     "tracking_status": "ended"
   },
+  "daily|uk|v1|204130790344|0": {
+    "article_slug": "best-dash-cams-worth-buying-uk-2026-daily-2026-11-30",
+    "last_attempt_date": "2026-11-30",
+    "observations": [
+      {
+        "currency": "GBP",
+        "date": "2026-11-30",
+        "price": 79.0,
+        "ts": "2026-11-30T00:38:42.485986+00:00"
+      }
+    ],
+    "title": "Nextbase 422GW Dash Cam 2K, 1440p/30fps, GPS, Wi-Fi, Parking Mode, Emergency SOS",
+    "tracking_status": "active"
+  },
+  "daily|uk|v1|204163126022|0": {
+    "article_slug": "best-dash-cams-worth-buying-uk-2026-daily-2026-11-30",
+    "last_attempt_date": "2026-11-30",
+    "observations": [
+      {
+        "currency": "GBP",
+        "date": "2026-11-30",
+        "price": 69.0,
+        "ts": "2026-11-30T00:38:42.485986+00:00"
+      }
+    ],
+    "title": "Nextbase 322GW Dash Cam Full HD 1080p/60fps Recording - Front Dashcam",
+    "tracking_status": "active"
+  },
+  "daily|uk|v1|204507164036|0": {
+    "article_slug": "best-dash-cams-worth-buying-uk-2026-daily-2026-11-30",
+    "last_attempt_date": "2026-11-30",
+    "observations": [
+      {
+        "currency": "GBP",
+        "date": "2026-11-30",
+        "price": 59.0,
+        "ts": "2026-11-30T00:38:42.485986+00:00"
+      }
+    ],
+    "title": "Nextbase 320XR Dash Cam Front & Rear Full HD 1080p/30fps 140° Wide Angle",
+    "tracking_status": "active"
+  },
   "daily|uk|v1|204626609859|0": {
     "article_slug": "best-storage-bins-worth-buying-uk-2026",
     "last_attempt_date": "2026-11-29",
@@ -4765,7 +4819,7 @@
   },
   "daily|uk|v1|226975553588|0": {
     "article_slug": "best-coffee-machines-worth-buying-uk-2026",
-    "last_attempt_date": "2026-11-15",
+    "last_attempt_date": "2026-11-30",
     "observations": [
       {
         "currency": "GBP",
@@ -4802,6 +4856,12 @@
         "date": "2026-11-15",
         "price": 134.99,
         "ts": "2026-11-15T02:31:59.442587+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-11-30",
+        "price": 134.99,
+        "ts": "2026-11-30T00:38:28.278566+00:00"
       }
     ],
     "title": "ProCook 1450W Espresso Coffee Machine 15-Bar Pump - Stainless Steel 9627",
@@ -4847,7 +4907,7 @@
   },
   "daily|uk|v1|227413569112|0": {
     "article_slug": "best-pressure-washers-worth-buying-uk",
-    "last_attempt_date": "2026-11-15",
+    "last_attempt_date": "2026-11-30",
     "observations": [
       {
         "currency": "GBP",
@@ -4921,7 +4981,7 @@
   },
   "daily|uk|v1|232840418762|0": {
     "article_slug": "best-luggage-worth-buying-uk",
-    "last_attempt_date": "2026-11-15",
+    "last_attempt_date": "2026-11-30",
     "observations": [
       {
         "currency": "GBP",
@@ -4934,6 +4994,12 @@
         "date": "2026-11-15",
         "price": 24.99,
         "ts": "2026-11-15T02:31:59.442587+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-11-30",
+        "price": 24.99,
+        "ts": "2026-11-30T00:38:28.278566+00:00"
       }
     ],
     "title": "EasyJet 55x40x20cm Cabin Approved 4 Wheel Suitcase Trolley Travel Luggage Bag",
@@ -4955,7 +5021,7 @@
   },
   "daily|uk|v1|235241012926|0": {
     "article_slug": "best-tablets-worth-buying-uk",
-    "last_attempt_date": "2026-11-15",
+    "last_attempt_date": "2026-11-30",
     "observations": [
       {
         "currency": "GBP",
@@ -4989,7 +5055,7 @@
       }
     ],
     "title": "NEW Amazon Fire HD 10 Tablet - 1080p Full HD Display in Black 32gb - 11th Gen",
-    "tracking_status": "active"
+    "tracking_status": "unavailable"
   },
   "daily|uk|v1|236067022620|0": {
     "article_slug": "best-smart-plugs-worth-buying-uk",
@@ -5051,7 +5117,7 @@
   },
   "daily|uk|v1|236532950927|0": {
     "article_slug": "best-value-garden-tool-sets-worth-buying-uk",
-    "last_attempt_date": "2026-11-16",
+    "last_attempt_date": "2026-11-30",
     "observations": [
       {
         "currency": "GBP",
@@ -5076,6 +5142,12 @@
         "date": "2026-11-16",
         "price": 24.99,
         "ts": "2026-11-16T02:40:57.948927+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-11-30",
+        "price": 25.71,
+        "ts": "2026-11-30T00:38:28.278566+00:00"
       }
     ],
     "title": "Draper 11pc Aluminium Garden Tool Set Fork Trowel Gardening Gloves + Storage Bag",
@@ -5083,7 +5155,7 @@
   },
   "daily|uk|v1|236540841405|0": {
     "article_slug": "best-car-jump-starters-before-winter-uk-2026",
-    "last_attempt_date": "2026-11-15",
+    "last_attempt_date": "2026-11-30",
     "observations": [
       {
         "currency": "GBP",
@@ -5108,6 +5180,12 @@
         "date": "2026-11-15",
         "price": 59.96,
         "ts": "2026-11-15T02:31:59.442587+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-11-30",
+        "price": 65.96,
+        "ts": "2026-11-30T00:38:28.278566+00:00"
       }
     ],
     "title": "CAR JUMP STARTER TYRE INFLATOR PACK BOOSTER BATTERY CHARGER POWER BANK LED UK",
@@ -5141,7 +5219,7 @@
   },
   "daily|uk|v1|236880763740|0": {
     "article_slug": "best-robot-vacuum-cleaners-worth-buying-uk-2026",
-    "last_attempt_date": "2026-11-15",
+    "last_attempt_date": "2026-11-30",
     "observations": [
       {
         "currency": "GBP",
@@ -5184,6 +5262,12 @@
         "date": "2026-11-15",
         "price": 109.99,
         "ts": "2026-11-15T02:31:59.442587+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-11-30",
+        "price": 109.99,
+        "ts": "2026-11-30T00:38:28.278566+00:00"
       }
     ],
     "title": "Proscenic Q8 MAX+ Robot Vacuum Cleaner with Mop, 8000Pa Strong Suction, Lidar",
@@ -5191,7 +5275,7 @@
   },
   "daily|uk|v1|236898026969|0": {
     "article_slug": "best-stand-mixers-worth-buying-uk",
-    "last_attempt_date": "2026-11-16",
+    "last_attempt_date": "2026-11-30",
     "observations": [
       {
         "currency": "GBP",
@@ -5210,6 +5294,12 @@
         "date": "2026-11-16",
         "price": 85.99,
         "ts": "2026-11-16T02:40:57.948927+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-11-30",
+        "price": 85.99,
+        "ts": "2026-11-30T00:38:28.278566+00:00"
       }
     ],
     "title": "Spector 9 in 1 Stand Mixer 1500W Food Mixer Meat Grinder Kitchen Machine 5.5L",
@@ -5231,7 +5321,7 @@
   },
   "daily|uk|v1|236973117877|537387202922": {
     "article_slug": "best-luggage-worth-buying-uk",
-    "last_attempt_date": "2026-11-16",
+    "last_attempt_date": "2026-11-30",
     "observations": [
       {
         "currency": "GBP",
@@ -5247,7 +5337,7 @@
       }
     ],
     "title": "55x40x25cm Cabin Suitcase 4 Wheel Hard Shell Luggage Case Hand Carry Expandable",
-    "tracking_status": "active"
+    "tracking_status": "unavailable"
   },
   "daily|uk|v1|256601164566|0": {
     "article_slug": "best-mesh-wifi-worth-buying-uk",
@@ -5277,7 +5367,7 @@
   },
   "daily|uk|v1|256611252644|0": {
     "article_slug": "best-slow-cookers-worth-buying-uk",
-    "last_attempt_date": "2026-11-16",
+    "last_attempt_date": "2026-11-30",
     "observations": [
       {
         "currency": "GBP",
@@ -5317,7 +5407,7 @@
       }
     ],
     "title": "Salter Chalkboard Slow Cooker 3.5L Keep Warm Function 3 Heat Setting Family Size",
-    "tracking_status": "active"
+    "tracking_status": "unavailable"
   },
   "daily|uk|v1|256686810112|0": {
     "article_slug": "best-carpet-cleaners-worth-buying-uk",
@@ -5411,7 +5501,7 @@
   },
   "daily|uk|v1|256903702291|0": {
     "article_slug": "best-projectors-worth-buying-uk",
-    "last_attempt_date": "2026-11-15",
+    "last_attempt_date": "2026-11-30",
     "observations": [
       {
         "currency": "GBP",
@@ -5424,6 +5514,12 @@
         "date": "2026-11-15",
         "price": 67.99,
         "ts": "2026-11-15T02:31:59.442587+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-11-30",
+        "price": 67.99,
+        "ts": "2026-11-30T00:38:28.278566+00:00"
       }
     ],
     "title": "XGODY Projector 4K Smart Android 14.0 TV WiFi Bluetooth Home Theater HDMI USB",
@@ -6383,7 +6479,7 @@
   },
   "daily|uk|v1|286663111699|588782776907": {
     "article_slug": "best-projectors-worth-buying-uk",
-    "last_attempt_date": "2026-11-15",
+    "last_attempt_date": "2026-11-30",
     "observations": [
       {
         "currency": "GBP",
@@ -6396,6 +6492,12 @@
         "date": "2026-11-15",
         "price": 84.99,
         "ts": "2026-11-15T02:31:59.442587+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-11-30",
+        "price": 84.99,
+        "ts": "2026-11-30T00:38:28.278566+00:00"
       }
     ],
     "title": "Smart 8K 4K Projector 65000 Lumen LED WiFi Bluetooth HDMI Android Home Theater",
@@ -6927,13 +7029,19 @@
   },
   "daily|uk|v1|298152465105|0": {
     "article_slug": "best-beauty-sets-worth-buying-uk",
-    "last_attempt_date": "2026-11-15",
+    "last_attempt_date": "2026-11-30",
     "observations": [
       {
         "currency": "GBP",
         "date": "2026-11-15",
         "price": 30.0,
         "ts": "2026-11-15T02:32:11.347007+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-11-30",
+        "price": 30.0,
+        "ts": "2026-11-30T00:38:28.278566+00:00"
       }
     ],
     "title": "Bramley Wellness Tent Luxury Beauty Gift Set Boxed Self Care Relax Kit Vegan",
@@ -8093,7 +8201,7 @@
   },
   "daily|uk|v1|336543004544|0": {
     "article_slug": "best-garden-tool-sets-worth-buying-uk",
-    "last_attempt_date": "2026-11-15",
+    "last_attempt_date": "2026-11-30",
     "observations": [
       {
         "currency": "GBP",
@@ -8191,7 +8299,7 @@
   },
   "daily|uk|v1|336754188224|0": {
     "article_slug": "best-projectors-worth-buying-uk",
-    "last_attempt_date": "2026-11-15",
+    "last_attempt_date": "2026-11-30",
     "observations": [
       {
         "currency": "GBP",
@@ -8204,6 +8312,12 @@
         "date": "2026-11-15",
         "price": 129.99,
         "ts": "2026-11-15T02:31:59.442587+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-11-30",
+        "price": 129.99,
+        "ts": "2026-11-30T00:38:28.278566+00:00"
       }
     ],
     "title": "Philips NeoPix Ultra 2 TV+ 644/INT Full HD Home Smart Projector WiFi Bluetooth",
@@ -8371,7 +8485,7 @@
   },
   "daily|uk|v1|352494270376|0": {
     "article_slug": "best-car-jump-starters-before-winter-uk-2026",
-    "last_attempt_date": "2026-11-15",
+    "last_attempt_date": "2026-11-30",
     "observations": [
       {
         "currency": "GBP",
@@ -8396,6 +8510,12 @@
         "date": "2026-11-15",
         "price": 72.77,
         "ts": "2026-11-15T02:31:59.442587+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-11-30",
+        "price": 67.17,
+        "ts": "2026-11-30T00:38:28.278566+00:00"
       }
     ],
     "title": "Sealey 12v 900A Portable Emergency Car Battery Jump Starter Power Pack RS1312HV",
@@ -10509,7 +10629,7 @@
   },
   "daily|uk|v1|800690387253|0": {
     "article_slug": "best-large-capacity-air-fryers-worth-buying-uk",
-    "last_attempt_date": "2026-11-15",
+    "last_attempt_date": "2026-11-30",
     "observations": [
       {
         "currency": "GBP",
@@ -10546,6 +10666,12 @@
         "date": "2026-11-15",
         "price": 129.99,
         "ts": "2026-11-15T02:31:59.442587+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-11-30",
+        "price": 129.99,
+        "ts": "2026-11-30T00:38:28.278566+00:00"
       }
     ],
     "title": "GEEPAS 22L Air Fryer Oven Digital Display Timer 15 Preset Mode Family Size 1700W",
@@ -10617,6 +10743,20 @@
       }
     ],
     "title": "ASUS ROG Ally Handheld Video Gaming Console 512GB 7-inch White (RC71L-NH001W)",
+    "tracking_status": "active"
+  },
+  "daily|uk|v1|840014461665|0": {
+    "article_slug": "best-dash-cams-worth-buying-uk-2026-daily-2026-11-30",
+    "last_attempt_date": "2026-11-30",
+    "observations": [
+      {
+        "currency": "GBP",
+        "date": "2026-11-30",
+        "price": 49.99,
+        "ts": "2026-11-30T00:38:42.485986+00:00"
+      }
+    ],
+    "title": "LAMTTO 4K WiFi Dash Cam UHD 2160P+1080P Front and Rear Dual Lens Car DVR Camera",
     "tracking_status": "active"
   },
   "daily|uk|v1|840085699823|0": {
@@ -10695,13 +10835,19 @@
   },
   "daily|uk|v1|900038020621|0": {
     "article_slug": "best-beauty-sets-worth-buying-uk",
-    "last_attempt_date": "2026-11-15",
+    "last_attempt_date": "2026-11-30",
     "observations": [
       {
         "currency": "GBP",
         "date": "2026-11-15",
         "price": 34.85,
         "ts": "2026-11-15T02:32:11.347007+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-11-30",
+        "price": 51.56,
+        "ts": "2026-11-30T00:38:28.278566+00:00"
       }
     ],
     "title": "Beauty Advent Calendar 24 Days of Pampering Gift Set - Vegan-Friendly Self-Care",
@@ -10925,7 +11071,7 @@
   },
   "daily|us|v1|117374153945|0": {
     "article_slug": "best-garden-tool-sets-worth-buying-us",
-    "last_attempt_date": "2026-11-14",
+    "last_attempt_date": "2026-11-30",
     "observations": [
       {
         "currency": "USD",
@@ -10938,6 +11084,12 @@
         "date": "2026-11-14",
         "price": 75.78,
         "ts": "2026-11-14T03:02:49.077675+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-11-30",
+        "price": 60.28,
+        "ts": "2026-11-30T00:38:42.609461+00:00"
       }
     ],
     "title": "Kemaier 5-Piece Garden Tool Set, Heavy-Duty Stainless Steel Premium Black",
@@ -12493,13 +12645,19 @@
   },
   "daily|us|v1|157638532337|0": {
     "article_slug": "best-hedge-trimmers-worth-buying-us",
-    "last_attempt_date": "2026-11-14",
+    "last_attempt_date": "2026-11-30",
     "observations": [
       {
         "currency": "USD",
         "date": "2026-11-14",
         "price": 99.39,
         "ts": "2026-11-14T03:02:58.376630+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-11-30",
+        "price": 99.39,
+        "ts": "2026-11-30T00:38:42.609461+00:00"
       }
     ],
     "title": "Greenworks 40V 24'' Cordless Battery Hedge Trimmer  HT40B02 (Tool Only)",
@@ -13541,7 +13699,7 @@
   },
   "daily|us|v1|168698734506|0": {
     "article_slug": "best-tvs-worth-buying-us-2026",
-    "last_attempt_date": "2026-11-14",
+    "last_attempt_date": "2026-11-30",
     "observations": [
       {
         "currency": "USD",
@@ -13560,10 +13718,16 @@
         "date": "2026-10-19",
         "price": 1299.99,
         "ts": "2026-10-19T02:04:49.734376+01:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-11-30",
+        "price": 999.99,
+        "ts": "2026-11-30T00:38:42.609461+00:00"
       }
     ],
     "title": "Hisense 75\" U7 ULED Mini-LED 4K UHD 165 Hz Smart Google TV",
-    "tracking_status": "unavailable"
+    "tracking_status": "active"
   },
   "daily|us|v1|168757042724|0": {
     "article_slug": "best-cordless-vacuums-worth-buying-us-2026",
@@ -13699,7 +13863,7 @@
   },
   "daily|us|v1|178175236041|0": {
     "article_slug": "best-video-doorbells-worth-buying-us",
-    "last_attempt_date": "2026-11-14",
+    "last_attempt_date": "2026-11-30",
     "observations": [
       {
         "currency": "USD",
@@ -13724,6 +13888,12 @@
         "date": "2026-11-14",
         "price": 53.99,
         "ts": "2026-11-14T03:02:49.077675+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-11-30",
+        "price": 53.99,
+        "ts": "2026-11-30T00:38:42.609461+00:00"
       }
     ],
     "title": "Wireless Video Doorbell No Subscription, 2K HD with 166° Wide View Night Vision",
@@ -13811,7 +13981,7 @@
   },
   "daily|us|v1|185935454347|0": {
     "article_slug": "best-smartwatches-worth-buying-us",
-    "last_attempt_date": "2026-11-14",
+    "last_attempt_date": "2026-11-30",
     "observations": [
       {
         "currency": "USD",
@@ -13842,6 +14012,12 @@
         "date": "2026-11-14",
         "price": 69.95,
         "ts": "2026-11-14T03:02:49.077675+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-11-30",
+        "price": 62.95,
+        "ts": "2026-11-30T00:38:42.609461+00:00"
       }
     ],
     "title": "Samsung Galaxy Watch4 SM-R870 Bluetooth/GPS/WiFi SmartWatch 44mm - Black SR",
@@ -13849,7 +14025,7 @@
   },
   "daily|us|v1|185953427238|0": {
     "article_slug": "best-smartwatches-worth-buying-us",
-    "last_attempt_date": "2026-11-14",
+    "last_attempt_date": "2026-11-30",
     "observations": [
       {
         "currency": "USD",
@@ -13875,7 +14051,7 @@
   },
   "daily|us|v1|186068206398|695749503046": {
     "article_slug": "best-smartwatches-worth-buying-us",
-    "last_attempt_date": "2026-11-14",
+    "last_attempt_date": "2026-11-30",
     "observations": [
       {
         "currency": "USD",
@@ -13909,7 +14085,7 @@
       }
     ],
     "title": "Samsung Galaxy Watch 7 SM-L300 | 40mm | GPS | Bluetooth - Multi Color SmartWatch",
-    "tracking_status": "active"
+    "tracking_status": "unavailable"
   },
   "daily|us|v1|186891832958|0": {
     "article_slug": "best-pressure-washers-worth-buying-us-daily-2026-11-28",
@@ -14049,7 +14225,7 @@
   },
   "daily|us|v1|187656775458|0": {
     "article_slug": "best-soundbars-worth-buying-us-2026",
-    "last_attempt_date": "2026-11-14",
+    "last_attempt_date": "2026-11-30",
     "observations": [
       {
         "currency": "USD",
@@ -14080,6 +14256,12 @@
         "date": "2026-11-14",
         "price": 472.0,
         "ts": "2026-11-14T03:02:49.077675+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-11-30",
+        "price": 577.8,
+        "ts": "2026-11-30T00:38:42.609461+00:00"
       }
     ],
     "title": "JBL BAR 700MK2 7.1-Channel 780W Dolby Atmos Soundbar System w/ Subwoofer",
@@ -14119,7 +14301,7 @@
   },
   "daily|us|v1|188147615353|695768445429": {
     "article_slug": "best-smartwatches-worth-buying-us",
-    "last_attempt_date": "2026-11-14",
+    "last_attempt_date": "2026-11-30",
     "observations": [
       {
         "currency": "USD",
@@ -14144,6 +14326,12 @@
         "date": "2026-11-14",
         "price": 114.95,
         "ts": "2026-11-14T03:02:49.077675+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-11-30",
+        "price": 103.46,
+        "ts": "2026-11-30T00:38:42.609461+00:00"
       }
     ],
     "title": "Samsung Galaxy Watch 7 SM-L310 | 44MM | GPS | Bluetooth w. Color Band SmartWatch",
@@ -14275,7 +14463,7 @@
   },
   "daily|us|v1|188904914165|696112662136": {
     "article_slug": "best-smartwatches-worth-buying-us",
-    "last_attempt_date": "2026-11-14",
+    "last_attempt_date": "2026-11-30",
     "observations": [
       {
         "currency": "USD",
@@ -14429,7 +14617,7 @@
   },
   "daily|us|v1|198243040358|0": {
     "article_slug": "best-tvs-worth-buying-us-2026",
-    "last_attempt_date": "2026-11-14",
+    "last_attempt_date": "2026-11-30",
     "observations": [
       {
         "currency": "USD",
@@ -14463,7 +14651,7 @@
       }
     ],
     "title": "Samsung - 50Class U8000H Series Crystal UHD 4K Smart Tizen TV (2026)",
-    "tracking_status": "active"
+    "tracking_status": "ended"
   },
   "daily|us|v1|198266785581|497375562867": {
     "article_slug": "best-loungewear-worth-buying-us",
@@ -14507,7 +14695,7 @@
   },
   "daily|us|v1|198395708997|0": {
     "article_slug": "best-tvs-worth-buying-us-2026",
-    "last_attempt_date": "2026-11-14",
+    "last_attempt_date": "2026-11-30",
     "observations": [
       {
         "currency": "USD",
@@ -14538,6 +14726,12 @@
         "date": "2026-11-14",
         "price": 249.99,
         "ts": "2026-11-14T03:02:49.077675+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-11-30",
+        "price": 249.99,
+        "ts": "2026-11-30T00:38:42.609461+00:00"
       }
     ],
     "title": "Toshiba - 50\" Class M450 QLED Series 4K UHD Smart Fire TV (2026)",
@@ -14611,7 +14805,7 @@
   },
   "daily|us|v1|198533036428|0": {
     "article_slug": "best-food-processors-worth-buying-us",
-    "last_attempt_date": "2026-11-14",
+    "last_attempt_date": "2026-11-30",
     "observations": [
       {
         "currency": "USD",
@@ -14633,7 +14827,7 @@
       }
     ],
     "title": "Ninja - PrecisionPro 9-Cup, 1000-Peak-Watt Food Processor for Chopping, Slici...",
-    "tracking_status": "active"
+    "tracking_status": "unavailable"
   },
   "daily|us|v1|198570338061|0": {
     "article_slug": "air-fryers-for-students-us",
@@ -14669,7 +14863,7 @@
   },
   "daily|us|v1|198583800405|0": {
     "article_slug": "best-robot-vacuum-cleaners-worth-buying-us-2026",
-    "last_attempt_date": "2026-11-14",
+    "last_attempt_date": "2026-11-30",
     "observations": [
       {
         "currency": "USD",
@@ -14706,6 +14900,12 @@
         "date": "2026-11-14",
         "price": 349.99,
         "ts": "2026-11-14T03:02:49.077675+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-11-30",
+        "price": 299.0,
+        "ts": "2026-11-30T00:38:42.609461+00:00"
       }
     ],
     "title": "ECOVACS DEEBOT T50 PRO Omni Robot Vacuum and Mop 15000Pa - Certified Refurbished",
@@ -15663,7 +15863,7 @@
   },
   "daily|us|v1|226343182136|0": {
     "article_slug": "best-projectors-worth-buying-us",
-    "last_attempt_date": "2026-11-14",
+    "last_attempt_date": "2026-11-30",
     "observations": [
       {
         "currency": "USD",
@@ -15676,6 +15876,12 @@
         "date": "2026-11-14",
         "price": 163.56,
         "ts": "2026-11-14T03:02:49.077675+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-11-30",
+        "price": 207.84,
+        "ts": "2026-11-30T00:38:42.609461+00:00"
       }
     ],
     "title": "Refurbished NEC P401W 3LCD Projector 4000 Lumens WXGA HDMI - 6 Months Warranty",
@@ -15723,6 +15929,20 @@
       }
     ],
     "title": "Samsung 860 EVO 250GB SSD MZ-76E250 2.5\" SATA III Solid State Drive",
+    "tracking_status": "active"
+  },
+  "daily|us|v1|226506127628|0": {
+    "article_slug": "best-game-controllers-worth-buying-us-2026-daily-2026-11-30",
+    "last_attempt_date": "2026-11-30",
+    "observations": [
+      {
+        "currency": "USD",
+        "date": "2026-11-30",
+        "price": 79.99,
+        "ts": "2026-11-30T00:38:55.425731+00:00"
+      }
+    ],
+    "title": "Turtle Beach Stealth™ Pivot Wireless Smart Controller",
     "tracking_status": "active"
   },
   "daily|us|v1|226934516997|0": {
@@ -15912,6 +16132,20 @@
     ],
     "title": "RYOBI 2500 PSI 1.2 GPM High Performance Cold Water Electric Pressure Washer",
     "tracking_status": "ended"
+  },
+  "daily|us|v1|227455307748|526640198983": {
+    "article_slug": "best-game-controllers-worth-buying-us-2026-daily-2026-11-30",
+    "last_attempt_date": "2026-11-30",
+    "observations": [
+      {
+        "currency": "USD",
+        "date": "2026-11-30",
+        "price": 44.99,
+        "ts": "2026-11-30T00:38:55.425731+00:00"
+      }
+    ],
+    "title": "Turtle Beach Afterglow™ Wave Wireless Controller - Nintendo Switch™ 2",
+    "tracking_status": "active"
   },
   "daily|us|v1|227567323429|0": {
     "article_slug": "best-ssds-worth-buying-us-2026",
@@ -17321,13 +17555,19 @@
   },
   "daily|us|v1|283626721962|0": {
     "article_slug": "best-hedge-trimmers-worth-buying-us",
-    "last_attempt_date": "2026-11-14",
+    "last_attempt_date": "2026-11-30",
     "observations": [
       {
         "currency": "USD",
         "date": "2026-11-14",
         "price": 59.99,
         "ts": "2026-11-14T03:02:58.376630+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-11-30",
+        "price": 59.99,
+        "ts": "2026-11-30T00:38:42.609461+00:00"
       }
     ],
     "title": "WG801.9 Worx 20V Cordless 8\" Shrubber Trimmer -Tool Only (No Battery or Charger)",
@@ -17829,6 +18069,20 @@
       }
     ],
     "title": "Archer BE700 Pro BE15000 Tri-Band Wi-Fi 7 Router",
+    "tracking_status": "active"
+  },
+  "daily|us|v1|298735423866|595433941679": {
+    "article_slug": "best-game-controllers-worth-buying-us-2026-daily-2026-11-30",
+    "last_attempt_date": "2026-11-30",
+    "observations": [
+      {
+        "currency": "USD",
+        "date": "2026-11-30",
+        "price": 44.99,
+        "ts": "2026-11-30T00:38:55.425731+00:00"
+      }
+    ],
+    "title": "Turtle Beach Rematch™ Wireless Controller – Nintendo Switch™ 2",
     "tracking_status": "active"
   },
   "daily|us|v1|298739307632|0": {
@@ -19353,7 +19607,7 @@
   },
   "daily|us|v1|325495290283|0": {
     "article_slug": "best-projectors-worth-buying-us",
-    "last_attempt_date": "2026-11-14",
+    "last_attempt_date": "2026-11-30",
     "observations": [
       {
         "currency": "USD",
@@ -19401,7 +19655,7 @@
   },
   "daily|us|v1|326441322186|0": {
     "article_slug": "best-projectors-worth-buying-us",
-    "last_attempt_date": "2026-11-14",
+    "last_attempt_date": "2026-11-30",
     "observations": [
       {
         "currency": "USD",
@@ -19414,6 +19668,12 @@
         "date": "2026-11-14",
         "price": 129.62,
         "ts": "2026-11-14T03:02:49.077675+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-11-30",
+        "price": 129.62,
+        "ts": "2026-11-30T00:38:42.609461+00:00"
       }
     ],
     "title": "Refurbished - InFocus IN2124a DLP Projector 3500 ANSI HD 1080p HDMI w/Bundle",
@@ -19850,6 +20110,20 @@
     ],
     "title": "Hamilton Beach Blender and Food Processor Combo, Shakes + Essential Bundle",
     "tracking_status": "unavailable"
+  },
+  "daily|us|v1|327426714218|516127157435": {
+    "article_slug": "best-game-controllers-worth-buying-us-2026-daily-2026-11-30",
+    "last_attempt_date": "2026-11-30",
+    "observations": [
+      {
+        "currency": "USD",
+        "date": "2026-11-30",
+        "price": 129.99,
+        "ts": "2026-11-30T00:38:55.425731+00:00"
+      }
+    ],
+    "title": "Turtle Beach Victrix™ Pro BFG™ Reloaded Wireless Modular Controller",
+    "tracking_status": "active"
   },
   "daily|us|v1|327448407121|0": {
     "article_slug": "best-cordless-vacuums-worth-buying-us-2026",
@@ -21259,13 +21533,19 @@
   },
   "daily|us|v1|377265056390|0": {
     "article_slug": "best-hedge-trimmers-worth-buying-us",
-    "last_attempt_date": "2026-11-14",
+    "last_attempt_date": "2026-11-30",
     "observations": [
       {
         "currency": "USD",
         "date": "2026-11-14",
         "price": 129.49,
         "ts": "2026-11-14T03:02:58.376630+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-11-30",
+        "price": 129.49,
+        "ts": "2026-11-30T00:38:42.609461+00:00"
       }
     ],
     "title": "DEWALT Cordless Hedge Trimmer (Tool Only) DCHT821B",
@@ -23723,7 +24003,7 @@
   },
   "daily|us|v1|920004862277|0": {
     "article_slug": "best-coffee-machines-worth-buying-us-2026",
-    "last_attempt_date": "2026-11-13",
+    "last_attempt_date": "2026-11-30",
     "observations": [
       {
         "currency": "USD",
@@ -23751,7 +24031,7 @@
       }
     ],
     "title": "Cuisinart - CoffeeCenter 12-Cup Coffee Maker Barista Bar 4-In-1 Coffeemaker",
-    "tracking_status": "active"
+    "tracking_status": "unavailable"
   },
   "daily|us|v1|920009001948|0": {
     "article_slug": "best-refurbished-storage-bins-worth-buying-us",
