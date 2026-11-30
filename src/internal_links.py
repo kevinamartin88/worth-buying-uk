@@ -11,7 +11,9 @@ START = "<!-- wb-discovery-links:start -->"
 END = "<!-- wb-discovery-links:end -->"
 BLOCK = re.compile(re.escape(START) + r".*?" + re.escape(END), re.S)
 STOP = {"best", "worth", "buying", "guide", "guides", "current", "offers", "approved",
-        "retailers", "the", "in", "for", "and", "from", "with", "usa", "uk", "us", "2026"}
+        "retailers", "the", "in", "for", "and", "from", "with", "usa", "uk", "us", "2026",
+        "vs", "versus", "compare", "compared", "comparison", "model", "models",
+        "kit", "kits", "cordless", "wireless", "electric"}
 
 # Complementary tasks make better next reads than repeated listings of one
 # product. These pairs also give established guides paths to newer guides.
@@ -36,9 +38,15 @@ def related_graph(catalog: list[dict], limit: int = 3) -> dict[str, list[dict]]:
             # A generic seasonal overlap alone does not justify a recommendation.
             meaningful = shared - {"Seasonal", "Home & Kitchen"}
             cluster_match = bool(row.get("cluster") and row.get("cluster") == other.get("cluster"))
+            same_topic = bool(row.get("topic") and row.get("topic") == other.get("topic"))
+            complementary = row.get('topic') != other.get('topic') and any(
+                {row.get('topic'), other.get('topic')} <= group for group in COMPLEMENTARY)
+            # Shared headline words ("vs", "cordless", model numbers) cannot
+            # establish product relevance. Require a taxonomy relationship first.
+            if not (meaningful or cluster_match or same_topic or complementary):
+                continue
             score = overlap * 3 + len(meaningful) + int(cluster_match)
-            if row.get('topic') != other.get('topic') and any(
-                    {row.get('topic'), other.get('topic')} <= group for group in COMPLEMENTARY):
+            if complementary:
                 score += 8
             if score > 0:
                 candidates.append((score, other.get("checked", ""), other["slug"], other))
@@ -90,4 +98,5 @@ def update_discovery_links(content: str, row: dict, related: list[dict], pages: 
     if BLOCK.search(content):
         return BLOCK.sub(lambda _: block, content)
     return content.rstrip() + "\n" + block if block else content
+
 
