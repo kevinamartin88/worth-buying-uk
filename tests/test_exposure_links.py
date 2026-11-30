@@ -90,3 +90,29 @@ def test_keyword_only_similarity_does_not_override_missing_topic_context():
                     cluster='', categories=['Home & Kitchen'], url='https://example.com/b')]
     assert related_graph(catalog) == {'a': [], 'b': []}
 
+
+def test_obsolete_automatic_related_module_is_replaced_without_changing_review():
+    original = '<p>Original review and recommendation.</p><a href="https://www.amazon.com/s?k=drill&tag=test-20">Amazon</a>'
+    legacy = '<h2>Related Worth Buying guides</h2>\n<p>If you are still comparing options, these related guides may help:</p>\n<ul><li><a href="https://example.com/mixer">Mixer</a></li></ul>'
+    custom = '<h2>Related Worth Buying guides</h2><p>Our editor selected these resources.</p>'
+    row = dict(title='Drills', categories=['Home & Kitchen'])
+    pages = {'category-home-and-kitchen': {'url': 'https://www.worthbuyingusa.com/p/home-kitchen-buying-guides.html'}}
+    repaired = update_discovery_links(original + legacy + custom, row, [], pages)
+    assert original in repaired
+    assert custom in repaired
+    assert 'https://example.com/mixer' not in repaired
+    assert update_discovery_links(repaired, row, [], pages) == repaired
+
+
+def test_new_daily_related_links_use_topics_instead_of_broad_home_category(monkeypatch, tmp_path):
+    import generate_daily_articles as daily
+    entries = {
+        'best-stand-mixers-worth-buying-us': {'status': 'published', 'title': 'Stand Mixers USA: KitchenAid vs Bosch', 'primary_category': 'Home & Kitchen', 'url': 'https://example.com/mixer'},
+        'best-pressure-washers-worth-buying-us': {'status': 'published', 'title': 'Electric Pressure Washers USA', 'primary_category': 'Home & Kitchen', 'url': 'https://example.com/washer'},
+        'best-refurbished-cordless-drills-usa': {'status': 'published', 'title': 'Refurbished Cordless Drills USA', 'primary_category': 'Home & Kitchen', 'url': 'https://example.com/refurbished-drill'},
+    }
+    monkeypatch.setattr(daily, 'load_json', lambda path: entries)
+    monkeypatch.setattr(daily, 'published_article_dir', lambda market: tmp_path)
+    results = daily.related_guides('us', 'best-cordless-drills-worth-buying-us', 'Cordless Drills', 'cordless drill', 'Home & Kitchen')
+    assert [r['url'] for r in results] == ['https://example.com/refurbished-drill', 'https://example.com/washer']
+
