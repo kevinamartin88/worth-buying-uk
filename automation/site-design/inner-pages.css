@@ -10,7 +10,7 @@ body.wb-inner-page .centered,body.wb-inner-page .centered-bottom {
   width:100%!important;max-width:none!important;min-width:0!important;
   margin:0!important;padding:0!important;background:#fff!important;
 }
-body.wb-inner-page #page_body { max-width:1100px!important;width:calc(100% - 48px)!important;margin:36px auto!important;padding:0!important; }
+body.wb-inner-page #page_body { max-width:1220px!important;width:calc(100% - 72px)!important;margin:36px auto!important;padding:0!important; }
 body.wb-inner-page .post-outer-container { background:#fff!important;border:0!important;border-radius:0!important;box-shadow:none!important;padding:0!important;margin:0 0 36px!important; }
 body.wb-inner-page .post-outer-container:before { display:none!important; }
 html body.wb-inner-page #Blog1 .post-outer-container { border:0!important;border-radius:0!important;box-shadow:none!important;padding:0!important;background:white!important; }
@@ -65,4 +65,15 @@ body.wb-hub-page .post-body>div>ul>li>br { display:none; }
   body.wb-hub-page .post-body>div>ul { grid-template-columns:1fr; }
   body.wb-hub-page .post-body>div>ul>li { grid-template-columns:minmax(0,1fr) 90px;padding:18px;gap:10px; }
   .wb-hub-visual img { width:90px;height:110px; }
+}
+
+/* Keep every destination aligned to the homepage content rails. */
+body.wb-inner-page.page-view #Blog1 .post-body>div { max-width:none!important; }
+@media(max-width:1000px){
+  #wb-site-header .wb-shell-wrap,#wb-site-footer .wb-shell-wrap { width:calc(100% - 40px); }
+  body.wb-inner-page #page_body { width:calc(100% - 40px)!important; }
+}
+@media(max-width:650px){
+  #wb-site-header .wb-shell-wrap,#wb-site-footer .wb-shell-wrap { width:calc(100% - 32px); }
+  body.wb-inner-page #page_body { width:calc(100% - 32px)!important; }
 }
