@@ -139,3 +139,37 @@ def test_permanent_timeout_uses_optional_photo_fallback(monkeypatch):
     monkeypatch.setattr(quality.time, 'sleep', lambda _: None)
     result = quality.prepare_product_images('<img src="https://i.ebayimg.com/images/g/timeout/s-l1600.jpg" alt="Exact model">')
     assert 'wb-product-image-fallback' in result and 'Exact model' in result
+
+
+@pytest.mark.parametrize("status", [429, 500, 502, 503, 504])
+def test_transient_http_error_retries_same_product_image(monkeypatch, status):
+    calls = []
+    def dimensions(url):
+        calls.append(url)
+        if len(calls) < 3:
+            response = quality.requests.Response()
+            response.status_code = status
+            raise quality.requests.HTTPError("temporary CDN failure", response=response)
+        return 800, 600
+    monkeypatch.setattr(quality, "image_dimensions", dimensions)
+    monkeypatch.setattr(quality.time, "sleep", lambda _: None)
+    url = "https://i.ebayimg.com/images/g/retry-http/s-l1600.jpg"
+    assert quality.checked_product_image(url) == (url, 800, 600)
+    assert calls == [url] * 3
+
+
+def test_persistent_http_504_uses_safe_optional_image_fallback(monkeypatch):
+    calls = []
+    def dimensions(url):
+        calls.append(url)
+        response = quality.requests.Response()
+        response.status_code = 504
+        raise quality.requests.HTTPError("gateway timeout", response=response)
+    monkeypatch.setattr(quality, "image_dimensions", dimensions)
+    monkeypatch.setattr(quality.time, "sleep", lambda _: None)
+    url = "https://i.ebayimg.com/images/g/persistent-504/s-l1600.jpg"
+    result = quality.prepare_product_images(f'<img src="{url}" alt="Verified listing">')
+    assert "wb-product-image-fallback" in result
+    assert "Verified listing" in result
+    assert url not in result
+    assert len(calls) == 3
