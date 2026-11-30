@@ -1,5 +1,6 @@
 from datetime import date
 import json
+import pytest
 
 from src.owner_reviews import owner_review_html, EVIDENCE_PATH
 
@@ -112,6 +113,23 @@ def test_comparison_and_owner_feedback_fail_open_when_optional_research_is_missi
     assert 'Unknown model one' in result and 'Unknown model two' in result
     assert 'What customers say' not in result
     assert reviews.product_comparison_html([None, None], 'uk') == ''
+
+
+@pytest.mark.parametrize('market,host', [('uk', 'www.ebay.co.uk'), ('us', 'www.ebay.com')])
+def test_new_comparison_keeps_condition_and_listing_button_readable(market, host):
+    from bs4 import BeautifulSoup
+    from src.owner_reviews import product_comparison_html
+    rows = [{'title': 'First product', 'condition': 'Certified - Refurbished',
+             'itemWebUrl': 'https://' + host + '/itm/123'},
+            {'title': 'Second product', 'condition': 'New'}]
+    soup = BeautifulSoup(product_comparison_html(rows, market, evidence=[]), 'html.parser')
+    wrapper = soup.select_one('.wb-comparison-scroll')
+    assert wrapper['tabindex'] == '0' and 'overflow-x:auto' in wrapper['style']
+    assert 'min-width:1080px' in soup.table['style']
+    assert [th.get_text() for th in soup.select('th')] == ['Product', 'Specification differences', 'Included package', 'Condition', 'Sources']
+    assert all('word-break:normal' in cell['style'] for cell in soup.select('th,td'))
+    assert 'min-width:140px' in soup.select('th')[3]['style']
+    assert 'white-space:nowrap' in soup.select_one('a')['style']
 
 
 def test_curated_guide_refresh_keeps_research_but_not_old_daily_promotion():
