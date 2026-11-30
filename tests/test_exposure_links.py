@@ -59,3 +59,34 @@ def test_topic_inference_keeps_explicit_topics_and_avoids_substring_matches():
     assert article_topic({'title': 'Best refurbished Apple Watch models'}) == 'smartwatches'
     assert article_topic({'title': 'Best Wi-Fi routers'}) == 'wifi-routers'
     assert article_topic({'title': 'How to compare prices before shopping'}) == ''
+
+
+def test_comparison_words_do_not_link_unrelated_amazon_guides():
+    def row(slug, title, topic, cluster, categories):
+        return dict(slug=slug, title=title, topic=topic, cluster=cluster,
+                    categories=categories, checked='2026-11-30',
+                    url='https://www.worthbuyingusa.com/2026/10/' + slug + '.html')
+    catalog = [
+        row('drills', 'Cordless Drills USA: DeWalt DCD777C2 vs Bosch Flexiclick',
+            'cordless-drills', 'DIY & Garden', ['Home & Kitchen']),
+        row('mixers', 'Stand Mixers USA: KitchenAid 4.5-Qt vs 5.5-Qt Compared',
+            'stand-mixers', 'Kitchen & Small Appliances', ['Home & Kitchen']),
+        row('washers', 'Electric Pressure Washers USA: Greenworks vs Sun Joe',
+            'pressure-washers', 'DIY & Garden', ['Cleaning']),
+        row('vacuums', 'Cordless Vacuums USA: Dyson vs Shark Compared',
+            'cordless-vacuums', 'Cleaning & Home Climate', ['Cleaning']),
+    ]
+    graph = related_graph(catalog)
+    assert 'mixers' not in {r['slug'] for r in graph['drills']}
+    assert 'vacuums' not in {r['slug'] for r in graph['drills']}
+    assert 'washers' in {r['slug'] for r in graph['drills']}
+    assert 'drills' in {r['slug'] for r in graph['washers']}
+
+
+def test_keyword_only_similarity_does_not_override_missing_topic_context():
+    catalog = [dict(slug='a', title='Cordless model comparison', topic='',
+                    cluster='', categories=['Home & Kitchen'], url='https://example.com/a'),
+               dict(slug='b', title='Cordless model comparison', topic='',
+                    cluster='', categories=['Home & Kitchen'], url='https://example.com/b')]
+    assert related_graph(catalog) == {'a': [], 'b': []}
+
