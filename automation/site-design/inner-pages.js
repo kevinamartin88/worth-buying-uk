@@ -37,3 +37,17 @@
     });
   }).catch(function(){});
 })();
+
+(function(){
+  'use strict';
+  function placeSocials(){
+    var rail=document.querySelector('.wb-social-rail');
+    if(!rail)return;
+    var footer=document.getElementById('wb-site-footer')||document.querySelector('#wb-home-v2 footer');
+    if(footer){if(rail.parentElement!==footer)footer.appendChild(rail);}
+    else if(rail.parentElement!==document.body||rail!==document.body.lastElementChild)document.body.appendChild(rail);
+  }
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',placeSocials,{once:true});
+  else placeSocials();
+  window.addEventListener('load',placeSocials,{once:true});
+})();
