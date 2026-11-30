@@ -121,6 +121,7 @@ def has_any_image(content: str) -> bool:
 
 
 def add_required_hero(content: str, market: str, slug: str, title: str) -> tuple[str, str]:
+    """Require the hero; optional retailer photo outages render neutral icons."""
     markup, image_url = hero_image_html(market, slug, title)
     content = prepare_product_images(str(content or ""))
     if image_url in content:
