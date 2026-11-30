@@ -39,10 +39,10 @@ def ctr_title(display: str, region: str, year: int, items: list[dict]) -> str:
     count = len(items)
     price_range = price_range_text(items, "uk" if region == "UK" else "us")
     if count >= 3 and price_range:
-        return f"{count} Best {display} {region} {year}: Picks from {price_range}"
+        return f"{count} {display} to Compare in the {region} ({year}): {price_range}"
     if count >= 3:
-        return f"{count} Best {display} {region} {year}: Worth Comparing"
-    return f"Best {display} {region} {year}: What to Compare Before You Buy"
+        return f"{count} {display} to Compare in the {region} ({year})"
+    return f"{display} Buying Guide for the {region} ({year})"
 
 
 def ctr_description(display: str, region: str, year: int, items: list[dict]) -> str:
@@ -51,7 +51,7 @@ def ctr_description(display: str, region: str, year: int, items: list[dict]) -> 
     count = len(items)
     lead = f"Compare {count} current {display.lower()}" if count else f"Compare {display.lower()}"
     if price_range:
-        lead += f" from {price_range}"
+        lead += f" priced {price_range}"
     text = (
         f"{lead} in the {region} for {year}, with Amazon and eBay checks, "
         "clear pros and trade-offs, buying advice and live retailer prices."
@@ -219,3 +219,4 @@ def traffic_opportunity_score(
     if topic_key in BROAD_COMPETITION_KEYS:
         score -= 8.0
     return round(max(0.0, min(100.0, score)), 2)
+
