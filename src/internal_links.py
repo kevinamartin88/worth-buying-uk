@@ -10,6 +10,12 @@ from src.public_urls import canonical_public_url
 START = "<!-- wb-discovery-links:start -->"
 END = "<!-- wb-discovery-links:end -->"
 BLOCK = re.compile(re.escape(START) + r".*?" + re.escape(END), re.S)
+# This exact heading, explanation and list were emitted by the older daily
+# generator. Replace that obsolete navigation, never a custom editorial section.
+LEGACY_RELATED = re.compile(
+    r'<h2>Related Worth Buying guides</h2>\s*'
+    r'<p>If you are still comparing options, these related guides may help:</p>\s*'
+    r'<ul>.*?</ul>\s*', re.S)
 STOP = {"best", "worth", "buying", "guide", "guides", "current", "offers", "approved",
         "retailers", "the", "in", "for", "and", "from", "with", "usa", "uk", "us", "2026",
         "vs", "versus", "compare", "compared", "comparison", "model", "models",
@@ -94,6 +100,7 @@ def discovery_html(row: dict, related: list[dict], pages: dict) -> str:
 def update_discovery_links(content: str, row: dict, related: list[dict], pages: dict) -> str:
     # Replace the previous automation-owned footer, never article copy.
     content = re.sub(r'<aside class="wb-authority-links"[^>]*>.*?</aside>', "", content, flags=re.S).rstrip()
+    content = LEGACY_RELATED.sub('', content)
     block = discovery_html(row, related, pages)
     if BLOCK.search(content):
         return BLOCK.sub(lambda _: block, content)
