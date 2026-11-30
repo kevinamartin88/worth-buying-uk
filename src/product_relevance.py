@@ -115,6 +115,8 @@ def product_mismatch_reason(title: str, query: str, market: str = '') -> str:
         return 'toothbrush component rather than a complete brush kit'
     if 'doorbell' in topic and re.search(r'\b(?:add[ -]on chime|chime 2|chime only|indoor chime|mounting wedge|transformer only)\b', core):
         return 'doorbell chime or fitting rather than a video doorbell'
+    if 'pressure washer' in topic and re.search(r'\bpressure\s+washer\s+hose\b', core):
+        return 'pressure-washer hose rather than a complete washer'
     if 'dash cam' in topic and 'discreet day/night vision camera' in core:
         return 'general surveillance camera without a dash-camera identity'
     if 'smart plug' in topic:
