@@ -99,13 +99,43 @@ def test_transient_timeout_retries_same_photo(monkeypatch):
     assert calls == [url] * 3
 
 
-def test_persistent_timeout_still_blocks_publication(monkeypatch):
+def test_persistent_timeout_does_not_approve_an_unfetched_photo(monkeypatch):
     calls = []
     def dimensions(url):
         calls.append(url)
         raise quality.requests.Timeout("still unavailable")
     monkeypatch.setattr(quality, "image_dimensions", dimensions)
     monkeypatch.setattr(quality.time, "sleep", lambda _: None)
-    with pytest.raises(RuntimeError, match="still unavailable"):
+    with pytest.raises(quality.ProductImageUnavailable, match="still unavailable"):
         quality.checked_product_image("https://i.ebayimg.com/images/g/retry/s-l1600.jpg")
     assert len(calls) == 3
+
+
+@pytest.mark.parametrize('status', [404, 429, 500, 502, 503, 504])
+def test_unavailable_optional_photo_does_not_block_other_products(monkeypatch, status):
+    calls = []
+    def dimensions(url):
+        calls.append(url)
+        if '/unavailable/' in url:
+            response = quality.requests.Response()
+            response.status_code = status
+            raise quality.requests.HTTPError('Retailer unavailable', response=response)
+        return 800, 600
+    monkeypatch.setattr(quality, 'image_dimensions', dimensions)
+    unavailable = '<img class="wb-product-image" src="https://i.ebayimg.com/images/g/unavailable/s-l1600.jpg" alt="First model">'
+    valid = '<img class="wb-product-image" src="https://i.ebayimg.com/images/g/valid/s-l1600.jpg" alt="Second model">'
+    result = quality.prepare_product_images(unavailable + unavailable + valid + '<a href="https://example.com">Original product link</a>')
+    assert result.count('wb-product-image-fallback') == 2
+    assert 'Product photograph unavailable: First model' in result
+    assert '/valid/s-l1600.jpg' in result and 'alt="Second model"' in result
+    assert '/unavailable/s-l1600.jpg' not in result
+    assert 'Original product link' in result
+    assert len([url for url in calls if '/unavailable/' in url]) == 1
+    assert quality.prepare_product_images(result) == result
+
+
+def test_permanent_timeout_uses_optional_photo_fallback(monkeypatch):
+    monkeypatch.setattr(quality, 'image_dimensions', lambda _: (_ for _ in ()).throw(quality.requests.Timeout('timeout')))
+    monkeypatch.setattr(quality.time, 'sleep', lambda _: None)
+    result = quality.prepare_product_images('<img src="https://i.ebayimg.com/images/g/timeout/s-l1600.jpg" alt="Exact model">')
+    assert 'wb-product-image-fallback' in result and 'Exact model' in result

@@ -29,6 +29,19 @@ IMAGE_STYLE = (
 LOG = logging.getLogger(__name__)
 
 
+class ProductImageUnavailable(RuntimeError):
+    """The retailer could not serve the photograph; no quality verdict exists."""
+
+
+def _unavailable_response(error):
+    if isinstance(error, (requests.Timeout, requests.ConnectionError)):
+        return True
+    response = getattr(error, 'response', None)
+    return isinstance(error, requests.HTTPError) and response is not None and (
+        response.status_code in (404, 410, 429) or response.status_code >= 500
+    )
+
+
 def is_ebay_image(url: str) -> bool:
     parsed = urlsplit(url)
     return parsed.scheme == "https" and parsed.hostname == "i.ebayimg.com" and parsed.port in (None, 443)
@@ -74,6 +87,7 @@ def checked_product_image(url: str) -> tuple[str, int, int]:
     larger_path = re.sub(r"/s-l\d+(?=\.[A-Za-z]+$)", "/s-l1600", parts.path)
     larger = urlunsplit(parts._replace(path=larger_path))
     errors = []
+    unavailable = []
     for candidate in dict.fromkeys((larger, url)):
         try:
             for attempt in range(3):
@@ -92,6 +106,9 @@ def checked_product_image(url: str) -> tuple[str, int, int]:
             return candidate, width, height
         except (requests.RequestException, OSError, ValueError) as exc:
             errors.append(str(exc))
+            unavailable.append(_unavailable_response(exc))
+    if unavailable and all(unavailable):
+        raise ProductImageUnavailable(f"Retailer photograph unavailable for {url}: {'; '.join(errors)}")
     raise RuntimeError(f"Product image quality check failed for {url}: {'; '.join(errors)}. Replace the image before publishing.")
 
 
@@ -104,17 +121,27 @@ def product_image_html(url: str, title: str) -> str:
     )
 
 
+def unavailable_product_image_html(title: str) -> str:
+    label = html.escape(f"Product photograph unavailable: {title}", quote=True)
+    return (f'<div class="wb-product-image-frame wb-product-image-fallback" style="{FRAME_STYLE}">'
+            f'<span role="img" aria-label="{label}" style="display:flex;align-items:center;justify-content:center;width:100%;height:100%;background:#e5f3f0;border-radius:14px;color:#007f7d">'
+            '<svg width="72" height="72" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">'
+            '<rect x="10" y="7" width="28" height="35" rx="3"/><path d="M17 16h14m-14 8h14m-14 8h10"/>'
+            '</svg></span></div>')
+
+
 class _ImageTag(HTMLParser):
     def handle_starttag(self, tag, attrs):
         self.attrs = dict(attrs)
 
 
 def prepare_product_images(content: str) -> str:
-    """Gate actual eBay listing photos and standardise legacy and new cards."""
+    """Validate photos; an unavailable optional photo cannot stop publishing."""
     content = re.sub(
         r'<div class="wb-product-image-frame"[^>]*>\s*(<img\b[^>]*>)\s*</div>',
         r'\1', content, flags=re.IGNORECASE,
     )
+    unavailable_urls = set()
     def replace(match):
         parser = _ImageTag()
         parser.feed(match.group(0))
@@ -128,7 +155,14 @@ def prepare_product_images(content: str) -> str:
             if "wb-product-image" in (attrs.get("class") or "").split():
                 raise RuntimeError(f"Product image quality check requires a supported retailer image: {url}")
             return match.group(0)
-        checked_url, _, _ = checked_product_image(url)
+        if url in unavailable_urls:
+            return unavailable_product_image_html(attrs.get("alt", "Product"))
+        try:
+            checked_url, _, _ = checked_product_image(url)
+        except ProductImageUnavailable as error:
+            unavailable_urls.add(url)
+            LOG.warning("[product-image-unavailable] Optional photo replaced by a guide icon: %s", error)
+            return unavailable_product_image_html(attrs.get("alt", "Product"))
         # A fixed square viewport gives every product the same visual allocation.
         # Contain preserves portrait/landscape product shapes without cropping.
         return product_image_html(checked_url, attrs.get("alt", "Product photograph"))
