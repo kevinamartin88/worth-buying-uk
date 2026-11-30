@@ -1064,17 +1064,13 @@ def generate_image(
         # the clean AI background before applying a changed layout, otherwise
         # old and new headlines would be layered on top of one another.
 
-    source = curated_background(article, market)
-    if source:
-        # Dates, titles and Prime cleanup reuse the reviewed photo, even on force.
-        with Image.open(source) as image:
-            _save_branded_image(image, output, article, market)
+    # Every new guide uses the clean product-photo layout. A missing photograph
+    # must not introduce an invented product or another network dependency.
+    if _generate_verified_product_hero(article, market, output):
+        _write_style_marker(output, article)
         return True
 
-    # Air-fryer guides use a verified basket-style retailer product photo
-    # rather than trusting a generative model to distinguish a drawer air fryer
-    # from an oven-style appliance. If no suitable product photo is available,
-    # refuse generation when neither a reviewed source nor product photo exists.
+    # Keep the stricter basket/oven distinction for legacy air-fryer markup.
     if _has_any(_topic_haystack(article), "air fryer", "air-fryer"):
         try:
             if _generate_air_fryer_product_hero(article, market, output):
@@ -1085,66 +1081,23 @@ def generate_image(
                 f"{type(exc).__name__}: {exc}"
             )
 
-    if _has_any(_topic_haystack(article), "air fryer", "air-fryer"):
-        raise RuntimeError("No reviewed air-fryer source or suitable retailer photo; refusing diffusion fallback")
-
-    if _generate_verified_product_hero(article, market, output):
-        _write_style_marker(output, article)
-        return True
-
-    if not account_id or not api_token:
-        raise RuntimeError(
-            "Cloudflare credentials are required to generate a new AI background."
-        )
-
-    endpoint = (
-        f"https://api.cloudflare.com/client/v4/accounts/{account_id}"
-        f"/ai/run/{MODEL}"
-    )
-    payload = image_request_payload(article, market)
-
-    response = requests.post(
-        endpoint,
-        json=payload,
-        timeout=REQUEST_TIMEOUT,
-        headers={
-            "Authorization": f"Bearer {api_token}",
-            "Content-Type": "application/json",
-            "User-Agent": "WorthBuyingVisualGenerator/4.2",
-        },
-    )
-    response.raise_for_status()
-
-    image_bytes = _extract_image_bytes(response)
-    _save_generated_image(image_bytes, output, article, market)
+    _make_safe_fallback_hero(article, market, output)
     return True
 
 
 def _make_safe_fallback_hero(article: dict, market: str, target: Path) -> None:
     """Reliable non-photographic fallback; never invent a picture of a product."""
-    from PIL import ImageDraw, ImageFont
-    import textwrap
-
-    canvas = Image.new("RGB", (OUTPUT_WIDTH, OUTPUT_HEIGHT), NAVY)
-    draw = ImageDraw.Draw(canvas)
-    draw.rectangle((0, 0, OUTPUT_WIDTH, 26), fill=TEAL)
-    draw.rounded_rectangle((90, 115, 1510, 790), radius=45, fill=DEEP_NAVY, outline=TEAL, width=5)
-    try:
-        font = ImageFont.truetype("DejaVuSans-Bold.ttf", 83)
-        small = ImageFont.truetype("DejaVuSans.ttf", 34)
-    except OSError:
-        font = ImageFont.load_default()
-        small = font
-    title = str(article.get("title") or article.get("slug") or "Buying guide").strip()
-    lines = textwrap.wrap(title, width=27, break_long_words=False)[:5]
-    y = 255
-    for line in lines:
-        draw.text((150, y), line, fill=WHITE, font=font)
-        y += 105
-    draw.text((150, 165), "WORTH BUYING " + market.upper(), fill=TEAL, font=small)
-    draw.text((150, 710), "Independent buying guide | Compare current retailer offers", fill=MUTED_WHITE, font=small)
-    target.parent.mkdir(parents=True, exist_ok=True)
-    canvas.save(target, "JPEG", quality=92, optimize=True)
+    # A simple guide icon is deliberately not a pretend photograph of a product.
+    icon = Image.new("RGBA", (600, 600), (255, 255, 255, 0))
+    draw = ImageDraw.Draw(icon)
+    draw.rounded_rectangle((35, 35, 565, 565), radius=80, fill="#e5f3f0")
+    draw.rounded_rectangle((175, 115, 455, 495), radius=25, outline=TEAL, width=12)
+    for y in (205, 295, 385):
+        draw.line((235, y, 395, y), fill=TEAL, width=12)
+        draw.line((140, y, 200, y), fill=TEAL, width=12)
+    payload = io.BytesIO()
+    icon.save(payload, format="PNG")
+    _save_clean_product_hero(payload.getvalue(), target, article, market)
 
 
 def generate_market(market: str, force: bool = False) -> int:
@@ -1169,14 +1122,6 @@ def generate_market(market: str, force: bool = False) -> int:
 
         slug = str(article["slug"]).strip()
         target = output_dir / f"{slug}.jpg"
-
-        if (not target.exists() and (not account_id or not api_token)
-                and not curated_configuration(market, slug)):
-            print(
-                f"[ai-visual-skip] {slug}: Cloudflare credentials are not configured "
-                "and no existing AI background is available."
-            )
-            continue
 
         try:
             changed = generate_image(
