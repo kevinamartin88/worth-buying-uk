@@ -1,11 +1,9 @@
 name: Weekly authority support articles
 
+# Extra editions are manual-only. The main commercial pipeline owns the
+# Monday/Wednesday/Saturday cadence; maintenance and indexing remain daily.
 on:
   workflow_dispatch:
-  schedule:
-    # Midweek supporting content, separate from the early-morning daily guide.
-    - cron: "17 11 * * 3"
-
 permissions:
   contents: write
   actions: write

@@ -1,13 +1,9 @@
 name: Weekly Savvy Buyer authority article
 
+# Extra editions are manual-only. The main commercial pipeline owns the
+# Monday/Wednesday/Saturday cadence; maintenance and indexing remain daily.
 on:
   workflow_dispatch:
-  schedule:
-    # One useful authority/support article each Monday. Daily commercial
-    # buying guides continue every day; we deliberately avoid a second generic
-    # Saturday article so crawl and internal-link equity stays product-focused.
-    - cron: "30 7 * * 1"
-
 permissions:
   contents: write
   actions: write

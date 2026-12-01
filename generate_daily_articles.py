@@ -19,6 +19,11 @@ from src.product_relevance import streaming_player, streaming_player_aspects, st
 from src.price_tracking import refresh_tracked_prices
 from src.google_trends import rank_topics_by_trends, trend_keyword_for_title
 from src.google_shopping_trends import rank_topics_by_google_shopping
+from src.editorial_policy import (
+    publication_day, distinct_products, comparison_decisions,
+    observed_research_topics, ready_for_edition, commissionable_product_links,
+)
+from src.publication_quality import repair_affiliate_links
 from src.traffic_growth import (
     buyer_fit_copy,
     ctr_description,
@@ -39,8 +44,8 @@ PRICE_HISTORY_PATH = ROOT / "state" / "daily_price_history.json"
 REFRESH_AFTER_DAYS = 56
 LONDON_TZ = ZoneInfo("Europe/London")
 
-# Do not publish a daily article merely because it is next in a curated list.
-# At least one current Google-derived demand signal must clear these thresholds.
+# Prefer observed commercial search demand over a simple topic rotation.
+# If optional Google sources are unavailable, retain seasonal shopping intent.
 MIN_FRESH_TREND_SCORE = 55.0
 MIN_TREND_DEMAND_SCORE = 40.0
 MIN_GSC_DEMAND_SCORE = 50.0
@@ -48,7 +53,7 @@ MIN_GSC_IMPRESSIONS = 10.0
 MIN_COMBINED_DEMAND_SCORE = 40.0
 
 
-# If live Google signals are weak or unavailable, we still publish every day.
+# Live-data outages do not create extra posts or productless editions.
 # The fallback order is seasonal first, then evergreen high-intent shopping.
 SEASONAL_FALLBACKS = {
     1: ("portable-heaters", "electric-blankets", "dehumidifiers", "air-purifiers", "coffee-machines", "slow-cookers", "jump-starters", "battery-chargers"),
@@ -903,7 +908,7 @@ def authority_candidate_pool(
         if (today - last).days >= REFRESH_AFTER_DAYS:
             due.append(topic)
 
-    # A daily slot must prefer a genuinely new guide over resurfacing an old URL.
+    # Prefer an uncovered shopping question, then improve its permanent guide.
     fresh_focused = [topic for topic in focused if not topic_already_covered(article_dir, topic, year)]
     if fresh_focused:
         return fresh_focused
@@ -911,8 +916,7 @@ def authority_candidate_pool(
     fresh_all = [topic for topic in core if not topic_already_covered(article_dir, topic, year)]
     if fresh_all:
         return fresh_all
-    # If every authority topic has a guide, create a clearly dated new edition
-    # (unique slug below), rather than pretending an existing post is new.
+    # Covered topics reuse their permanent URLs instead of competing dated copies.
     if due:
         return due
     dated.sort(key=lambda row: row[0])
@@ -1046,8 +1050,18 @@ def pick_topic(
             f"had weak web demand (score={trend_score:.2f}; minimum={MIN_FRESH_TREND_SCORE:.2f})"
         )
 
-    # Never skip a day. If Google cannot provide a usable live product signal,
-    # use a seasonal commercial-intent fallback, then evergreen high-intent.
+    researched = observed_research_topics(
+        load_json(ROOT / 'state' / 'guide_research.json'), market, candidate_pool,
+        datetime.now(LONDON_TZ),
+    )
+    if researched:
+        topic, signal = researched[0]
+        print(f"[weekly-research-pick] {market.upper()}: {topic[1]}")
+        if signal.get('source') == 'google-search-console':
+            return topic, None, signal, float(signal['score'])
+        return topic, signal, None, float(signal['score'])
+
+    # Optional trend services must not stop a scheduled commercial edition.
     topic = _fallback_topic(candidate_pool, month)
     print(
         f"[seasonal-fallback-pick] {market.upper()}: {topic[1]} "
@@ -2171,9 +2185,10 @@ def build_article(
         picks = []
 
     if picks:
+        picks = distinct_products(picks)
         add_amazon_prices(picks, market, query)
 
-    live = len(picks) >= 3
+    live = len(picks) >= 2
     sections = (
         live_sections(picks, market, display, query)
         if live
@@ -2230,7 +2245,7 @@ def build_article(
     )
 
     daily_guide_date = checked_date
-    daily_freshness_label = "UPDATED DAILY GUIDE" if is_refresh else "NEW DAILY GUIDE"
+    daily_freshness_label = "UPDATED BUYING GUIDE" if is_refresh else "NEW BUYING GUIDE"
     daily_freshness = (
         '<p class="wb-daily-freshness"><strong>'
         + html.escape(f"{daily_freshness_label} · {daily_guide_date.upper()}")
@@ -2239,6 +2254,7 @@ def build_article(
 
     from src.owner_reviews import product_comparison_html
     comparison = product_comparison_html(picks, market) if live else ''
+    decisions = comparison_decisions(picks, market) if live else ''
     content = (
         daily_freshness
         + f"<p><strong>{html.escape(buyer_intro(display, region, year, live))}</strong></p>\n"
@@ -2248,6 +2264,7 @@ def build_article(
         f"{editorial_trust_html(market, checked_date)}"
         f"{quick_picks_html(picks, market, query) if live and market != 'us' else ''}"
         f"{comparison}"
+        f"{decisions}"
         f"<h2>{'Current picks worth comparing' if live else 'Current retailer searches worth checking'}</h2>\n"
         f"{sections}\n"
         "<h2>How to choose the right option</h2>\n"
@@ -2256,7 +2273,7 @@ def build_article(
         "only on headline price or a claimed discount.</p>\n"
         f"<ul>{check_html}</ul>\n"
         f"{retailer_comparison_html(market, display)}"
-        "<h2>How we choose these daily picks</h2>\n"
+        "<h2>How we choose these products</h2>\n"
         "<p>We compare the exact models, listing specifications, included accessories, condition and current retailer offers. "
         "Where we have checked product-specific customer comments or published reviews, we link the source beside the "
         "relevant discussion and explain useful strengths and drawbacks. Seller feedback describes a transaction, not the "
@@ -2306,6 +2323,7 @@ def build_article(
             "search_intent": "commercial investigation",
             "related_guide_count": len(guides),
             "google_demand_signal": trend_signal,
+            "search_console_demand_signal": gsc_signal,
             "google_demand_title_phrase": trend_title_phrase,
             "demand_score": demand_score,
             "last_checked_iso": checked_at.date().isoformat(),
@@ -2380,11 +2398,19 @@ def build_article(
     except (OSError, ValueError, TypeError, KeyError, AttributeError):
         pass  # Missing or malformed optional editorial history cannot stop daily publishing.
     from src.product_checks import prepare_article_products
-    return prepare_article_products(article, market)
+    article = prepare_article_products(article, market)
+    if not (article.get('_research') or {}).get('preserve_editorial_body'):
+        article['content_html'] = repair_affiliate_links(article['content_html'], market, slug)
+    article['_monetisation']['direct_product_link_count'] = commissionable_product_links(article, market)
+    article['_seo']['editorial_schedule'] = 'Monday, Wednesday, Saturday — Europe/London'
+    return article
 
 
 def main() -> None:
     now = datetime.now(LONDON_TZ)
+    if not publication_day(now):
+        print('[edition-skip] No scheduled edition today (Monday, Wednesday, Saturday).')
+        return
     today = now.date().isoformat()
     year = now.year
     weekday = now.weekday()
@@ -2396,7 +2422,10 @@ def main() -> None:
 
     for market in ("uk", "us"):
         market_state = state.get(market, {})
-        if market_state.get("date") == today and market_state.get("content_action") == "created":
+        pending = market_state.get('pending_edition', {})
+        attempted_before = pending.get('attempted_topics', []) if pending.get('date') == today else []
+        selected_today.update(attempted_before)
+        if market_state.get("date") == today and market_state.get("content_action") in {"created", "refreshed"}:
             print(
                 f"[daily-skip] {market.upper()}: article already generated today "
                 f"({market_state.get('slug')})"
@@ -2421,27 +2450,39 @@ def main() -> None:
         planned_slug = evergreen_article_slug(topic[0], market)
         planned_target = article_dir / f"{planned_slug}.json"
         refreshing = planned_target.exists()
-        # Once a topic has been covered, use a distinctive dated edition with
-        # its own article and URL. Never overwrite/feature an old post as "new".
-        unique_slug = f"{planned_slug}-daily-{today}" if refreshing else planned_slug
-        if (article_dir / f"{unique_slug}.json").exists():
-            raise RuntimeError(f"Today's unique guide already exists: {unique_slug}")
-
-        article = build_article(
-            topic,
-            market,
-            year,
-            trend_signal=trend_signal,
-            gsc_signal=gsc_signal,
-            demand_score=demand_score,
-            is_refresh=False,
-            slug_override=unique_slug,
-        )
+        # A covered question updates its existing canonical. Search-only fallback
+        # pages are not commercial editions: try another topic, then retry later.
+        article = None
+        attempts = list(attempted_before)
+        for attempt in range(2):
+            if attempt:
+                topic, trend_signal, gsc_signal, demand_score = pick_topic(
+                    article_dir, year, weekday, market, month=now.month,
+                    excluded_topic_keys=selected_today,
+                )
+                selected_today.add(topic[0])
+                planned_slug = evergreen_article_slug(topic[0], market)
+                refreshing = (article_dir / f'{planned_slug}.json').exists()
+            candidate = build_article(
+                topic, market, year, trend_signal=trend_signal,
+                gsc_signal=gsc_signal, demand_score=demand_score,
+                is_refresh=refreshing, slug_override=planned_slug,
+            )
+            if ready_for_edition(candidate, market):
+                article = candidate
+                break
+            attempts.append(topic[0])
+        if article is None:
+            state[market] = {**market_state, 'pending_edition': {
+                'date': today, 'attempted_topics': attempts,
+                'reason': 'No comparison with current products and attributed direct affiliate links; retry pending',
+            }}
+            print(f'[edition-pending] {market.upper()}: no verified commercial comparison; normal retry retained.')
+            continue
         if refreshing:
             article["pinterest_title"] = article["title"]
-            article["_seo"]["description"] = str(article["_seo"].get("description") or "") + " Updated " + today + "."
         target = article_dir / f"{article['slug']}.json"
-        article.setdefault("_promotion", {})["is_refresh"] = False
+        article.setdefault("_promotion", {})["is_refresh"] = refreshing
         article["_promotion"]["promotion_token"] = f"{today}:{market}:{article['slug']}"
 
         target.write_text(
@@ -2473,6 +2514,11 @@ def main() -> None:
                 else None
             ),
             "selection_basis": (
+                "weekly-research-search-console"
+                if gsc_signal
+                else "weekly-research-observation"
+                if (trend_signal or {}).get('weekly_research')
+                else
                 "google-shopping-trends-cache"
                 if (trend_signal or {}).get("cached")
                 else "google-shopping-trends"
@@ -2483,12 +2529,12 @@ def main() -> None:
             ),
             "live_ebay_picks": bool(article["_generator"]["live_ebay_picks"]),
             "pick_count": int(article["_generator"]["pick_count"]),
-            "content_action": "created",
+            "content_action": "refreshed" if refreshing else "created",
             "authority_cluster": article["_seo"]["authority_cluster"],
             "monetisation_goal": article["_monetisation"]["primary_goal"],
         }
         generated += 1
-        action = "created"
+        action = state[market]['content_action']
         print(
             f"[daily-{action}] {market.upper()}: {target.relative_to(ROOT)} "
             f"(day={day_name}, selection_basis={state[market]['selection_basis']}, "

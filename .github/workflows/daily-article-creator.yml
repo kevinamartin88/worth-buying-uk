@@ -1,4 +1,4 @@
-name: Daily UK and USA article creator
+name: Monday Wednesday Saturday UK and USA guides
 
 on:
   workflow_dispatch:
@@ -8,13 +8,10 @@ on:
     paths:
       - "state/manual-daily-kick.txt"
   schedule:
-    # Start shortly after midnight and retry hourly through the early morning.
-    # GitHub cron is UTC-only, so including 23:07 plus 00:07-06:07 gives us
-    # a useful 00:07 UK attempt in BST and GMT. Later attempts are lightweight
-    # because the state check exits as soon as today's UK/USA pair exists.
-    # This gives GitHub several chances to recover from scheduler delays while
-    # targeting completion well before 07:00 UK time.
-    - cron: "7 23,0-6 * * *"
+    # Previous UTC evening covers London midnight in BST; the London weekday
+    # guard excludes the GMT evening and delayed off-day runs.
+    - cron: "7 23 * * 0,2,5"
+    - cron: "7 0-6 * * 1,3,6"
 
 permissions:
   contents: write
@@ -40,9 +37,10 @@ jobs:
           EVENT_NAME: ${{ github.event_name }}
           EVENT_SCHEDULE: ${{ github.event.schedule }}
         run: |
-          if [ "$EVENT_NAME" != "schedule" ]; then
-            echo "run=true" >> "$GITHUB_OUTPUT"
-            echo "slot=manual" >> "$GITHUB_OUTPUT"
+          weekday="$(TZ=Europe/London date +%u)"
+          if [[ "$weekday" != "1" && "$weekday" != "3" && "$weekday" != "6" ]]; then
+            echo "run=false" >> "$GITHUB_OUTPUT"
+            echo "slot=non-publication-day" >> "$GITHUB_OUTPUT"
             exit 0
           fi
 
@@ -74,7 +72,7 @@ jobs:
 
           uk_action="$(jq -r '.uk.content_action // ""' state/daily_article_generator.json 2>/dev/null || true)"
           us_action="$(jq -r '.us.content_action // ""' state/daily_article_generator.json 2>/dev/null || true)"
-          if [ "$uk_date" = "$today" ] && [ "$us_date" = "$today" ] && [ "$uk_action" = "created" ] && [ "$us_action" = "created" ]; then
+          if [ "$uk_date" = "$today" ] && [ "$us_date" = "$today" ] && [[ "$uk_action" =~ ^(created|refreshed)$ ]] && [[ "$us_action" =~ ^(created|refreshed)$ ]]; then
             echo "Today's UK and USA new article files exist; checking published state."
             echo "needed=false" >> "$GITHUB_OUTPUT"
           else
@@ -97,7 +95,7 @@ jobs:
         if: steps.daily.outputs.needed == 'true'
         env:
           PYTHONPATH: .
-        run: pytest -q tests/test_google_trends.py tests/test_google_shopping_trends.py tests/test_daily_demand_gate.py
+        run: pytest -q tests/test_google_trends.py tests/test_google_shopping_trends.py tests/test_daily_demand_gate.py tests/test_editorial_policy.py
 
       - name: Create one UK and one USA article
         if: steps.daily.outputs.needed == 'true'
@@ -149,6 +147,13 @@ jobs:
         run: |
           today="$(TZ=Europe/London date +%F)"
           for market in uk us; do
+            edition_date="$(jq -r --arg m "$market" '.[$m].date // ""' state/daily_article_generator.json)"
+            edition_action="$(jq -r --arg m "$market" '.[$m].content_action // ""' state/daily_article_generator.json)"
+            if [ "$edition_date" != "$today" ] || ! [[ "$edition_action" =~ ^(created|refreshed)$ ]]; then
+              echo "$market=false" >> "$GITHUB_OUTPUT"
+              echo "[$market] Commercial edition is pending; do not upload an older or productless fallback."
+              continue
+            fi
             slug="$(jq -r --arg m "$market" '.[$m].slug // ""' state/daily_article_generator.json)"
             file="state/articles_published.json"
             if [ "$market" = "us" ]; then file="state/articles_us_published.json"; fi

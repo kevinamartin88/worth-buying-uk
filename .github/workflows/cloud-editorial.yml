@@ -1,5 +1,7 @@
 name: Cloud bespoke guides and traffic improvement
 
+# Extra editions are manual-only. The main commercial pipeline owns the
+# Monday/Wednesday/Saturday cadence; maintenance and indexing remain daily.
 on:
   workflow_dispatch:
     inputs:
@@ -10,12 +12,6 @@ on:
   push:
     branches: [main]
     paths: [state/manual-cloud-editorial-kick.txt]
-  schedule:
-    # Two UTC opportunities accommodate BST/GMT and scheduler delays.
-    # The program gates by London local time and records each completed slot.
-    - cron: "13 9,10 * * 3"
-    - cron: "23 10,11 * * 2,4"
-
 permissions:
   contents: write
   actions: write

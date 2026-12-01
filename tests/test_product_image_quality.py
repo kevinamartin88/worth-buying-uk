@@ -114,6 +114,7 @@ def test_persistent_timeout_does_not_approve_an_unfetched_photo(monkeypatch):
 @pytest.mark.parametrize('status', [404, 429, 500, 502, 503, 504])
 def test_unavailable_optional_photo_does_not_block_other_products(monkeypatch, status):
     calls = []
+    monkeypatch.setattr(quality.time, "sleep", lambda _: None)
     def dimensions(url):
         calls.append(url)
         if '/unavailable/' in url:
@@ -130,7 +131,9 @@ def test_unavailable_optional_photo_does_not_block_other_products(monkeypatch, s
     assert '/valid/s-l1600.jpg' in result and 'alt="Second model"' in result
     assert '/unavailable/s-l1600.jpg' not in result
     assert 'Original product link' in result
-    assert len([url for url in calls if '/unavailable/' in url]) == 1
+    # One bounded fetch sequence per image, not another sequence for its duplicate.
+    assert len([url for url in calls if '/unavailable/' in url]) == (1 if status == 404 else 3)
+    assert len([url for url in calls if '/valid/' in url]) == 1
     assert quality.prepare_product_images(result) == result
 
 
