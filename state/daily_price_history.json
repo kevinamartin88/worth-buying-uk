@@ -361,7 +361,7 @@
   },
   "daily|uk|v1|126610484241|0": {
     "article_slug": "best-smartwatches-worth-buying-uk",
-    "last_attempt_date": "2026-11-17",
+    "last_attempt_date": "2026-12-01",
     "observations": [
       {
         "currency": "GBP",
@@ -648,8 +648,8 @@
     "tracking_status": "active"
   },
   "daily|uk|v1|127602155859|0": {
-    "article_slug": "best-large-capacity-air-fryers-worth-buying-uk",
-    "last_attempt_date": "2026-11-24",
+    "article_slug": "best-large-capacity-air-fryers-worth-buying-uk-daily-2026-12-01",
+    "last_attempt_date": "2026-12-01",
     "observations": [
       {
         "currency": "GBP",
@@ -704,6 +704,12 @@
         "date": "2026-11-24",
         "price": 74.99,
         "ts": "2026-11-24T06:54:42.257238+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-12-01",
+        "price": 74.99,
+        "ts": "2026-12-01T00:50:16.933640+00:00"
       }
     ],
     "title": "EMtronics 10L Stack Dual Air Fryer Double Basket Large Family Size - White",
@@ -1197,7 +1203,7 @@
   },
   "daily|uk|v1|134426080517|0": {
     "article_slug": "best-printers-worth-buying-uk",
-    "last_attempt_date": "2026-11-17",
+    "last_attempt_date": "2026-12-01",
     "observations": [
       {
         "currency": "GBP",
@@ -1216,6 +1222,12 @@
         "date": "2026-11-17",
         "price": 59.95,
         "ts": "2026-11-17T05:01:54.661335+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-12-01",
+        "price": 59.95,
+        "ts": "2026-12-01T00:50:04.848604+00:00"
       }
     ],
     "title": "Epson Expression Home XP-3200 Inkjet Printer Multifunction Print Scan Copy Wi-Fi",
@@ -2076,8 +2088,8 @@
     "tracking_status": "active"
   },
   "daily|uk|v1|146583641088|0": {
-    "article_slug": "best-large-capacity-air-fryers-worth-buying-uk",
-    "last_attempt_date": "2026-11-26",
+    "article_slug": "best-large-capacity-air-fryers-worth-buying-uk-daily-2026-12-01",
+    "last_attempt_date": "2026-12-01",
     "observations": [
       {
         "currency": "GBP",
@@ -2132,6 +2144,12 @@
         "date": "2026-11-26",
         "price": 37.99,
         "ts": "2026-11-26T00:34:38.047414+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-12-01",
+        "price": 37.99,
+        "ts": "2026-12-01T00:50:16.933640+00:00"
       }
     ],
     "title": "EMtronics EMAF45L Large Family Air Fryer with 4.5L Basket and Timer - Black",
@@ -5411,7 +5429,7 @@
   },
   "daily|uk|v1|256686810112|0": {
     "article_slug": "best-carpet-cleaners-worth-buying-uk",
-    "last_attempt_date": "2026-11-16",
+    "last_attempt_date": "2026-12-01",
     "observations": [
       {
         "currency": "GBP",
@@ -5436,6 +5454,12 @@
         "date": "2026-11-16",
         "price": 69.99,
         "ts": "2026-11-16T02:40:57.948927+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-12-01",
+        "price": 59.99,
+        "ts": "2026-12-01T00:50:04.848604+00:00"
       }
     ],
     "title": "Vax ECR2V1P Dual Power Advance Carpet Washer Machine Only",
@@ -5443,7 +5467,7 @@
   },
   "daily|uk|v1|256745840192|557176729356": {
     "article_slug": "best-luggage-worth-buying-uk",
-    "last_attempt_date": "2026-11-16",
+    "last_attempt_date": "2026-12-01",
     "observations": [
       {
         "currency": "GBP",
@@ -5456,6 +5480,12 @@
         "date": "2026-11-16",
         "price": 29.95,
         "ts": "2026-11-16T02:40:57.948927+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-12-01",
+        "price": 25.46,
+        "ts": "2026-12-01T00:50:04.848604+00:00"
       }
     ],
     "title": "55x40x20 Ryanair Cabin Suitcase 4 Wheel HardShell Luggage Case Hand Carry On ABS",
@@ -5527,7 +5557,7 @@
   },
   "daily|uk|v1|257040799476|0": {
     "article_slug": "best-stand-mixers-worth-buying-uk",
-    "last_attempt_date": "2026-11-16",
+    "last_attempt_date": "2026-12-01",
     "observations": [
       {
         "currency": "GBP",
@@ -5546,6 +5576,12 @@
         "date": "2026-11-16",
         "price": 64.99,
         "ts": "2026-11-16T02:40:57.948927+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-12-01",
+        "price": 69.99,
+        "ts": "2026-12-01T00:50:04.848604+00:00"
       }
     ],
     "title": "Salter Alchemy Stand Mixer – 8 Speeds, 5L Bowl, Whisk, Dough Hook, 1300W",
@@ -5599,7 +5635,7 @@
   },
   "daily|uk|v1|257800878436|0": {
     "article_slug": "best-stand-mixers-worth-buying-uk",
-    "last_attempt_date": "2026-11-16",
+    "last_attempt_date": "2026-12-01",
     "observations": [
       {
         "currency": "GBP",
@@ -5618,6 +5654,12 @@
         "date": "2026-11-16",
         "price": 74.99,
         "ts": "2026-11-16T02:40:57.948927+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-12-01",
+        "price": 74.99,
+        "ts": "2026-12-01T00:50:04.848604+00:00"
       }
     ],
     "title": "Salter Marino Stand Mixer 1200W 5L 6 Speed Open Box",
@@ -5645,7 +5687,7 @@
   },
   "daily|uk|v1|264901562269|0": {
     "article_slug": "best-carpet-cleaners-worth-buying-uk",
-    "last_attempt_date": "2026-11-16",
+    "last_attempt_date": "2026-12-01",
     "observations": [
       {
         "currency": "GBP",
@@ -5685,7 +5727,7 @@
   },
   "daily|uk|v1|266979217860|0": {
     "article_slug": "best-slow-cookers-worth-buying-uk",
-    "last_attempt_date": "2026-11-16",
+    "last_attempt_date": "2026-12-01",
     "observations": [
       {
         "currency": "GBP",
@@ -5728,6 +5770,12 @@
         "date": "2026-11-16",
         "price": 39.99,
         "ts": "2026-11-16T02:40:57.948927+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-12-01",
+        "price": 39.99,
+        "ts": "2026-12-01T00:50:04.848604+00:00"
       }
     ],
     "title": "Salter Retro 6.5L Slow Cooker 3 Heat Settings/Keep Warm for Family Cooking Cream",
@@ -5749,7 +5797,7 @@
   },
   "daily|uk|v1|267084588491|567476799348": {
     "article_slug": "best-storage-bins-worth-buying-uk-2026",
-    "last_attempt_date": "2026-11-16",
+    "last_attempt_date": "2026-12-01",
     "observations": [
       {
         "currency": "GBP",
@@ -5774,6 +5822,12 @@
         "date": "2026-11-16",
         "price": 35.99,
         "ts": "2026-11-16T02:40:57.948927+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-12-01",
+        "price": 35.99,
+        "ts": "2026-12-01T00:50:04.848604+00:00"
       }
     ],
     "title": "Plastic Clear Storage Boxes with Lids Stackable UK Made Box Home Office Kitchen",
@@ -5781,7 +5835,7 @@
   },
   "daily|uk|v1|267349089333|567132462441": {
     "article_slug": "best-luggage-worth-buying-uk",
-    "last_attempt_date": "2026-11-16",
+    "last_attempt_date": "2026-12-01",
     "observations": [
       {
         "currency": "GBP",
@@ -5794,6 +5848,12 @@
         "date": "2026-11-16",
         "price": 34.95,
         "ts": "2026-11-16T02:40:57.948927+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-12-01",
+        "price": 29.71,
+        "ts": "2026-12-01T00:50:04.848604+00:00"
       }
     ],
     "title": "56X45X25 Easyjet Cabin Suitcase Bag 4 wheel Lightweight Luggage HardShell ABS",
@@ -5801,7 +5861,7 @@
   },
   "daily|uk|v1|267440650710|0": {
     "article_slug": "affordable-homeware-for-students-uk",
-    "last_attempt_date": "2026-11-16",
+    "last_attempt_date": "2026-12-01",
     "observations": [
       {
         "currency": "GBP",
@@ -5814,6 +5874,12 @@
         "date": "2026-11-16",
         "price": 11.95,
         "ts": "2026-11-16T02:40:57.948927+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-12-01",
+        "price": 12.58,
+        "ts": "2026-12-01T00:50:04.848604+00:00"
       }
     ],
     "title": "Laundry Basket Washing Dirty Clothes Folding Hamper Bag Large Storage Bin Handle",
@@ -5849,7 +5915,7 @@
   },
   "daily|uk|v1|267742166123|0": {
     "article_slug": "best-air-fryers-worth-buying-uk-2026",
-    "last_attempt_date": "2026-11-16",
+    "last_attempt_date": "2026-12-01",
     "observations": [
       {
         "currency": "GBP",
@@ -5937,7 +6003,7 @@
   },
   "daily|uk|v1|276645434428|0": {
     "article_slug": "best-slow-cookers-worth-buying-uk",
-    "last_attempt_date": "2026-11-16",
+    "last_attempt_date": "2026-12-01",
     "observations": [
       {
         "currency": "GBP",
@@ -5980,6 +6046,12 @@
         "date": "2026-11-16",
         "price": 27.99,
         "ts": "2026-11-16T02:40:57.948927+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-12-01",
+        "price": 27.99,
+        "ts": "2026-12-01T00:50:04.848604+00:00"
       }
     ],
     "title": "Salter Kuro 3.5L Slow Cooker 3 Heat Settings/Keep Warm for Family Cooking 200W",
@@ -5987,7 +6059,7 @@
   },
   "daily|uk|v1|277173082970|0": {
     "article_slug": "best-air-purifiers-worth-buying-uk",
-    "last_attempt_date": "2026-11-16",
+    "last_attempt_date": "2026-12-01",
     "observations": [
       {
         "currency": "GBP",
@@ -6036,6 +6108,12 @@
         "date": "2026-11-16",
         "price": 69.99,
         "ts": "2026-11-16T02:40:57.948927+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-12-01",
+        "price": 69.99,
+        "ts": "2026-12-01T00:50:04.848604+00:00"
       }
     ],
     "title": "PureMate PM-510 True HEPA Air Purifier and Ioniser with UV-C Sanitizer - Black",
@@ -6125,7 +6203,7 @@
   },
   "daily|uk|v1|277713576803|0": {
     "article_slug": "air-fryers-for-students-uk",
-    "last_attempt_date": "2026-11-16",
+    "last_attempt_date": "2026-12-01",
     "observations": [
       {
         "currency": "GBP",
@@ -6162,6 +6240,12 @@
         "date": "2026-11-16",
         "price": 14.99,
         "ts": "2026-11-16T02:40:57.948927+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-12-01",
+        "price": 14.99,
+        "ts": "2026-12-01T00:50:04.848604+00:00"
       }
     ],
     "title": "( Fan ) COSORI CAF-P653KUKR Air Fryer Large 6.2L, Clear Blaze air fryer #39-3",
@@ -6169,7 +6253,7 @@
   },
   "daily|uk|v1|277713577179|0": {
     "article_slug": "air-fryers-for-students-uk",
-    "last_attempt_date": "2026-11-16",
+    "last_attempt_date": "2026-12-01",
     "observations": [
       {
         "currency": "GBP",
@@ -6206,6 +6290,12 @@
         "date": "2026-11-16",
         "price": 14.99,
         "ts": "2026-11-16T02:40:57.948927+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-12-01",
+        "price": 14.99,
+        "ts": "2026-12-01T00:50:04.848604+00:00"
       }
     ],
     "title": "( Heater ) COSORI CAF-P653KUKR Air Fryer Large 6.2L, Clear Blaze air fryer #39-3",
@@ -6213,7 +6303,7 @@
   },
   "daily|uk|v1|278050511189|0": {
     "article_slug": "best-air-fryers-worth-buying-uk-2026",
-    "last_attempt_date": "2026-11-16",
+    "last_attempt_date": "2026-12-01",
     "observations": [
       {
         "currency": "GBP",
@@ -6232,6 +6322,12 @@
         "date": "2026-11-16",
         "price": 24.99,
         "ts": "2026-11-16T02:40:57.948927+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-12-01",
+        "price": 24.99,
+        "ts": "2026-12-01T00:50:04.848604+00:00"
       }
     ],
     "title": "Chefman Air Fryer 2 LITRE RJ38-2T-GREY-UK TurboFry Air Fryer 900W Glossy Finish",
@@ -6421,7 +6517,7 @@
   },
   "daily|uk|v1|284139668350|585628158209": {
     "article_slug": "prime-big-deal-days-ssds-uk-2026",
-    "last_attempt_date": "2026-11-16",
+    "last_attempt_date": "2026-12-01",
     "observations": [
       {
         "currency": "GBP",
@@ -6458,6 +6554,12 @@
         "date": "2026-11-16",
         "price": 81.98,
         "ts": "2026-11-16T02:40:57.948927+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-12-01",
+        "price": 81.98,
+        "ts": "2026-12-01T00:50:04.848604+00:00"
       }
     ],
     "title": "Kingston A400 SSD 1TB, 480GB/240GB SATA III 2.5\" Fast Solid State Drive Storage",
@@ -6891,7 +6993,7 @@
   },
   "daily|uk|v1|296432467367|0": {
     "article_slug": "best-electric-toothbrushes-worth-buying-uk",
-    "last_attempt_date": "2026-11-16",
+    "last_attempt_date": "2026-12-01",
     "observations": [
       {
         "currency": "GBP",
@@ -6901,7 +7003,7 @@
       }
     ],
     "title": "Oral-B Vitality PRO Electric Toothbrush With Timer Lilac",
-    "tracking_status": "active"
+    "tracking_status": "unavailable"
   },
   "daily|uk|v1|296669307301|0": {
     "article_slug": "best-soundbars-worth-buying-uk-2026",
@@ -7241,7 +7343,7 @@
   },
   "daily|uk|v1|305870963131|0": {
     "article_slug": "best-electric-toothbrushes-worth-buying-uk",
-    "last_attempt_date": "2026-11-16",
+    "last_attempt_date": "2026-12-01",
     "observations": [
       {
         "currency": "GBP",
@@ -7251,7 +7353,7 @@
       }
     ],
     "title": "Oral-B Pro 1 Electric Toothbrush With Timer Blue",
-    "tracking_status": "active"
+    "tracking_status": "unavailable"
   },
   "daily|uk|v1|305902341598|0": {
     "article_slug": "best-cordless-drills-worth-buying-uk",
@@ -7874,8 +7976,8 @@
     "tracking_status": "active"
   },
   "daily|uk|v1|318897959885|0": {
-    "article_slug": "best-large-capacity-air-fryers-worth-buying-uk",
-    "last_attempt_date": "2026-11-24",
+    "article_slug": "best-large-capacity-air-fryers-worth-buying-uk-daily-2026-12-01",
+    "last_attempt_date": "2026-12-01",
     "observations": [
       {
         "currency": "GBP",
@@ -7918,6 +8020,12 @@
         "date": "2026-11-24",
         "price": 79.99,
         "ts": "2026-11-24T06:54:42.257238+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-12-01",
+        "price": 79.99,
+        "ts": "2026-12-01T00:50:16.933640+00:00"
       }
     ],
     "title": "Air Fryer Kitchen Master 8L Digital Dual Basket Large Family CSB97466 New",
@@ -10283,6 +10391,20 @@
     "title": "eufy E25 Omni, Robot Vacuum Cleaner with Mop, Self-Clean Acceptable condition",
     "tracking_status": "unavailable"
   },
+  "daily|uk|v1|407155812525|0": {
+    "article_slug": "best-large-capacity-air-fryers-worth-buying-uk-daily-2026-12-01",
+    "last_attempt_date": "2026-12-01",
+    "observations": [
+      {
+        "currency": "GBP",
+        "date": "2026-12-01",
+        "price": 31.95,
+        "ts": "2026-12-01T00:50:16.933640+00:00"
+      }
+    ],
+    "title": "EMtronics EMAF45L Large Family Air Fryer with 4.5L Basket Timer - Black - USED",
+    "tracking_status": "active"
+  },
   "daily|uk|v1|407187284833|0": {
     "article_slug": "best-robot-vacuum-cleaners-worth-buying-uk-2026",
     "last_attempt_date": "2026-10-31",
@@ -10939,7 +11061,7 @@
   },
   "daily|us|v1|115320506953|0": {
     "article_slug": "best-cordless-drills-worth-buying-us",
-    "last_attempt_date": "2026-11-15",
+    "last_attempt_date": "2026-12-01",
     "observations": [
       {
         "currency": "USD",
@@ -10964,6 +11086,12 @@
         "date": "2026-11-15",
         "price": 68.19,
         "ts": "2026-11-15T02:32:11.372998+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-12-01",
+        "price": 68.19,
+        "ts": "2026-12-01T00:50:16.999526+00:00"
       }
     ],
     "title": "New Dewalt DCD777B 20V 20 Volt Max 1/2\" Compact 2 Speed Brushless Drill Driver",
@@ -11161,7 +11289,7 @@
   },
   "daily|us|v1|127593521144|0": {
     "article_slug": "affordable-homeware-for-students-us",
-    "last_attempt_date": "2026-11-15",
+    "last_attempt_date": "2026-12-01",
     "observations": [
       {
         "currency": "USD",
@@ -11180,6 +11308,12 @@
         "date": "2026-11-15",
         "price": 16.95,
         "ts": "2026-11-15T02:32:11.372998+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-12-01",
+        "price": 16.95,
+        "ts": "2026-12-01T00:50:16.999526+00:00"
       }
     ],
     "title": "❤️VALUE 4 Pack IKEA Parkla Zippered Under Bed Storage Case/Bag  NEW",
@@ -11225,7 +11359,7 @@
   },
   "daily|us|v1|127856095053|0": {
     "article_slug": "best-cordless-drills-worth-buying-us",
-    "last_attempt_date": "2026-11-15",
+    "last_attempt_date": "2026-12-01",
     "observations": [
       {
         "currency": "USD",
@@ -11244,6 +11378,12 @@
         "date": "2026-11-15",
         "price": 25.99,
         "ts": "2026-11-15T02:32:11.372998+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-12-01",
+        "price": 25.99,
+        "ts": "2026-12-01T00:50:16.999526+00:00"
       }
     ],
     "title": "21V Cordless Drill Electric Screwdriver 3/8in Keyless Chuck Work Light Kit",
@@ -11407,13 +11547,19 @@
   },
   "daily|us|v1|133844565899|0": {
     "article_slug": "best-seasonal-hobby-kits-worth-buying-us",
-    "last_attempt_date": "2026-11-15",
+    "last_attempt_date": "2026-12-01",
     "observations": [
       {
         "currency": "USD",
         "date": "2026-11-15",
         "price": 16.48,
         "ts": "2026-11-15T02:32:24.082401+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-12-01",
+        "price": 16.48,
+        "ts": "2026-12-01T00:50:16.999526+00:00"
       }
     ],
     "title": "24PCS Gundam Modeler Basic Tool Set Craft Kit Car Model Hobby Building Repairing",
@@ -13849,7 +13995,7 @@
   },
   "daily|us|v1|177849629250|477421712811": {
     "article_slug": "best-loungewear-worth-buying-us",
-    "last_attempt_date": "2026-11-15",
+    "last_attempt_date": "2026-12-01",
     "observations": [
       {
         "currency": "USD",
@@ -13865,7 +14011,7 @@
       }
     ],
     "title": "PJ Salvage Peri Vacay Vibes Waffle Hoodie Loungewear Set RUVVHD/RUVVP1",
-    "tracking_status": "active"
+    "tracking_status": "ended"
   },
   "daily|us|v1|178051649562|0": {
     "article_slug": "best-electric-shavers-worth-buying-us",
@@ -14537,13 +14683,19 @@
   },
   "daily|us|v1|189027269929|0": {
     "article_slug": "best-seasonal-hobby-kits-worth-buying-us",
-    "last_attempt_date": "2026-11-15",
+    "last_attempt_date": "2026-12-01",
     "observations": [
       {
         "currency": "USD",
         "date": "2026-11-15",
         "price": 40.0,
         "ts": "2026-11-15T02:32:24.082401+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-12-01",
+        "price": 40.0,
+        "ts": "2026-12-01T00:50:16.999526+00:00"
       }
     ],
     "title": "HOBBY CRAFT HISPANO HA-1112 MIL BUCHON  1/48 HC1542 Model Kit New Sealed*",
@@ -14761,6 +14913,20 @@
       }
     ],
     "title": "Toshiba - 50\" Class M450 QLED Series 4K UHD Smart Fire TV (2026)",
+    "tracking_status": "active"
+  },
+  "daily|us|v1|198400921216|497664458825": {
+    "article_slug": "best-wireless-earbuds-worth-buying-us-daily-2026-12-01",
+    "last_attempt_date": "2026-12-01",
+    "observations": [
+      {
+        "currency": "USD",
+        "date": "2026-12-01",
+        "price": 63.97,
+        "ts": "2026-12-01T00:50:28.605862+00:00"
+      }
+    ],
+    "title": "Apple AirPods 4 Wireless Earbuds with Charging Case | MXP63LL/A - Good",
     "tracking_status": "active"
   },
   "daily|us|v1|198413082421|497469446455": {
@@ -15275,9 +15441,23 @@
     "title": "Greenworks - 80-Volt 21-Inch Self-Propelled Lawn Mower with 4.0Ah Battery and...",
     "tracking_status": "unavailable"
   },
+  "daily|us|v1|205435843585|506188003424": {
+    "article_slug": "best-wireless-earbuds-worth-buying-us-daily-2026-12-01",
+    "last_attempt_date": "2026-12-01",
+    "observations": [
+      {
+        "currency": "USD",
+        "date": "2026-12-01",
+        "price": 49.95,
+        "ts": "2026-12-01T00:50:28.605862+00:00"
+      }
+    ],
+    "title": "JBL Tune Buds 2, True Wireless Noise Cancelling Earbuds",
+    "tracking_status": "active"
+  },
   "daily|us|v1|205800879962|0": {
     "article_slug": "best-tablets-worth-buying-us",
-    "last_attempt_date": "2026-11-15",
+    "last_attempt_date": "2026-12-01",
     "observations": [
       {
         "currency": "USD",
@@ -15311,11 +15491,11 @@
       }
     ],
     "title": "Lenovo - Idea Tab - 11\" 2.5K Tablet - 8GB RAM - 128GB UFS - with Tab Pen and ...",
-    "tracking_status": "active"
+    "tracking_status": "ended"
   },
   "daily|us|v1|206108797439|0": {
     "article_slug": "best-coffee-machines-worth-buying-us-2026",
-    "last_attempt_date": "2026-11-15",
+    "last_attempt_date": "2026-12-01",
     "observations": [
       {
         "currency": "USD",
@@ -15352,6 +15532,12 @@
         "date": "2026-11-15",
         "price": 69.0,
         "ts": "2026-11-15T02:32:11.372998+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-12-01",
+        "price": 69.0,
+        "ts": "2026-12-01T00:50:16.999526+00:00"
       }
     ],
     "title": "Oster New 220 240 Volt 12-Cup Coffee Maker (NOT FOR USA) Europe Asia Africa",
@@ -15359,7 +15545,7 @@
   },
   "daily|us|v1|206180405852|0": {
     "article_slug": "best-tvs-worth-buying-us-2026",
-    "last_attempt_date": "2026-11-15",
+    "last_attempt_date": "2026-12-01",
     "observations": [
       {
         "currency": "USD",
@@ -15393,11 +15579,11 @@
       }
     ],
     "title": "Samsung - 43Class U8000H Series Crystal UHD 4K Smart Tizen TV (2026)",
-    "tracking_status": "active"
+    "tracking_status": "ended"
   },
   "daily|us|v1|206222465402|0": {
     "article_slug": "best-tvs-worth-buying-us-2026",
-    "last_attempt_date": "2026-11-15",
+    "last_attempt_date": "2026-12-01",
     "observations": [
       {
         "currency": "USD",
@@ -15431,11 +15617,11 @@
       }
     ],
     "title": "Roku - 50\" Class Select Series 4K QLED Smart RokuTV (2026)",
-    "tracking_status": "active"
+    "tracking_status": "ended"
   },
   "daily|us|v1|206315038937|0": {
     "article_slug": "best-cordless-vacuums-worth-buying-us-2026",
-    "last_attempt_date": "2026-11-15",
+    "last_attempt_date": "2026-12-01",
     "observations": [
       {
         "currency": "USD",
@@ -15543,7 +15729,7 @@
   },
   "daily|us|v1|206577141743|0": {
     "article_slug": "best-tablets-worth-buying-us",
-    "last_attempt_date": "2026-11-15",
+    "last_attempt_date": "2026-12-01",
     "observations": [
       {
         "currency": "USD",
@@ -15577,7 +15763,7 @@
   },
   "daily|us|v1|206608774474|0": {
     "article_slug": "best-air-fryers-worth-buying-us-2026",
-    "last_attempt_date": "2026-11-15",
+    "last_attempt_date": "2026-12-01",
     "observations": [
       {
         "currency": "USD",
@@ -15587,7 +15773,7 @@
       }
     ],
     "title": "Gourmia Digital 4-Slice Toaster Oven Air Fryer with 11 Cooking",
-    "tracking_status": "unavailable"
+    "tracking_status": "ended"
   },
   "daily|us|v1|206614765677|507343883286": {
     "article_slug": "best-luggage-worth-buying-us",
@@ -15781,7 +15967,7 @@
   },
   "daily|us|v1|224889997183|0": {
     "article_slug": "best-ssds-worth-buying-us-2026",
-    "last_attempt_date": "2026-11-15",
+    "last_attempt_date": "2026-12-01",
     "observations": [
       {
         "currency": "USD",
@@ -15806,6 +15992,12 @@
         "date": "2026-11-15",
         "price": 79.99,
         "ts": "2026-11-15T02:32:11.372998+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-12-01",
+        "price": 79.99,
+        "ts": "2026-12-01T00:50:16.999526+00:00"
       }
     ],
     "title": "MZ-V7S500 Samsung 970 EVO Plus Series 500GB M.2 2280 NVMe PCIe Internal SSD",
@@ -15813,7 +16005,7 @@
   },
   "daily|us|v1|225041710482|0": {
     "article_slug": "air-fryers-for-students-us",
-    "last_attempt_date": "2026-11-15",
+    "last_attempt_date": "2026-12-01",
     "observations": [
       {
         "currency": "USD",
@@ -15844,6 +16036,12 @@
         "date": "2026-11-15",
         "price": 42.49,
         "ts": "2026-11-15T02:32:11.372998+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-12-01",
+        "price": 42.49,
+        "ts": "2026-12-01T00:50:16.999526+00:00"
       }
     ],
     "title": "Air Fryer Milin 5.8Qt XL LED Touch Screen Electric Hot Air Fryer with 7 Presets",
@@ -15879,7 +16077,7 @@
   },
   "daily|us|v1|226192032689|525335075073": {
     "article_slug": "best-wireless-earbuds-worth-buying-us",
-    "last_attempt_date": "2026-11-15",
+    "last_attempt_date": "2026-12-01",
     "observations": [
       {
         "currency": "USD",
@@ -15916,6 +16114,12 @@
         "date": "2026-11-15",
         "price": 33.99,
         "ts": "2026-11-15T02:32:11.372998+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-12-01",
+        "price": 32.99,
+        "ts": "2026-12-01T00:50:16.999526+00:00"
       }
     ],
     "title": "Soundcore P30i Noise Cancelling Wireless Earbuds 2in1 Phone Stand Case 45H Play",
@@ -15949,7 +16153,7 @@
   },
   "daily|us|v1|226439671399|0": {
     "article_slug": "best-ssds-worth-buying-us-2026",
-    "last_attempt_date": "2026-11-15",
+    "last_attempt_date": "2026-12-01",
     "observations": [
       {
         "currency": "USD",
@@ -15986,6 +16190,12 @@
         "date": "2026-11-15",
         "price": 39.99,
         "ts": "2026-11-15T02:32:11.372998+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-12-01",
+        "price": 39.99,
+        "ts": "2026-12-01T00:50:16.999526+00:00"
       }
     ],
     "title": "Samsung 860 EVO 250GB SSD MZ-76E250 2.5\" SATA III Solid State Drive",
@@ -16007,13 +16217,19 @@
   },
   "daily|us|v1|226934516997|0": {
     "article_slug": "best-seasonal-hobby-kits-worth-buying-us",
-    "last_attempt_date": "2026-11-15",
+    "last_attempt_date": "2026-12-01",
     "observations": [
       {
         "currency": "USD",
         "date": "2026-11-15",
         "price": 19.79,
         "ts": "2026-11-15T02:32:24.082401+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-12-01",
+        "price": 19.79,
+        "ts": "2026-12-01T00:50:16.999526+00:00"
       }
     ],
     "title": "Hobby Craft Model Tool Kit 29pcs Painting Gundam Figures 3D Print Repair DIY",
@@ -16347,13 +16563,19 @@
   },
   "daily|us|v1|236227196800|0": {
     "article_slug": "best-seasonal-hobby-kits-worth-buying-us",
-    "last_attempt_date": "2026-11-15",
+    "last_attempt_date": "2026-12-01",
     "observations": [
       {
         "currency": "USD",
         "date": "2026-11-15",
         "price": 20.48,
         "ts": "2026-11-15T02:32:24.082401+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-12-01",
+        "price": 18.48,
+        "ts": "2026-12-01T00:50:16.999526+00:00"
       }
     ],
     "title": "26PCS Gundam Modeler Basic Tool Set Craft Kit Car Model Hobby Building Repairing",
@@ -21471,6 +21693,20 @@
     "title": "Gourmia 4-Quart Digital Air Fryer with 12 One-Touch Presets  GAF414  Black",
     "tracking_status": "ended"
   },
+  "daily|us|v1|366736242307|0": {
+    "article_slug": "best-wireless-earbuds-worth-buying-us-daily-2026-12-01",
+    "last_attempt_date": "2026-12-01",
+    "observations": [
+      {
+        "currency": "USD",
+        "date": "2026-12-01",
+        "price": 74.99,
+        "ts": "2026-12-01T00:50:28.605862+00:00"
+      }
+    ],
+    "title": "Apple AirPods 4 w Active Noise Cancellation & True Wireless White MXP93LL/A 2024",
+    "tracking_status": "active"
+  },
   "daily|us|v1|366743017261|0": {
     "article_slug": "best-food-processors-worth-buying-us",
     "last_attempt_date": "2026-11-08",
@@ -21821,13 +22057,19 @@
   },
   "daily|us|v1|377430102353|0": {
     "article_slug": "best-hedge-trimmers-worth-buying-us",
-    "last_attempt_date": "2026-11-14",
+    "last_attempt_date": "2026-12-01",
     "observations": [
       {
         "currency": "USD",
         "date": "2026-11-14",
         "price": 179.89,
         "ts": "2026-11-14T03:02:58.376630+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-12-01",
+        "price": 179.89,
+        "ts": "2026-12-01T00:50:16.999526+00:00"
       }
     ],
     "title": "DEWALT 20V MAX* Pole Hedge Trimmer Tool Only (DCPH820B)",
@@ -22777,6 +23019,20 @@
       }
     ],
     "title": "Efurden Gas Pressure Washer Gas Powered Washer 3500 PSI 2.3 GPM 212cc 4 Nozzles",
+    "tracking_status": "active"
+  },
+  "daily|us|v1|396506881124|665084868674": {
+    "article_slug": "best-wireless-earbuds-worth-buying-us-daily-2026-12-01",
+    "last_attempt_date": "2026-12-01",
+    "observations": [
+      {
+        "currency": "USD",
+        "date": "2026-12-01",
+        "price": 49.95,
+        "ts": "2026-12-01T00:50:28.605862+00:00"
+      }
+    ],
+    "title": "JBL Tune Flex 2, True Wireless Noise Cancelling Earbuds",
     "tracking_status": "active"
   },
   "daily|us|v1|397238692452|0": {
