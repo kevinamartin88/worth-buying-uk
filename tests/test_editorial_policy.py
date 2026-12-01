@@ -159,5 +159,6 @@ def test_only_commercial_creator_schedules_new_editions_and_indexing_stays_daily
     assert [x['cron'] for x in triggers('daily-article-creator.yml')['schedule']]==['7 23 * * 0,2,5','7 0-6 * * 1,3,6']
     assert triggers('google-discovery-follow-up.yml')['schedule']==[{'cron':'17 9 * * *'}]
     assert triggers('guide-research.yml')['schedule']==[{'cron':'20 14 * * *'}]
+    assert set(triggers('usa-conversion-pilot.yml'))=={'workflow_dispatch'}
     research_text=(ROOT/'.github/workflows/guide-research.yml').read_text()
     assert 'gh workflow run' not in research_text and 'BLOGGER_' not in research_text
