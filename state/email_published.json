@@ -356,6 +356,18 @@
     "title": "Current Air Purifiers Offers from Approved USA Retailers (October 2026)",
     "url": "https://www.worthbuyingusa.com/2026/10/current-air-purifiers-offers-from.html"
   },
+  "us:approved-retailer-bluetooth-speakers-us-2026-12-01": {
+    "delivery_mode": "manual",
+    "delivery_status": "awaiting_manual_publish",
+    "last_sent_at": "2026-12-01T08:38:18.634311+00:00",
+    "market": "us",
+    "primary_category": "Tech",
+    "send_attempts": 1,
+    "sent": true,
+    "source_file": "approved-retailer-bluetooth-speakers-us-2026-12-01.json",
+    "source_sha": "2026-12-01-bluetooth-speakers-us-rakuten-v2",
+    "title": "Current Bluetooth Speakers Offers from Approved USA Retailers (December 2026)"
+  },
   "us:approved-retailer-dash-cams-us-2026-10-02": {
     "delivery_mode": "manual",
     "delivery_status": "published",
