@@ -139,7 +139,8 @@ Copy those values into GitHub Actions secrets.
 
 ## 4. Connect Google Search Console for first-party SEO signals
 
-The daily article creator can combine Google Trends with your own Search Console
+The Monday/Wednesday/Saturday guide creator uses live market demand and can fall
+back to daily research observations from Google Trends and your own Search Console
 query data. Search Console is read-only in this workflow and is used only to
 identify product topics already earning impressions/clicks for WorthBuying.
 
@@ -242,7 +243,7 @@ The separate Rakuten article creator exchanges each three-part set for a short-l
 access token and uses it only for that account's Product Search. Credentials and
 access tokens are never written to files or logs, and the accounts are never crossed.
 
-Rakuten runs as a separate daily publishing stream at 08:15 UTC. It requires at
+Rakuten is manual-only under the three-editions-per-week policy. It requires at
 least three relevant, region-appropriate products from approved advertiser feeds
 before creating a standalone retailer roundup. If credentials are absent, the API
 is unavailable, or the feed is too limited, the Rakuten article is skipped. The

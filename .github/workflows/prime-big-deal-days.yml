@@ -1,5 +1,7 @@
 name: Prime Big Deal Days extra guides
 
+# Extra editions are manual-only. The main commercial pipeline owns the
+# Monday/Wednesday/Saturday cadence; maintenance and indexing remain daily.
 on:
   workflow_dispatch:
   push:
@@ -7,14 +9,6 @@ on:
       - main
     paths:
       - "state/manual-prime-big-deal-kick.txt"
-  schedule:
-    # UTC. 6 Oct: manual first slot, then 15:17 and 19:17 UK.
-    - cron: "17 14,18 6 10 *"
-    # 7 Oct: 01:17, 08:17 and 15:17 UK.
-    - cron: "17 0,7,14 7 10 *"
-    # Restore evergreen presentation after the event.
-    - cron: "37 0 8 10 *"
-
 permissions:
   contents: write
   actions: write

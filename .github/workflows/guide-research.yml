@@ -1,0 +1,50 @@
+name: Daily UK and USA guide research
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '20 14 * * *'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: worth-buying-repo-writes
+  queue: max
+  cancel-in-progress: false
+
+jobs:
+  research:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Test research and commercial edition safeguards
+        env:
+          PYTHONPATH: .
+        run: pytest -q tests/test_editorial_policy.py tests/test_shopping_cache.py
+      - name: Collect observed UK and USA shopping demand without publishing
+        env:
+          PYTHONPATH: .
+          GSC_CLIENT_ID: ${{ secrets.GSC_CLIENT_ID }}
+          GSC_CLIENT_SECRET: ${{ secrets.GSC_CLIENT_SECRET }}
+          GSC_REFRESH_TOKEN: ${{ secrets.GSC_REFRESH_TOKEN }}
+          GSC_UK_SITE_URL: ${{ secrets.GSC_UK_SITE_URL }}
+          GSC_US_SITE_URL: ${{ secrets.GSC_US_SITE_URL }}
+        run: python research_guide_opportunities.py
+      - name: Save research observations only
+        run: |
+          git add state/guide_research.json state/google_shopping_cache.json
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'worth-buying-research-bot'
+          git config user.email 'worth-buying-research-bot@users.noreply.github.com'
+          git commit -m 'Record UK and USA shopping research; no publication'
+          git pull --rebase origin main
+          git push

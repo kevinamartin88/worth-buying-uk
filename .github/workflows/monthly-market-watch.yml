@@ -1,10 +1,9 @@
 name: Monthly WorthBuying Market Watch
 
+# Extra editions are manual-only. The main commercial pipeline owns the
+# Monday/Wednesday/Saturday cadence; maintenance and indexing remain daily.
 on:
   workflow_dispatch:
-  schedule:
-    - cron: "37 9 1 * *"
-
 permissions:
   contents: write
   actions: write
