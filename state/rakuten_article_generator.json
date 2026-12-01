@@ -15,7 +15,7 @@
     "topic": "sideboards"
   },
   "us": {
-    "date": "2026-11-19",
+    "date": "2026-12-01",
     "merchants": [
       "Sharper Image"
     ],
@@ -31,9 +31,10 @@
       "power-banks",
       "security-cameras",
       "tvs",
-      "air-fryers"
+      "air-fryers",
+      "bluetooth-speakers"
     ],
-    "slug": "approved-retailer-air-fryers-us-2026-11-19",
-    "topic": "air-fryers"
+    "slug": "approved-retailer-bluetooth-speakers-us-2026-12-01",
+    "topic": "bluetooth-speakers"
   }
 }
