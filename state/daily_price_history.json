@@ -1281,7 +1281,7 @@
   },
   "daily|uk|v1|135568371821|0": {
     "article_slug": "best-smartwatches-worth-buying-uk",
-    "last_attempt_date": "2026-11-17",
+    "last_attempt_date": "2026-12-02",
     "observations": [
       {
         "currency": "GBP",
@@ -1307,7 +1307,7 @@
   },
   "daily|uk|v1|135873800256|0": {
     "article_slug": "best-smartwatches-worth-buying-uk",
-    "last_attempt_date": "2026-11-17",
+    "last_attempt_date": "2026-12-02",
     "observations": [
       {
         "currency": "GBP",
@@ -1339,7 +1339,7 @@
   },
   "daily|uk|v1|136434427088|435232721685": {
     "article_slug": "best-smartwatches-worth-buying-uk",
-    "last_attempt_date": "2026-11-17",
+    "last_attempt_date": "2026-12-02",
     "observations": [
       {
         "currency": "GBP",
@@ -1376,6 +1376,12 @@
         "date": "2026-11-17",
         "price": 82.95,
         "ts": "2026-11-17T05:01:54.661335+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-12-02",
+        "price": 82.95,
+        "ts": "2026-12-02T00:45:48.945113+00:00"
       }
     ],
     "title": "Apple Watch Series 6 Smartwatch - Various Colours - 40&44mm",
@@ -1536,8 +1542,8 @@
     "tracking_status": "unavailable"
   },
   "daily|uk|v1|136954889500|0": {
-    "article_slug": "air-fryers-for-students-uk",
-    "last_attempt_date": "2026-11-25",
+    "article_slug": "best-air-fryers-worth-buying-uk-2026",
+    "last_attempt_date": "2026-12-02",
     "observations": [
       {
         "currency": "GBP",
@@ -1574,10 +1580,16 @@
         "date": "2026-10-22",
         "price": 39.99,
         "ts": "2026-10-22T16:21:52.084377+01:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-12-02",
+        "price": 42.99,
+        "ts": "2026-12-02T00:46:01.210515+00:00"
       }
     ],
     "title": "George Home GHAFN121B5D 9L Multi-Basket Dual Digital Air Fryer Non-Stick Black",
-    "tracking_status": "unavailable"
+    "tracking_status": "active"
   },
   "daily|uk|v1|137183947772|0": {
     "article_slug": "best-air-fryers-worth-buying-uk-2026",
@@ -2023,9 +2035,23 @@
     "title": "De'Longhi Bean To Cup Machine Magnifica Start ECAM220.60.B - Refurbished",
     "tracking_status": "unavailable"
   },
+  "daily|uk|v1|145729934071|0": {
+    "article_slug": "best-air-fryers-worth-buying-uk-2026",
+    "last_attempt_date": "2026-12-02",
+    "observations": [
+      {
+        "currency": "GBP",
+        "date": "2026-12-02",
+        "price": 74.99,
+        "ts": "2026-12-02T00:46:01.210515+00:00"
+      }
+    ],
+    "title": "Tefal EY901N40 Dual Drawer Air Fryer Easy Fry 8.3L 6+ Portions 2700W Black",
+    "tracking_status": "active"
+  },
   "daily|uk|v1|146069521465|0": {
     "article_slug": "best-cordless-vacuums-worth-buying-uk-2026",
-    "last_attempt_date": "2026-11-17",
+    "last_attempt_date": "2026-12-02",
     "observations": [
       {
         "currency": "GBP",
@@ -2056,6 +2082,12 @@
         "date": "2026-11-17",
         "price": 64.99,
         "ts": "2026-11-17T05:01:54.661335+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-12-02",
+        "price": 64.99,
+        "ts": "2026-12-02T00:45:48.945113+00:00"
       }
     ],
     "title": "Vytronix AMC22B Lithium Cordless Upright 3in1 Handheld Stick Vacuum Cleaner 22V",
@@ -2333,7 +2365,7 @@
   },
   "daily|uk|v1|147495125341|0": {
     "article_slug": "best-tyre-inflators-worth-buying-uk",
-    "last_attempt_date": "2026-11-17",
+    "last_attempt_date": "2026-12-02",
     "observations": [
       {
         "currency": "GBP",
@@ -2470,6 +2502,20 @@
     ],
     "title": "16L Large Air Fryer Oven Oil‑Free Low‑Fat Healthy Roast Baking Kitchen Cooker",
     "tracking_status": "ended"
+  },
+  "daily|uk|v1|147522327097|0": {
+    "article_slug": "best-air-fryers-worth-buying-uk-2026",
+    "last_attempt_date": "2026-12-02",
+    "observations": [
+      {
+        "currency": "GBP",
+        "date": "2026-12-02",
+        "price": 79.99,
+        "ts": "2026-12-02T00:46:01.210515+00:00"
+      }
+    ],
+    "title": "Tefal EY922DG1 Easy Fry Flex 9L Dual Air fryer 7 Pre-sets 2700W Stainless Steel",
+    "tracking_status": "active"
   },
   "daily|uk|v1|147522361351|0": {
     "article_slug": "best-food-processors-worth-buying-uk-2026-daily-2026-11-29",
@@ -5713,13 +5759,19 @@
   },
   "daily|uk|v1|266955010365|0": {
     "article_slug": "best-electric-shavers-worth-buying-uk",
-    "last_attempt_date": "2026-11-17",
+    "last_attempt_date": "2026-12-02",
     "observations": [
       {
         "currency": "GBP",
         "date": "2026-11-17",
         "price": 35.99,
         "ts": "2026-11-17T05:02:07.654619+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-12-02",
+        "price": 44.99,
+        "ts": "2026-12-02T00:45:48.945113+00:00"
       }
     ],
     "title": "VGR Electric Shaver Wet Dry Rotary Shaving Razor Face Beard Hair Waterproof Mens",
@@ -5783,13 +5835,19 @@
   },
   "daily|uk|v1|266982031005|0": {
     "article_slug": "best-electric-shavers-worth-buying-uk",
-    "last_attempt_date": "2026-11-17",
+    "last_attempt_date": "2026-12-02",
     "observations": [
       {
         "currency": "GBP",
         "date": "2026-11-17",
         "price": 27.99,
         "ts": "2026-11-17T05:02:07.654619+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-12-02",
+        "price": 34.99,
+        "ts": "2026-12-02T00:45:48.945113+00:00"
       }
     ],
     "title": "VGR Electric Razor Foil Shaver Men Cordless Shaving Machine Skin Fade Barber Kit",
@@ -5887,13 +5945,19 @@
   },
   "daily|uk|v1|267567306921|0": {
     "article_slug": "best-electric-shavers-worth-buying-uk",
-    "last_attempt_date": "2026-11-17",
+    "last_attempt_date": "2026-12-02",
     "observations": [
       {
         "currency": "GBP",
         "date": "2026-11-17",
         "price": 43.99,
         "ts": "2026-11-17T05:02:07.654619+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-12-02",
+        "price": 54.99,
+        "ts": "2026-12-02T00:45:48.945113+00:00"
       }
     ],
     "title": "VGR Professional Electric Razor Foil Shaver Men Cordless Barber Beard Shaving",
@@ -5901,13 +5965,19 @@
   },
   "daily|uk|v1|267688713930|0": {
     "article_slug": "best-electric-shavers-worth-buying-uk",
-    "last_attempt_date": "2026-11-17",
+    "last_attempt_date": "2026-12-02",
     "observations": [
       {
         "currency": "GBP",
         "date": "2026-11-17",
         "price": 24.49,
         "ts": "2026-11-17T05:02:07.654619+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-12-02",
+        "price": 34.99,
+        "ts": "2026-12-02T00:45:48.945113+00:00"
       }
     ],
     "title": "VGR Electric Shaver Men Beard Razor Waterproof Wet Dry Cordless Rechargeable",
@@ -6659,7 +6729,7 @@
   },
   "daily|uk|v1|287131905611|0": {
     "article_slug": "air-fryers-for-students-uk",
-    "last_attempt_date": "2026-11-17",
+    "last_attempt_date": "2026-12-02",
     "observations": [
       {
         "currency": "GBP",
@@ -6696,6 +6766,12 @@
         "date": "2026-11-17",
         "price": 34.99,
         "ts": "2026-11-17T05:01:54.661335+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-12-02",
+        "price": 34.99,
+        "ts": "2026-12-02T00:45:48.945113+00:00"
       }
     ],
     "title": "( Basket ) COSORI CAF-P653KUKR Air Fryer Large 6.2L, Clear Blaze air fryer #39-3",
@@ -6703,7 +6779,7 @@
   },
   "daily|uk|v1|287131906106|0": {
     "article_slug": "air-fryers-for-students-uk",
-    "last_attempt_date": "2026-11-17",
+    "last_attempt_date": "2026-12-02",
     "observations": [
       {
         "currency": "GBP",
@@ -6740,6 +6816,12 @@
         "date": "2026-11-17",
         "price": 14.99,
         "ts": "2026-11-17T05:01:54.661335+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-12-02",
+        "price": 14.99,
+        "ts": "2026-12-02T00:45:48.945113+00:00"
       }
     ],
     "title": "( Main PCB Board ) COSORI CAF-P653KUKR Air Fryer Large 6.2L, air fryer #39-3",
@@ -6929,7 +7011,7 @@
   },
   "daily|uk|v1|295994005959|0": {
     "article_slug": "best-storage-bins-worth-buying-uk-2026",
-    "last_attempt_date": "2026-11-17",
+    "last_attempt_date": "2026-12-02",
     "observations": [
       {
         "currency": "GBP",
@@ -7323,7 +7405,7 @@
   },
   "daily|uk|v1|304536714139|603552391215": {
     "article_slug": "affordable-homeware-for-students-uk",
-    "last_attempt_date": "2026-11-17",
+    "last_attempt_date": "2026-12-02",
     "observations": [
       {
         "currency": "GBP",
@@ -7336,6 +7418,12 @@
         "date": "2026-11-17",
         "price": 16.49,
         "ts": "2026-11-17T05:01:54.661335+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-12-02",
+        "price": 15.67,
+        "ts": "2026-12-02T00:45:48.945113+00:00"
       }
     ],
     "title": "60L Large Plastic Rattan Style Laundry Clothes Storage Washing Bin Basket Hamper",
@@ -7421,7 +7509,7 @@
   },
   "daily|uk|v1|306813502008|0": {
     "article_slug": "best-value-garden-tool-sets-worth-buying-uk",
-    "last_attempt_date": "2026-11-17",
+    "last_attempt_date": "2026-12-02",
     "observations": [
       {
         "currency": "GBP",
@@ -7446,6 +7534,12 @@
         "date": "2026-11-17",
         "price": 21.99,
         "ts": "2026-11-17T05:01:54.661335+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-12-02",
+        "price": 21.93,
+        "ts": "2026-12-02T00:45:48.945113+00:00"
       }
     ],
     "title": "3pc Telescopic Garden Hand Tools Set Extending Handles Fork Trowel Weeder / Hoe",
@@ -8295,17 +8389,23 @@
   },
   "daily|uk|v1|336417110994|545918873552": {
     "article_slug": "affordable-homeware-for-students-uk",
-    "last_attempt_date": "2026-11-17",
+    "last_attempt_date": "2026-12-02",
     "observations": [
       {
         "currency": "GBP",
         "date": "2026-11-04",
         "price": 13.99,
         "ts": "2026-11-04T17:13:56.315754+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-12-02",
+        "price": 13.99,
+        "ts": "2026-12-02T00:45:48.945113+00:00"
       }
     ],
     "title": "105L Foldable Laundry Basket with Lid Large Capacity Washing Hamper with Handles",
-    "tracking_status": "unavailable"
+    "tracking_status": "active"
   },
   "daily|uk|v1|336543004544|0": {
     "article_slug": "best-garden-tool-sets-worth-buying-uk",
@@ -8827,7 +8927,7 @@
   },
   "daily|uk|v1|358912491880|0": {
     "article_slug": "affordable-homeware-for-students-uk",
-    "last_attempt_date": "2026-11-17",
+    "last_attempt_date": "2026-12-02",
     "observations": [
       {
         "currency": "GBP",
@@ -8840,6 +8940,12 @@
         "date": "2026-11-17",
         "price": 13.99,
         "ts": "2026-11-17T05:01:54.661335+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-12-02",
+        "price": 13.99,
+        "ts": "2026-12-02T00:45:48.945113+00:00"
       }
     ],
     "title": "100L Laundry Basket with Lid Foldable Hamper Bamboo Handles Black",
@@ -8847,7 +8953,7 @@
   },
   "daily|uk|v1|363410362658|0": {
     "article_slug": "best-storage-bins-worth-buying-uk-2026",
-    "last_attempt_date": "2026-11-17",
+    "last_attempt_date": "2026-12-02",
     "observations": [
       {
         "currency": "GBP",
@@ -9471,7 +9577,7 @@
   },
   "daily|uk|v1|376281117699|0": {
     "article_slug": "affordable-homeware-for-students-uk",
-    "last_attempt_date": "2026-11-17",
+    "last_attempt_date": "2026-12-02",
     "observations": [
       {
         "currency": "GBP",
@@ -9484,6 +9590,12 @@
         "date": "2026-11-17",
         "price": 8.95,
         "ts": "2026-11-17T05:01:54.661335+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-12-02",
+        "price": 8.95,
+        "ts": "2026-12-02T00:45:48.945113+00:00"
       }
     ],
     "title": "4x Clothes Storage Bags With Zips Bedroom Large Collapsible Storage Box Bedding",
@@ -9717,6 +9829,20 @@
     "title": "Russell Hobbs RHSM1001-G NEW Steam and Clean Steam Mop 0.38L 1450W White & Aqua",
     "tracking_status": "unavailable"
   },
+  "daily|uk|v1|387574833408|0": {
+    "article_slug": "best-air-fryers-worth-buying-uk-2026",
+    "last_attempt_date": "2026-12-02",
+    "observations": [
+      {
+        "currency": "GBP",
+        "date": "2026-12-02",
+        "price": 64.99,
+        "ts": "2026-12-02T00:46:01.210515+00:00"
+      }
+    ],
+    "title": "Tefal FW4018G0 Easy Fry Pizza Air Fryer 10 Pre-set Programs 1.2L 2200w Black",
+    "tracking_status": "active"
+  },
   "daily|uk|v1|388807342842|0": {
     "article_slug": "best-office-chairs-worth-buying-uk",
     "last_attempt_date": "2026-11-28",
@@ -9939,7 +10065,7 @@
   },
   "daily|uk|v1|397231584942|0": {
     "article_slug": "affordable-homeware-for-students-uk",
-    "last_attempt_date": "2026-11-17",
+    "last_attempt_date": "2026-12-02",
     "observations": [
       {
         "currency": "GBP",
@@ -9997,7 +10123,7 @@
   },
   "daily|uk|v1|397696385063|0": {
     "article_slug": "best-value-garden-tool-sets-worth-buying-uk",
-    "last_attempt_date": "2026-11-17",
+    "last_attempt_date": "2026-12-02",
     "observations": [
       {
         "currency": "GBP",
@@ -10010,6 +10136,12 @@
         "date": "2026-11-17",
         "price": 21.13,
         "ts": "2026-11-17T05:01:54.661335+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-12-02",
+        "price": 22.19,
+        "ts": "2026-12-02T00:45:48.945113+00:00"
       }
     ],
     "title": "3pc Telescopic Garden Hand Tools Set Fork Trowel Weeder / Hoe Extending Handles",
@@ -12881,6 +13013,34 @@
     "title": "Smart Battery Charger 12V/24V 10A Lithium LiFePO4 Lead-Acid Car Battery Charger",
     "tracking_status": "active"
   },
+  "daily|us|v1|157695402900|459161028966": {
+    "article_slug": "best-smartwatches-worth-buying-us",
+    "last_attempt_date": "2026-12-02",
+    "observations": [
+      {
+        "currency": "USD",
+        "date": "2026-12-02",
+        "price": 189.99,
+        "ts": "2026-12-02T00:46:17.124224+00:00"
+      }
+    ],
+    "title": "Apple Watch SE 3 40MM  [GPS + Cellular ] Aluminu Case - Smartwatch - Excellent",
+    "tracking_status": "active"
+  },
+  "daily|us|v1|157835956881|459231723009": {
+    "article_slug": "best-smartwatches-worth-buying-us",
+    "last_attempt_date": "2026-12-02",
+    "observations": [
+      {
+        "currency": "USD",
+        "date": "2026-12-02",
+        "price": 189.99,
+        "ts": "2026-12-02T00:46:17.124224+00:00"
+      }
+    ],
+    "title": "Samsung Galaxy Watch 8 LTE 44MM Unlocked  Smartwatch L335U Excellent",
+    "tracking_status": "active"
+  },
   "daily|us|v1|157835956881|459231723016": {
     "article_slug": "best-smartwatches-worth-buying-us",
     "last_attempt_date": "2026-11-28",
@@ -13933,6 +14093,20 @@
     "title": "Hisense 75\" U7 ULED Mini-LED 4K UHD 165 Hz Smart Google TV",
     "tracking_status": "active"
   },
+  "daily|us|v1|168751954713|468047023577": {
+    "article_slug": "best-smartwatches-worth-buying-us",
+    "last_attempt_date": "2026-12-02",
+    "observations": [
+      {
+        "currency": "USD",
+        "date": "2026-12-02",
+        "price": 249.99,
+        "ts": "2026-12-02T00:46:17.124224+00:00"
+      }
+    ],
+    "title": "Google Pixel Watch 4 - 41mm & 45mm - Wi-Fi or LTE Cellular - Smartwatch Choice",
+    "tracking_status": "active"
+  },
   "daily|us|v1|168757042724|0": {
     "article_slug": "best-cordless-vacuums-worth-buying-us-2026",
     "last_attempt_date": "2026-11-03",
@@ -14865,7 +15039,7 @@
   },
   "daily|us|v1|198266785581|497375562867": {
     "article_slug": "best-loungewear-worth-buying-us",
-    "last_attempt_date": "2026-11-16",
+    "last_attempt_date": "2026-12-02",
     "observations": [
       {
         "currency": "USD",
@@ -14878,6 +15052,12 @@
         "date": "2026-11-16",
         "price": 85.0,
         "ts": "2026-11-16T02:41:09.844728+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-12-02",
+        "price": 85.0,
+        "ts": "2026-12-02T00:46:01.254228+00:00"
       }
     ],
     "title": "PJ Salvage Sweater Weather Hoodie Pants Set RVSWHD/RVSWP",
@@ -14963,7 +15143,7 @@
   },
   "daily|us|v1|198413082421|497469446455": {
     "article_slug": "affordable-homeware-for-students-us",
-    "last_attempt_date": "2026-11-16",
+    "last_attempt_date": "2026-12-02",
     "observations": [
       {
         "currency": "USD",
@@ -14982,6 +15162,12 @@
         "date": "2026-11-16",
         "price": 10.27,
         "ts": "2026-11-16T02:41:09.844728+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-12-02",
+        "price": 10.27,
+        "ts": "2026-12-02T00:46:01.254228+00:00"
       }
     ],
     "title": "Flexible Zippered Under Bed Bag Large Underbed Clothes Storage 52L/90L/125L",
@@ -15003,7 +15189,7 @@
   },
   "daily|us|v1|198486919960|0": {
     "article_slug": "best-car-vacuums-under-90-worth-buying-us",
-    "last_attempt_date": "2026-11-16",
+    "last_attempt_date": "2026-12-02",
     "observations": [
       {
         "currency": "USD",
@@ -15022,6 +15208,12 @@
         "date": "2026-11-16",
         "price": 13.94,
         "ts": "2026-11-16T02:41:09.844728+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-12-02",
+        "price": 13.94,
+        "ts": "2026-12-02T00:46:01.254228+00:00"
       }
     ],
     "title": "29000PA Cordless Hand Held Vacuum Cleaner Mini Wireless Portable Car Auto Home",
@@ -15283,7 +15475,7 @@
   },
   "daily|us|v1|198657564351|0": {
     "article_slug": "best-carpet-cleaners-worth-buying-us",
-    "last_attempt_date": "2026-11-16",
+    "last_attempt_date": "2026-12-02",
     "observations": [
       {
         "currency": "USD",
@@ -15302,6 +15494,12 @@
         "date": "2026-11-16",
         "price": 139.95,
         "ts": "2026-11-16T02:41:09.844728+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-12-02",
+        "price": 139.95,
+        "ts": "2026-12-02T00:46:01.254228+00:00"
       }
     ],
     "title": "Hoover Compact Clean Dual Power Carpet Washer New in Box ",
@@ -15491,6 +15689,20 @@
       }
     ],
     "title": "JBL Tune Buds 2, True Wireless Noise Cancelling Earbuds",
+    "tracking_status": "active"
+  },
+  "daily|us|v1|205698501669|0": {
+    "article_slug": "best-smartwatches-worth-buying-us",
+    "last_attempt_date": "2026-12-02",
+    "observations": [
+      {
+        "currency": "USD",
+        "date": "2026-12-02",
+        "price": 89.99,
+        "ts": "2026-12-02T00:46:17.124224+00:00"
+      }
+    ],
+    "title": "Garmin Bounce Kids Tracking Smartwatch in Lilac Floral 010-02448-01",
     "tracking_status": "active"
   },
   "daily|us|v1|205800879962|0": {
@@ -16547,7 +16759,7 @@
   },
   "daily|us|v1|235198697187|0": {
     "article_slug": "best-soundbars-worth-buying-us-2026",
-    "last_attempt_date": "2026-11-16",
+    "last_attempt_date": "2026-12-02",
     "observations": [
       {
         "currency": "USD",
@@ -16578,6 +16790,12 @@
         "date": "2026-11-16",
         "price": 59.77,
         "ts": "2026-11-16T02:41:09.844728+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-12-02",
+        "price": 59.77,
+        "ts": "2026-12-02T00:46:01.254228+00:00"
       }
     ],
     "title": "Samsung 2.0Ch Soundbar with Built-in Woofer - Black HW-C400",
@@ -16735,7 +16953,7 @@
   },
   "daily|us|v1|236489942548|537028886326": {
     "article_slug": "air-fryers-for-students-us",
-    "last_attempt_date": "2026-11-16",
+    "last_attempt_date": "2026-12-02",
     "observations": [
       {
         "currency": "USD",
@@ -16763,7 +16981,7 @@
       }
     ],
     "title": "3 Quart Digital Air Fryer TurboCrisp Technology Nonstick Dishwasher Safe 1200W",
-    "tracking_status": "active"
+    "tracking_status": "unavailable"
   },
   "daily|us|v1|236507877106|0": {
     "article_slug": "best-soundbars-worth-buying-us-2026",
@@ -16969,7 +17187,7 @@
   },
   "daily|us|v1|237040660463|0": {
     "article_slug": "best-loungewear-worth-buying-us",
-    "last_attempt_date": "2026-11-16",
+    "last_attempt_date": "2026-12-02",
     "observations": [
       {
         "currency": "USD",
@@ -16985,7 +17203,7 @@
       }
     ],
     "title": "2 Pc Loungewear Set Cropped Top Long Sleeve Pants Gray Size Medium",
-    "tracking_status": "active"
+    "tracking_status": "ended"
   },
   "daily|us|v1|237056338989|0": {
     "article_slug": "approved-retailer-slow-cookers-us-2026-10-05",
@@ -17071,7 +17289,7 @@
   },
   "daily|us|v1|237110448834|0": {
     "article_slug": "best-tvs-worth-buying-us-2026",
-    "last_attempt_date": "2026-11-16",
+    "last_attempt_date": "2026-12-02",
     "observations": [
       {
         "currency": "USD",
@@ -17953,13 +18171,19 @@
   },
   "daily|us|v1|286608542136|588654362984": {
     "article_slug": "best-smart-light-switches-worth-buying-us",
-    "last_attempt_date": "2026-11-16",
+    "last_attempt_date": "2026-12-02",
     "observations": [
       {
         "currency": "USD",
         "date": "2026-11-16",
         "price": 29.99,
         "ts": "2026-11-16T02:41:20.402943+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-12-02",
+        "price": 29.99,
+        "ts": "2026-12-02T00:46:01.254228+00:00"
       }
     ],
     "title": "MOES 1/2/3/4 Gang WiFi Smart Light Switch Wall 3 Way Timer Alexa Google APP NEW",
@@ -17981,7 +18205,7 @@
   },
   "daily|us|v1|286792251512|0": {
     "article_slug": "best-cordless-drills-worth-buying-us",
-    "last_attempt_date": "2026-11-16",
+    "last_attempt_date": "2026-12-02",
     "observations": [
       {
         "currency": "USD",
@@ -18247,13 +18471,19 @@
   },
   "daily|us|v1|295993284120|594153502152": {
     "article_slug": "best-smart-light-switches-worth-buying-us",
-    "last_attempt_date": "2026-11-16",
+    "last_attempt_date": "2026-12-02",
     "observations": [
       {
         "currency": "USD",
         "date": "2026-11-16",
         "price": 16.9,
         "ts": "2026-11-16T02:41:20.402943+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-12-02",
+        "price": 13.9,
+        "ts": "2026-12-02T00:46:01.254228+00:00"
       }
     ],
     "title": "SONOFF SNZB-01P Zigbee Wireless Switch SNZB-01P Smart Light Switch Voice Control",
@@ -18275,7 +18505,7 @@
   },
   "daily|us|v1|298258073093|0": {
     "article_slug": "best-carpet-cleaners-worth-buying-us",
-    "last_attempt_date": "2026-11-16",
+    "last_attempt_date": "2026-12-02",
     "observations": [
       {
         "currency": "USD",
@@ -18294,6 +18524,12 @@
         "date": "2026-11-16",
         "price": 139.99,
         "ts": "2026-11-16T02:41:09.844728+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-12-02",
+        "price": 114.23,
+        "ts": "2026-12-02T00:46:01.254228+00:00"
       }
     ],
     "title": "6 Gal 5-in-1 Steam Carpet Upholstery Cleaner Hot Water Extractor Wet Dry Vacuum",
@@ -18327,7 +18563,7 @@
   },
   "daily|us|v1|298491432151|0": {
     "article_slug": "best-air-fryers-worth-buying-us-2026",
-    "last_attempt_date": "2026-11-16",
+    "last_attempt_date": "2026-12-02",
     "observations": [
       {
         "currency": "USD",
@@ -18364,6 +18600,12 @@
         "date": "2026-11-16",
         "price": 127.59,
         "ts": "2026-11-16T02:41:09.844728+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-12-02",
+        "price": 149.99,
+        "ts": "2026-12-02T00:46:01.254228+00:00"
       }
     ],
     "title": "Kitchen Elite 26 Qt Air Fryer Oven KE-AFO-107-26 Stainless Steel",
@@ -18557,7 +18799,7 @@
   },
   "daily|us|v1|306803503917|0": {
     "article_slug": "best-coffee-machines-worth-buying-us-2026",
-    "last_attempt_date": "2026-11-16",
+    "last_attempt_date": "2026-12-02",
     "observations": [
       {
         "currency": "USD",
@@ -18582,6 +18824,12 @@
         "date": "2026-11-16",
         "price": 55.24,
         "ts": "2026-11-16T02:41:09.844728+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-12-02",
+        "price": 64.99,
+        "ts": "2026-12-02T00:46:01.254228+00:00"
       }
     ],
     "title": "bella PRO  MultiBrew 12-Cup Drip & Keurig cups Single Serve Coffee Maker",
@@ -18983,7 +19231,7 @@
   },
   "daily|us|v1|314002724093|612681955175": {
     "article_slug": "best-ssds-worth-buying-us-2026",
-    "last_attempt_date": "2026-11-16",
+    "last_attempt_date": "2026-12-02",
     "observations": [
       {
         "currency": "USD",
@@ -19020,6 +19268,12 @@
         "date": "2026-11-16",
         "price": 119.99,
         "ts": "2026-11-16T02:41:09.844728+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-12-02",
+        "price": 119.99,
+        "ts": "2026-12-02T00:46:01.254228+00:00"
       }
     ],
     "title": "Netac 120GB 256GB 512GB SSD 2.5\" SATA III 6GB/s Internal Solid State Drive lot",
@@ -19581,7 +19835,7 @@
   },
   "daily|us|v1|318017710671|0": {
     "article_slug": "best-food-processors-worth-buying-us",
-    "last_attempt_date": "2026-11-15",
+    "last_attempt_date": "2026-12-02",
     "observations": [
       {
         "currency": "USD",
@@ -19759,7 +20013,7 @@
   },
   "daily|us|v1|318313086625|0": {
     "article_slug": "best-garden-tool-sets-worth-buying-us",
-    "last_attempt_date": "2026-11-15",
+    "last_attempt_date": "2026-12-02",
     "observations": [
       {
         "currency": "USD",
@@ -19775,7 +20029,7 @@
       }
     ],
     "title": "5PCS Heavy Duty Aluminum Garden Tool Set with Bag, Outdoor Hand Tools, Floral Bl",
-    "tracking_status": "active"
+    "tracking_status": "ended"
   },
   "daily|us|v1|318326091218|0": {
     "article_slug": "best-office-chairs-worth-buying-us",
@@ -20529,7 +20783,7 @@
   },
   "daily|us|v1|327393516471|0": {
     "article_slug": "best-food-processors-worth-buying-us",
-    "last_attempt_date": "2026-11-15",
+    "last_attempt_date": "2026-12-02",
     "observations": [
       {
         "currency": "USD",
@@ -23355,7 +23609,7 @@
   },
   "daily|us|v1|398080857258|0": {
     "article_slug": "best-garden-tool-sets-worth-buying-us",
-    "last_attempt_date": "2026-11-15",
+    "last_attempt_date": "2026-12-02",
     "observations": [
       {
         "currency": "USD",
@@ -23368,6 +23622,12 @@
         "date": "2026-11-15",
         "price": 29.99,
         "ts": "2026-11-15T02:32:11.372998+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-12-02",
+        "price": 29.99,
+        "ts": "2026-12-02T00:46:01.254228+00:00"
       }
     ],
     "title": "WO7109 WORX 2-Piece Garden Tool Set",
@@ -23597,7 +23857,7 @@
   },
   "daily|us|v1|398405662329|666686449532": {
     "article_slug": "best-garden-tool-sets-worth-buying-us",
-    "last_attempt_date": "2026-11-15",
+    "last_attempt_date": "2026-12-02",
     "observations": [
       {
         "currency": "USD",
@@ -23613,7 +23873,7 @@
       }
     ],
     "title": "10Pcs Pink Garden Tool Set Heavy Duty Gardening Gifts for Women with Tote Bag",
-    "tracking_status": "active"
+    "tracking_status": "unavailable"
   },
   "daily|us|v1|404300336661|0": {
     "article_slug": "best-pressure-washers-worth-buying-us-daily-2026-11-28",
