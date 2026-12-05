@@ -1,9 +1,9 @@
 {
   "uk": {
-    "authority_cluster": "Kitchen & Small Appliances",
+    "authority_cluster": "Cleaning & Home Climate",
     "content_action": "refreshed",
-    "date": "2026-12-02",
-    "day": "Wednesday",
+    "date": "2026-12-05",
+    "day": "Saturday",
     "demand_score": null,
     "google_cached": false,
     "google_observed_at": null,
@@ -17,18 +17,18 @@
     "shopping_current": null,
     "shopping_momentum": null,
     "shopping_relative_to_anchor": null,
-    "slug": "best-air-fryers-worth-buying-uk-2026",
-    "title": "4 Air Fryers to Compare in the UK (2026): £43–£80",
-    "topic": "air-fryers",
+    "slug": "best-robot-vacuum-cleaners-worth-buying-uk-2026",
+    "title": "4 Robot Vacuum Cleaners to Compare in the UK (2026): £110–£255",
+    "topic": "robot-vacuums",
     "trend_traffic": null,
-    "weekend_focus": null,
-    "weekend_priority": false
+    "weekend_focus": "saturday-home-diy",
+    "weekend_priority": true
   },
   "us": {
-    "authority_cluster": "Consumer Tech",
+    "authority_cluster": "Cleaning & Home Climate",
     "content_action": "refreshed",
-    "date": "2026-12-02",
-    "day": "Wednesday",
+    "date": "2026-12-05",
+    "day": "Saturday",
     "demand_score": null,
     "google_cached": false,
     "google_observed_at": null,
@@ -42,11 +42,11 @@
     "shopping_current": null,
     "shopping_momentum": null,
     "shopping_relative_to_anchor": null,
-    "slug": "best-smartwatches-worth-buying-us",
-    "title": "4 Smartwatches to Compare in the USA (2026): $90–$250",
-    "topic": "smartwatches",
+    "slug": "best-steam-mops-worth-buying-us",
+    "title": "4 Steam Mops to Compare in the USA (2026): $40–$134",
+    "topic": "steam-mops",
     "trend_traffic": null,
-    "weekend_focus": null,
-    "weekend_priority": false
+    "weekend_focus": "saturday-home-diy",
+    "weekend_priority": true
   }
 }

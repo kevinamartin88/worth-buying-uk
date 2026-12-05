@@ -141,7 +141,7 @@
   },
   "daily|uk|v1|116283468450|416520436702": {
     "article_slug": "air-fryers-for-students-uk",
-    "last_attempt_date": "2026-11-18",
+    "last_attempt_date": "2026-12-05",
     "observations": [
       {
         "currency": "GBP",
@@ -154,10 +154,16 @@
         "date": "2026-11-06",
         "price": 59.99,
         "ts": "2026-11-06T03:22:07.671704+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-12-05",
+        "price": 59.99,
+        "ts": "2026-12-05T00:34:13.448975+00:00"
       }
     ],
     "title": "Cello AF901A Easy Fry Dual Zone Digital 11 litre Air Fryer 2 Draw 3.5L 7.5L Oven",
-    "tracking_status": "unavailable"
+    "tracking_status": "active"
   },
   "daily|uk|v1|117218276686|0": {
     "article_slug": "best-tablets-worth-buying-uk",
@@ -245,7 +251,7 @@
   },
   "daily|uk|v1|117464896347|0": {
     "article_slug": "air-fryers-for-students-uk",
-    "last_attempt_date": "2026-11-18",
+    "last_attempt_date": "2026-12-05",
     "observations": [
       {
         "currency": "GBP",
@@ -264,6 +270,12 @@
         "date": "2026-11-18",
         "price": 18.6,
         "ts": "2026-11-18T04:08:46.188439+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-12-05",
+        "price": 14.39,
+        "ts": "2026-12-05T00:34:13.448975+00:00"
       }
     ],
     "title": "Air Fryer Replacement Basket Replacement Accessories ,3.5L B6Z66292",
@@ -271,7 +283,7 @@
   },
   "daily|uk|v1|117505539805|0": {
     "article_slug": "easy-grip-cutlery-uk",
-    "last_attempt_date": "2026-11-18",
+    "last_attempt_date": "2026-12-05",
     "observations": [
       {
         "currency": "GBP",
@@ -290,6 +302,12 @@
         "date": "2026-11-18",
         "price": 15.3,
         "ts": "2026-11-18T18:02:01.859634+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-12-05",
+        "price": 17.41,
+        "ts": "2026-12-05T00:34:13.448975+00:00"
       }
     ],
     "title": "3 Pieces Adaptive Cutlery Set Easy Grip Cutlery with Rubberized Handles",
@@ -717,7 +735,7 @@
   },
   "daily|uk|v1|127811832941|0": {
     "article_slug": "best-wifi-routers-worth-buying-uk",
-    "last_attempt_date": "2026-11-18",
+    "last_attempt_date": "2026-12-05",
     "observations": [
       {
         "currency": "GBP",
@@ -736,6 +754,12 @@
         "date": "2026-11-18",
         "price": 87.95,
         "ts": "2026-11-18T04:08:46.188439+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-12-05",
+        "price": 87.95,
+        "ts": "2026-12-05T00:34:13.448975+00:00"
       }
     ],
     "title": "ZTE MC801A 5G Router - Unlocked - WiFi 6 - White",
@@ -957,13 +981,19 @@
   },
   "daily|uk|v1|127911633179|429106664415": {
     "article_slug": "best-value-smart-light-switches-worth-buying-uk",
-    "last_attempt_date": "2026-11-18",
+    "last_attempt_date": "2026-12-05",
     "observations": [
       {
         "currency": "GBP",
         "date": "2026-11-18",
         "price": 19.06,
         "ts": "2026-11-18T19:24:49.094591+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-12-05",
+        "price": 19.06,
+        "ts": "2026-12-05T00:34:13.448975+00:00"
       }
     ],
     "title": "SONOFF M5 Matter Smart Wall Switch 1/2/3-Gang Push Button Wi-Fi Apple Alexa UK",
@@ -971,13 +1001,19 @@
   },
   "daily|uk|v1|127940325611|0": {
     "article_slug": "best-hair-straighteners-worth-buying-uk",
-    "last_attempt_date": "2026-11-18",
+    "last_attempt_date": "2026-12-05",
     "observations": [
       {
         "currency": "GBP",
         "date": "2026-11-18",
         "price": 142.95,
         "ts": "2026-11-18T04:08:56.204158+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-12-05",
+        "price": 142.95,
+        "ts": "2026-12-05T00:34:13.448975+00:00"
       }
     ],
     "title": "CLOUD NINE The Touch Iron Hair Straightener",
@@ -985,13 +1021,19 @@
   },
   "daily|uk|v1|127940334112|0": {
     "article_slug": "best-hair-straighteners-worth-buying-uk",
-    "last_attempt_date": "2026-11-18",
+    "last_attempt_date": "2026-12-05",
     "observations": [
       {
         "currency": "GBP",
         "date": "2026-11-18",
         "price": 149.95,
         "ts": "2026-11-18T04:08:56.204158+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-12-05",
+        "price": 149.95,
+        "ts": "2026-12-05T00:34:13.448975+00:00"
       }
     ],
     "title": "CLOUD NINE Hair Straightener Original Iron Gift Set",
@@ -999,13 +1041,19 @@
   },
   "daily|uk|v1|127940349689|0": {
     "article_slug": "best-hair-straighteners-worth-buying-uk",
-    "last_attempt_date": "2026-11-18",
+    "last_attempt_date": "2026-12-05",
     "observations": [
       {
         "currency": "GBP",
         "date": "2026-11-18",
         "price": 149.95,
         "ts": "2026-11-18T04:08:56.204158+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-12-05",
+        "price": 149.95,
+        "ts": "2026-12-05T00:34:13.448975+00:00"
       }
     ],
     "title": "CLOUD NINE Hair Straightener | Wide Iron Gift Set |",
@@ -2533,7 +2581,7 @@
   },
   "daily|uk|v1|147522383445|0": {
     "article_slug": "best-cordless-vacuums-worth-buying-uk-2026",
-    "last_attempt_date": "2026-11-18",
+    "last_attempt_date": "2026-12-05",
     "observations": [
       {
         "currency": "GBP",
@@ -2564,6 +2612,12 @@
         "date": "2026-11-18",
         "price": 129.99,
         "ts": "2026-11-18T04:08:46.188439+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-12-05",
+        "price": 129.99,
+        "ts": "2026-12-05T00:34:13.448975+00:00"
       }
     ],
     "title": "Numatic HEN100 Henry Quick Cordless Stick Vacuum Cleaner Lightweight 25.2V Red",
@@ -2753,7 +2807,7 @@
   },
   "daily|uk|v1|158051109546|0": {
     "article_slug": "easy-grip-cutlery-uk",
-    "last_attempt_date": "2026-11-18",
+    "last_attempt_date": "2026-12-05",
     "observations": [
       {
         "currency": "GBP",
@@ -2766,6 +2820,12 @@
         "date": "2026-11-18",
         "price": 13.62,
         "ts": "2026-11-18T18:02:01.859634+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-12-05",
+        "price": 12.78,
+        "ts": "2026-12-05T00:34:13.448975+00:00"
       }
     ],
     "title": "3 Pieces Adaptive Cutlery Set Easy Grip Utensils with Nonslip Handle Flexible",
@@ -2817,7 +2877,7 @@
   },
   "daily|uk|v1|165961453638|0": {
     "article_slug": "best-printers-worth-buying-uk",
-    "last_attempt_date": "2026-11-18",
+    "last_attempt_date": "2026-12-05",
     "observations": [
       {
         "currency": "GBP",
@@ -2836,6 +2896,12 @@
         "date": "2026-11-18",
         "price": 69.99,
         "ts": "2026-11-18T04:08:46.188439+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-12-05",
+        "price": 69.95,
+        "ts": "2026-12-05T00:34:13.448975+00:00"
       }
     ],
     "title": "Epson Expression Home XP-4200 Printer Multifunction Print Scan Copy Wi-Fi",
@@ -3327,7 +3393,7 @@
   },
   "daily|uk|v1|177350369159|477007188114": {
     "article_slug": "best-backpacks-worth-buying-uk",
-    "last_attempt_date": "2026-11-18",
+    "last_attempt_date": "2026-12-05",
     "observations": [
       {
         "currency": "GBP",
@@ -3340,6 +3406,12 @@
         "date": "2026-11-18",
         "price": 25.99,
         "ts": "2026-11-18T04:08:46.188439+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-12-05",
+        "price": 25.99,
+        "ts": "2026-12-05T00:34:13.448975+00:00"
       }
     ],
     "title": "Roll top Backpack Waterproof 17inch Laptop Ruclsack Travel, School, Work, Unisex",
@@ -3583,7 +3655,7 @@
   },
   "daily|uk|v1|185894688218|693875348749": {
     "article_slug": "best-value-smart-light-switches-worth-buying-uk",
-    "last_attempt_date": "2026-11-18",
+    "last_attempt_date": "2026-12-05",
     "observations": [
       {
         "currency": "GBP",
@@ -3596,6 +3668,12 @@
         "date": "2026-11-18",
         "price": 17.02,
         "ts": "2026-11-18T19:24:49.094591+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-12-05",
+        "price": 17.02,
+        "ts": "2026-12-05T00:34:13.448975+00:00"
       }
     ],
     "title": "Tuya Smart Life WiFi Wall Light Switch Push Button 1/2 Way 1/2/3Gang F Alexa/APP",
@@ -3921,6 +3999,34 @@
       }
     ],
     "title": "Handheld High Power Car Vacuum Cleaner Cordless, 22000PA Powerful 3 Gear Suction",
+    "tracking_status": "active"
+  },
+  "daily|uk|v1|188308087031|0": {
+    "article_slug": "best-robot-vacuum-cleaners-worth-buying-uk-2026",
+    "last_attempt_date": "2026-12-05",
+    "observations": [
+      {
+        "currency": "GBP",
+        "date": "2026-12-05",
+        "price": 254.99,
+        "ts": "2026-12-05T00:34:25.897900+00:00"
+      }
+    ],
+    "title": "Shark Matrix Plus 2-in-1 | Self-Empty Robot Vacuum & Mop | REFURB |RV2620WAUK",
+    "tracking_status": "active"
+  },
+  "daily|uk|v1|188399084095|0": {
+    "article_slug": "best-robot-vacuum-cleaners-worth-buying-uk-2026",
+    "last_attempt_date": "2026-12-05",
+    "observations": [
+      {
+        "currency": "GBP",
+        "date": "2026-12-05",
+        "price": 244.99,
+        "ts": "2026-12-05T00:34:25.897900+00:00"
+      }
+    ],
+    "title": "Shark PowerDetect Robot Vacuum | Self-Empty | REFURB | AV2820VEUKWH",
     "tracking_status": "active"
   },
   "daily|uk|v1|188399513432|0": {
@@ -6039,7 +6145,7 @@
   },
   "daily|uk|v1|274801028691|0": {
     "article_slug": "best-backpacks-worth-buying-uk",
-    "last_attempt_date": "2026-11-18",
+    "last_attempt_date": "2026-12-05",
     "observations": [
       {
         "currency": "GBP",
@@ -6052,6 +6158,12 @@
         "date": "2026-11-18",
         "price": 13.99,
         "ts": "2026-11-18T04:08:46.188439+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-12-05",
+        "price": 13.29,
+        "ts": "2026-12-05T00:34:13.448975+00:00"
       }
     ],
     "title": "15.6 inch Laptop Backpack Waterproof Men Women Large Rucksack Travel School Bag",
@@ -6939,7 +7051,7 @@
   },
   "daily|uk|v1|287550890100|0": {
     "article_slug": "best-soundbars-worth-buying-uk-2026",
-    "last_attempt_date": "2026-11-18",
+    "last_attempt_date": "2026-12-05",
     "observations": [
       {
         "currency": "GBP",
@@ -6961,7 +7073,7 @@
       }
     ],
     "title": "Hisense Hs2100 240W 2.1Ch Bluetooth Soundbar With Dts Virtual X & Dolby Digital",
-    "tracking_status": "unavailable"
+    "tracking_status": "ended"
   },
   "daily|uk|v1|287591506748|0": {
     "article_slug": "best-storage-bins-worth-buying-uk-2026",
@@ -7031,7 +7143,7 @@
   },
   "daily|uk|v1|296129913751|594238779032": {
     "article_slug": "prime-big-deal-days-ssds-uk-2026",
-    "last_attempt_date": "2026-11-18",
+    "last_attempt_date": "2026-12-05",
     "observations": [
       {
         "currency": "GBP",
@@ -7068,6 +7180,12 @@
         "date": "2026-11-18",
         "price": 39.99,
         "ts": "2026-11-18T04:08:46.188439+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-12-05",
+        "price": 35.99,
+        "ts": "2026-12-05T00:34:13.448975+00:00"
       }
     ],
     "title": "Fanxiang SATA III 2.5\" SSD 256G 512GB 1TB 2TB 4TB Solid State SSD Hard Drive Lot",
@@ -7103,13 +7221,19 @@
   },
   "daily|uk|v1|296722363621|0": {
     "article_slug": "best-value-smart-light-switches-worth-buying-uk",
-    "last_attempt_date": "2026-11-18",
+    "last_attempt_date": "2026-12-05",
     "observations": [
       {
         "currency": "GBP",
         "date": "2026-11-18",
         "price": 9.58,
         "ts": "2026-11-18T19:24:49.094591+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-12-05",
+        "price": 9.58,
+        "ts": "2026-12-05T00:34:13.448975+00:00"
       }
     ],
     "title": "SONOFF ZBMINIR2 Zigbee3.0 Smart Switch Detach Relay Works with Alexa Google Home",
@@ -7285,7 +7409,7 @@
   },
   "daily|uk|v1|298470106798|0": {
     "article_slug": "best-tvs-worth-buying-uk-2026",
-    "last_attempt_date": "2026-11-18",
+    "last_attempt_date": "2026-12-05",
     "observations": [
       {
         "currency": "GBP",
@@ -7313,7 +7437,7 @@
       }
     ],
     "title": "Samsung UE50U7000H 50 Inch LED 4K Ultra HD Smart TV Bluetooth WiFi",
-    "tracking_status": "active"
+    "tracking_status": "unavailable"
   },
   "daily|uk|v1|298635758856|0": {
     "article_slug": "prime-big-deal-days-ssds-uk-2026",
@@ -7547,7 +7671,7 @@
   },
   "daily|uk|v1|306954389104|0": {
     "article_slug": "best-tvs-worth-buying-uk-2026",
-    "last_attempt_date": "2026-11-18",
+    "last_attempt_date": "2026-12-05",
     "observations": [
       {
         "currency": "GBP",
@@ -7584,6 +7708,12 @@
         "date": "2026-11-18",
         "price": 306.0,
         "ts": "2026-11-18T04:08:46.188439+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-12-05",
+        "price": 326.0,
+        "ts": "2026-12-05T00:34:13.448975+00:00"
       }
     ],
     "title": "Samsung UE50U8000H 50 Inch LED 4K Ultra HD Smart TV Bluetooth WiFi",
@@ -10675,7 +10805,7 @@
   },
   "daily|uk|v1|407319357996|677506940477": {
     "article_slug": "affordable-homeware-for-students-uk",
-    "last_attempt_date": "2026-11-17",
+    "last_attempt_date": "2026-12-05",
     "observations": [
       {
         "currency": "GBP",
@@ -10688,6 +10818,12 @@
         "date": "2026-11-17",
         "price": 10.59,
         "ts": "2026-11-17T05:01:54.661335+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-12-05",
+        "price": 10.59,
+        "ts": "2026-12-05T00:34:13.448975+00:00"
       }
     ],
     "title": "6/12PCS 90L Storage Bags Zipped for Clothes, Bedding Toys + Packing Moving Box💪",
@@ -10881,6 +11017,20 @@
     "title": "Hoover Cordless Vacuum Cleaner Stick HF1 Max Pet EasyClean HF1M10P - BOX DAMAGED",
     "tracking_status": "unavailable"
   },
+  "daily|uk|v1|800630472915|0": {
+    "article_slug": "best-robot-vacuum-cleaners-worth-buying-uk-2026",
+    "last_attempt_date": "2026-12-05",
+    "observations": [
+      {
+        "currency": "GBP",
+        "date": "2026-12-05",
+        "price": 109.99,
+        "ts": "2026-12-05T00:34:25.897900+00:00"
+      }
+    ],
+    "title": "HOOVER HG250HP HG2 Hydro Pro Robot Vacuum Cleaner and Mop Turbo Ultra-Slim Black",
+    "tracking_status": "active"
+  },
   "daily|uk|v1|800690387253|0": {
     "article_slug": "best-large-capacity-air-fryers-worth-buying-uk",
     "last_attempt_date": "2026-11-30",
@@ -11026,6 +11176,20 @@
     ],
     "title": "Ryobi OPT1845 ONE+ 18V Cordless Pole Hedge Trimmer 45cm Blade Bare Tool",
     "tracking_status": "ended"
+  },
+  "daily|uk|v1|840141720779|0": {
+    "article_slug": "best-robot-vacuum-cleaners-worth-buying-uk-2026",
+    "last_attempt_date": "2026-12-05",
+    "observations": [
+      {
+        "currency": "GBP",
+        "date": "2026-12-05",
+        "price": 169.99,
+        "ts": "2026-12-05T00:34:25.897900+00:00"
+      }
+    ],
+    "title": "Shark Navigator Robot Vacuum & Self-Empty Base | REFURB | RV2110AEUK",
+    "tracking_status": "active"
   },
   "daily|uk|v1|860107365670|0": {
     "article_slug": "best-streaming-devices-under-100-worth-buying-uk",
@@ -11829,7 +11993,7 @@
   },
   "daily|us|v1|135666597401|0": {
     "article_slug": "best-steam-mops-worth-buying-us",
-    "last_attempt_date": "2026-11-26",
+    "last_attempt_date": "2026-12-05",
     "observations": [
       {
         "currency": "USD",
@@ -11860,6 +12024,12 @@
         "date": "2026-11-26",
         "price": 44.99,
         "ts": "2026-11-26T00:34:51.199307+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-12-05",
+        "price": 39.99,
+        "ts": "2026-12-05T00:34:37.629738+00:00"
       }
     ],
     "title": "Polti PTNA0018 Vaporetto Smart Steam Mop & Steam Cleaner for Cleaning&Sanitizing",
@@ -12133,7 +12303,7 @@
   },
   "daily|us|v1|137049344868|0": {
     "article_slug": "best-value-video-doorbells-worth-buying-us",
-    "last_attempt_date": "2026-11-17",
+    "last_attempt_date": "2026-12-05",
     "observations": [
       {
         "currency": "USD",
@@ -12164,6 +12334,12 @@
         "date": "2026-11-17",
         "price": 34.99,
         "ts": "2026-11-17T05:02:07.694897+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-12-05",
+        "price": 43.99,
+        "ts": "2026-12-05T00:34:25.944933+00:00"
       }
     ],
     "title": "Arlo AVD4001-100NAR Video Doorbell 2nd Gen 2K, White - Certified Refurbished",
@@ -12171,7 +12347,7 @@
   },
   "daily|us|v1|137050935303|0": {
     "article_slug": "best-value-video-doorbells-worth-buying-us",
-    "last_attempt_date": "2026-11-17",
+    "last_attempt_date": "2026-12-05",
     "observations": [
       {
         "currency": "USD",
@@ -12190,6 +12366,12 @@
         "date": "2026-11-17",
         "price": 19.99,
         "ts": "2026-11-17T05:02:07.694897+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-12-05",
+        "price": 21.99,
+        "ts": "2026-12-05T00:34:25.944933+00:00"
       }
     ],
     "title": "Arlo AC2001 Chime 2 Wireless Doorbell - Certified refurbished",
@@ -12237,7 +12419,7 @@
   },
   "daily|us|v1|137227272209|0": {
     "article_slug": "best-steam-mops-worth-buying-us",
-    "last_attempt_date": "2026-11-26",
+    "last_attempt_date": "2026-12-05",
     "observations": [
       {
         "currency": "USD",
@@ -12268,6 +12450,12 @@
         "date": "2026-11-26",
         "price": 52.99,
         "ts": "2026-11-26T00:34:51.199307+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-12-05",
+        "price": 79.19,
+        "ts": "2026-12-05T00:34:37.629738+00:00"
       }
     ],
     "title": "Kenmore SM2050 2-in-1 Steam Mop Hard Floor Carpet Cleaner w/2 Washable Pads",
@@ -12307,7 +12495,7 @@
   },
   "daily|us|v1|137566235364|0": {
     "article_slug": "best-steam-mops-worth-buying-us",
-    "last_attempt_date": "2026-11-27",
+    "last_attempt_date": "2026-12-05",
     "observations": [
       {
         "currency": "USD",
@@ -12338,6 +12526,12 @@
         "date": "2026-11-27",
         "price": 78.99,
         "ts": "2026-11-27T00:35:23.867076+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-12-05",
+        "price": 99.99,
+        "ts": "2026-12-05T00:34:37.629738+00:00"
       }
     ],
     "title": "Kenmore SM2060 S200 Steam Mop 2 Modes Quick Heat Washable Pads Hardwood Tile",
@@ -12345,7 +12539,7 @@
   },
   "daily|us|v1|137596008877|0": {
     "article_slug": "best-coffee-machines-worth-buying-us-2026",
-    "last_attempt_date": "2026-11-17",
+    "last_attempt_date": "2026-12-05",
     "observations": [
       {
         "currency": "USD",
@@ -12465,7 +12659,7 @@
   },
   "daily|us|v1|144084457567|0": {
     "article_slug": "best-tyre-inflators-worth-buying-us",
-    "last_attempt_date": "2026-11-17",
+    "last_attempt_date": "2026-12-05",
     "observations": [
       {
         "currency": "USD",
@@ -12490,6 +12684,12 @@
         "date": "2026-11-17",
         "price": 28.99,
         "ts": "2026-11-17T05:02:07.694897+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-12-05",
+        "price": 28.99,
+        "ts": "2026-12-05T00:34:25.944933+00:00"
       }
     ],
     "title": "Heavy Duty Portable Air Compressor Car Tire Inflator Electric Auto 12V DC 150PSI",
@@ -12537,7 +12737,7 @@
   },
   "daily|us|v1|146727225499|0": {
     "article_slug": "best-tablets-worth-buying-us",
-    "last_attempt_date": "2026-11-17",
+    "last_attempt_date": "2026-12-05",
     "observations": [
       {
         "currency": "USD",
@@ -12577,7 +12777,7 @@
       }
     ],
     "title": "Samsung Galaxy S10 10.9\" FE 128GB WiFi Tablet SM-X520NZACXAR S-Pen Keyboard 2025",
-    "tracking_status": "active"
+    "tracking_status": "unavailable"
   },
   "daily|us|v1|147229112770|0": {
     "article_slug": "best-tablets-worth-buying-us",
@@ -13683,13 +13883,19 @@
   },
   "daily|us|v1|167865487922|0": {
     "article_slug": "best-streaming-devices-worth-buying-us",
-    "last_attempt_date": "2026-11-17",
+    "last_attempt_date": "2026-12-05",
     "observations": [
       {
         "currency": "USD",
         "date": "2026-11-17",
         "price": 32.9,
         "ts": "2026-11-17T05:02:20.349543+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-12-05",
+        "price": 38.52,
+        "ts": "2026-12-05T00:34:25.944933+00:00"
       }
     ],
     "title": "Roku Streaming Stick Plus 4K HDR Media Player with Voice Remote - 3810R",
@@ -16027,7 +16233,7 @@
   },
   "daily|us|v1|206614765677|507343883286": {
     "article_slug": "best-luggage-worth-buying-us",
-    "last_attempt_date": "2026-11-17",
+    "last_attempt_date": "2026-12-05",
     "observations": [
       {
         "currency": "USD",
@@ -16037,7 +16243,7 @@
       }
     ],
     "title": "SWISSGEAR Energie Hardside Medium Checked Spinner Suitcase",
-    "tracking_status": "unavailable"
+    "tracking_status": "ended"
   },
   "daily|us|v1|206658594712|0": {
     "article_slug": "small-bedroom-air-purifiers-us",
@@ -16633,7 +16839,7 @@
   },
   "daily|us|v1|227384601917|0": {
     "article_slug": "best-luggage-worth-buying-us",
-    "last_attempt_date": "2026-11-17",
+    "last_attempt_date": "2026-12-05",
     "observations": [
       {
         "currency": "USD",
@@ -16646,6 +16852,12 @@
         "date": "2026-11-17",
         "price": 79.9,
         "ts": "2026-11-17T05:02:07.694897+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-12-05",
+        "price": 112.9,
+        "ts": "2026-12-05T00:34:25.944933+00:00"
       }
     ],
     "title": "16\"20\"24\"28\" Trolley Case 4PCS Hardside Lightweight Spinner Luggage Bag Set TSA",
@@ -16871,7 +17083,7 @@
   },
   "daily|us|v1|236334902375|0": {
     "article_slug": "best-luggage-worth-buying-us",
-    "last_attempt_date": "2026-11-17",
+    "last_attempt_date": "2026-12-05",
     "observations": [
       {
         "currency": "USD",
@@ -16887,7 +17099,7 @@
       }
     ],
     "title": "Luggage Set 3 Piece Suitcase  Double Spinner Wheels HardSide",
-    "tracking_status": "active"
+    "tracking_status": "ended"
   },
   "daily|us|v1|236477220258|0": {
     "article_slug": "best-coffee-machines-worth-buying-us-2026",
@@ -17365,6 +17577,20 @@
     "title": "HOMZ 12-Quart Plastic Storage Bins with Snap-on Lids, White Lid, 4 Pack",
     "tracking_status": "active"
   },
+  "daily|us|v1|237167998340|0": {
+    "article_slug": "best-steam-mops-worth-buying-us",
+    "last_attempt_date": "2026-12-05",
+    "observations": [
+      {
+        "currency": "USD",
+        "date": "2026-12-05",
+        "price": 133.67,
+        "ts": "2026-12-05T00:34:37.629738+00:00"
+      }
+    ],
+    "title": "Shark Steam Pickup 3-in-1 Steam Mop",
+    "tracking_status": "active"
+  },
   "daily|us|v1|255889459585|0": {
     "article_slug": "best-air-purifiers-worth-buying-us-2026-daily-2026-11-29",
     "last_attempt_date": "2026-11-29",
@@ -17503,7 +17729,7 @@
   },
   "daily|us|v1|257757668040|0": {
     "article_slug": "best-luggage-worth-buying-us",
-    "last_attempt_date": "2026-11-17",
+    "last_attempt_date": "2026-12-05",
     "observations": [
       {
         "currency": "USD",
@@ -17519,7 +17745,7 @@
       }
     ],
     "title": "18\" Boarding Suitcase Travel Underseat Carry On Luggage with Wheels Front Pocket",
-    "tracking_status": "active"
+    "tracking_status": "ended"
   },
   "daily|us|v1|257785540735|0": {
     "article_slug": "best-ssds-worth-buying-us-2026",
@@ -17865,7 +18091,7 @@
   },
   "daily|us|v1|267845519218|0": {
     "article_slug": "best-streaming-devices-worth-buying-us",
-    "last_attempt_date": "2026-11-17",
+    "last_attempt_date": "2026-12-05",
     "observations": [
       {
         "currency": "USD",
@@ -17875,7 +18101,7 @@
       }
     ],
     "title": "Roku Streaming Stick 4K Device 4K HDR Dolby Vision Voice Remote - 3820RW",
-    "tracking_status": "active"
+    "tracking_status": "ended"
   },
   "daily|us|v1|277130534164|0": {
     "article_slug": "best-refurbished-cordless-drills-worth-buying-us",
@@ -19407,7 +19633,7 @@
   },
   "daily|us|v1|314583757070|613125428107": {
     "article_slug": "best-ssds-worth-buying-us-2026",
-    "last_attempt_date": "2026-11-16",
+    "last_attempt_date": "2026-12-05",
     "observations": [
       {
         "currency": "USD",
@@ -19429,17 +19655,23 @@
       }
     ],
     "title": "Netac 2TB 1TB 500GB Internal SSD M.2 NVMe PCIe3.0 Solid State Drive lot",
-    "tracking_status": "unavailable"
+    "tracking_status": "ended"
   },
   "daily|us|v1|314730224210|0": {
     "article_slug": "best-streaming-devices-worth-buying-us",
-    "last_attempt_date": "2026-11-17",
+    "last_attempt_date": "2026-12-05",
     "observations": [
       {
         "currency": "USD",
         "date": "2026-11-17",
         "price": 13.39,
         "ts": "2026-11-17T05:02:20.349543+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-12-05",
+        "price": 13.39,
+        "ts": "2026-12-05T00:34:25.944933+00:00"
       }
     ],
     "title": "2Pcs Usb Power Cord Compatible With Fire Tv Stick,roku Streaming Stick",
@@ -19715,7 +19947,7 @@
   },
   "daily|us|v1|317773979994|616359219107": {
     "article_slug": "air-fryers-for-students-us",
-    "last_attempt_date": "2026-11-16",
+    "last_attempt_date": "2026-12-05",
     "observations": [
       {
         "currency": "USD",
@@ -19737,7 +19969,7 @@
       }
     ],
     "title": "3Qt Digital Air Fryer 1200W TurboCrisp 4 Presets Dishwasher Safe Nonstick New",
-    "tracking_status": "active"
+    "tracking_status": "unavailable"
   },
   "daily|us|v1|318011596698|0": {
     "article_slug": "best-cordless-vacuums-worth-buying-us-2026",
@@ -19849,7 +20081,7 @@
   },
   "daily|us|v1|318181056019|616724865540": {
     "article_slug": "best-air-fryers-worth-buying-us-2026",
-    "last_attempt_date": "2026-11-16",
+    "last_attempt_date": "2026-12-05",
     "observations": [
       {
         "currency": "USD",
@@ -19886,6 +20118,12 @@
         "date": "2026-11-16",
         "price": 82.0,
         "ts": "2026-11-16T02:41:09.844728+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-12-05",
+        "price": 82.0,
+        "ts": "2026-12-05T00:34:25.944933+00:00"
       }
     ],
     "title": "9.5 QT Dual Basket Air Fryer,Large Air Fryer with Double Basket TEMP Control",
@@ -20067,7 +20305,7 @@
   },
   "daily|us|v1|318561189043|616918270874": {
     "article_slug": "best-ssds-worth-buying-us-2026",
-    "last_attempt_date": "2026-11-17",
+    "last_attempt_date": "2026-12-05",
     "observations": [
       {
         "currency": "USD",
@@ -20104,6 +20342,12 @@
         "date": "2026-11-17",
         "price": 119.99,
         "ts": "2026-11-17T05:02:07.694897+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-12-05",
+        "price": 119.99,
+        "ts": "2026-12-05T00:34:25.944933+00:00"
       }
     ],
     "title": "Netac 120GB 256GB 1TB 2TB Internal SSD 2.5'' SATAIII 6Gb/s Solid State Drive lot",
@@ -20863,7 +21107,7 @@
   },
   "daily|us|v1|334832955549|0": {
     "article_slug": "best-streaming-devices-worth-buying-us",
-    "last_attempt_date": "2026-11-17",
+    "last_attempt_date": "2026-12-05",
     "observations": [
       {
         "currency": "USD",
@@ -20873,7 +21117,7 @@
       }
     ],
     "title": "One For All 5 Device Backlit URC7945 Smart Streamer Remote",
-    "tracking_status": "active"
+    "tracking_status": "ended"
   },
   "daily|us|v1|335660329742|0": {
     "article_slug": "best-hair-straighteners-worth-buying-us",
@@ -21199,7 +21443,7 @@
   },
   "daily|us|v1|336795469547|0": {
     "article_slug": "best-food-processors-worth-buying-us",
-    "last_attempt_date": "2026-11-16",
+    "last_attempt_date": "2026-12-05",
     "observations": [
       {
         "currency": "USD",
@@ -23905,13 +24149,19 @@
   },
   "daily|us|v1|406126085372|676454126227": {
     "article_slug": "best-smart-light-switches-worth-buying-us",
-    "last_attempt_date": "2026-11-16",
+    "last_attempt_date": "2026-12-05",
     "observations": [
       {
         "currency": "USD",
         "date": "2026-11-16",
         "price": 27.99,
         "ts": "2026-11-16T02:41:20.402943+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-12-05",
+        "price": 27.99,
+        "ts": "2026-12-05T00:34:25.944933+00:00"
       }
     ],
     "title": "SONOFF 1/2/3 Gang Zigbee Smart Light Wall Switch ZBM5 Compatible with Zigbee Hub",
@@ -23919,13 +24169,19 @@
   },
   "daily|us|v1|406127832572|0": {
     "article_slug": "best-smart-light-switches-worth-buying-us",
-    "last_attempt_date": "2026-11-16",
+    "last_attempt_date": "2026-12-05",
     "observations": [
       {
         "currency": "USD",
         "date": "2026-11-16",
         "price": 34.99,
         "ts": "2026-11-16T02:41:20.402943+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-12-05",
+        "price": 29.99,
+        "ts": "2026-12-05T00:34:25.944933+00:00"
       }
     ],
     "title": "SONOFF 4CHPROR3 Wifi Smart Light Switch Module with RF Control for Alexa/Google",
