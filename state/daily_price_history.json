@@ -767,7 +767,7 @@
   },
   "daily|uk|v1|127813661254|0": {
     "article_slug": "best-wifi-routers-worth-buying-uk",
-    "last_attempt_date": "2026-11-19",
+    "last_attempt_date": "2026-12-07",
     "observations": [
       {
         "currency": "GBP",
@@ -786,6 +786,12 @@
         "date": "2026-11-19",
         "price": 99.95,
         "ts": "2026-11-19T04:05:04.261429+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-12-07",
+        "price": 99.95,
+        "ts": "2026-12-07T00:37:00.432385+00:00"
       }
     ],
     "title": "5G Router - Zyxel NR5103E - Wi-Fi 6 - White",
@@ -1061,7 +1067,7 @@
   },
   "daily|uk|v1|128015448408|0": {
     "article_slug": "air-fryers-for-students-uk",
-    "last_attempt_date": "2026-11-19",
+    "last_attempt_date": "2026-12-07",
     "observations": [
       {
         "currency": "GBP",
@@ -1116,6 +1122,12 @@
         "date": "2026-11-19",
         "price": 20.19,
         "ts": "2026-11-19T04:05:04.261429+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-12-07",
+        "price": 20.19,
+        "ts": "2026-12-07T00:37:00.432385+00:00"
       }
     ],
     "title": "3Pcs Silicone Air Fryer Liners for Ninja Flex Drawer AF500UK, 2Pcs 5.2L + 1Pcs 1",
@@ -2235,6 +2247,20 @@
     "title": "EMtronics EMAF45L Large Family Air Fryer with 4.5L Basket and Timer - Black",
     "tracking_status": "active"
   },
+  "daily|uk|v1|146687005771|0": {
+    "article_slug": "best-coffee-machines-worth-buying-uk-2026",
+    "last_attempt_date": "2026-12-07",
+    "observations": [
+      {
+        "currency": "GBP",
+        "date": "2026-12-07",
+        "price": 109.99,
+        "ts": "2026-12-07T00:37:14.600642+00:00"
+      }
+    ],
+    "title": "De'Longhi EN167.B Nespresso CitiZ Pod Coffee Machine Single-Serve 1260w Black",
+    "tracking_status": "active"
+  },
   "daily|uk|v1|146749103647|445371183801": {
     "article_slug": "best-refurbished-large-capacity-air-fryers-worth-buying-uk",
     "last_attempt_date": "2026-11-26",
@@ -2621,6 +2647,20 @@
       }
     ],
     "title": "Numatic HEN100 Henry Quick Cordless Stick Vacuum Cleaner Lightweight 25.2V Red",
+    "tracking_status": "active"
+  },
+  "daily|uk|v1|147522392674|0": {
+    "article_slug": "best-coffee-machines-worth-buying-uk-2026",
+    "last_attempt_date": "2026-12-07",
+    "observations": [
+      {
+        "currency": "GBP",
+        "date": "2026-12-07",
+        "price": 99.99,
+        "ts": "2026-12-07T00:37:14.600642+00:00"
+      }
+    ],
+    "title": "De'Longhi EN510.B Pod Coffee Machine Nespresso Lattissima One 1450w 1L Black",
     "tracking_status": "active"
   },
   "daily|uk|v1|153016383996|0": {
@@ -3433,7 +3473,7 @@
   },
   "daily|uk|v1|177918042521|477464839737": {
     "article_slug": "best-smartwatches-worth-buying-uk",
-    "last_attempt_date": "2026-11-19",
+    "last_attempt_date": "2026-12-07",
     "observations": [
       {
         "currency": "GBP",
@@ -3455,7 +3495,7 @@
       }
     ],
     "title": "Google Pixel Watch 2 Good Condition Android Smartwatch With Strap",
-    "tracking_status": "active"
+    "tracking_status": "unavailable"
   },
   "daily|uk|v1|178019965133|0": {
     "article_slug": "best-beauty-sets-worth-buying-uk",
@@ -3977,7 +4017,7 @@
   },
   "daily|uk|v1|187943205267|0": {
     "article_slug": "best-car-vacuums-worth-buying-uk",
-    "last_attempt_date": "2026-11-19",
+    "last_attempt_date": "2026-12-07",
     "observations": [
       {
         "currency": "GBP",
@@ -3996,6 +4036,12 @@
         "date": "2026-11-19",
         "price": 20.89,
         "ts": "2026-11-19T04:05:04.261429+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-12-07",
+        "price": 20.89,
+        "ts": "2026-12-07T00:37:00.432385+00:00"
       }
     ],
     "title": "Handheld High Power Car Vacuum Cleaner Cordless, 22000PA Powerful 3 Gear Suction",
@@ -4087,7 +4133,7 @@
   },
   "daily|uk|v1|188945672722|0": {
     "article_slug": "best-car-vacuums-worth-buying-uk",
-    "last_attempt_date": "2026-11-19",
+    "last_attempt_date": "2026-12-07",
     "observations": [
       {
         "currency": "GBP",
@@ -5255,7 +5301,7 @@
   },
   "daily|uk|v1|236309041806|0": {
     "article_slug": "best-tyre-inflators-worth-buying-uk",
-    "last_attempt_date": "2026-11-19",
+    "last_attempt_date": "2026-12-07",
     "observations": [
       {
         "currency": "GBP",
@@ -5283,7 +5329,7 @@
       }
     ],
     "title": "Manan Car Tyre Inflator Cordless Digital Rechargeable Tire Air Compressor Pump",
-    "tracking_status": "active"
+    "tracking_status": "unavailable"
   },
   "daily|uk|v1|236532950927|0": {
     "article_slug": "best-value-garden-tool-sets-worth-buying-uk",
@@ -5755,7 +5801,7 @@
   },
   "daily|uk|v1|257482991658|0": {
     "article_slug": "easy-grip-cutlery-uk",
-    "last_attempt_date": "2026-11-19",
+    "last_attempt_date": "2026-12-07",
     "observations": [
       {
         "currency": "GBP",
@@ -5780,6 +5826,12 @@
         "date": "2026-11-19",
         "price": 12.9,
         "ts": "2026-11-19T19:02:38.965195+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-12-07",
+        "price": 12.9,
+        "ts": "2026-12-07T00:37:00.432385+00:00"
       }
     ],
     "title": "Easy Grip Cutlery Set 4pc Red Arthritis Weak Grip Mobility Adaptive Eating Aid",
@@ -7721,13 +7773,19 @@
   },
   "daily|uk|v1|307167720274|0": {
     "article_slug": "easy-grip-cutlery-uk",
-    "last_attempt_date": "2026-11-19",
+    "last_attempt_date": "2026-12-07",
     "observations": [
       {
         "currency": "GBP",
         "date": "2026-11-19",
         "price": 14.21,
         "ts": "2026-11-19T19:02:38.965195+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-12-07",
+        "price": 16.97,
+        "ts": "2026-12-07T00:37:00.432385+00:00"
       }
     ],
     "title": "3 Pieces Adaptive Cutlery Set Long-Lasting Utensils with Twistable Shaft",
@@ -7735,7 +7793,7 @@
   },
   "daily|uk|v1|307224502752|0": {
     "article_slug": "best-webcams-worth-buying-uk",
-    "last_attempt_date": "2026-11-18",
+    "last_attempt_date": "2026-12-07",
     "observations": [
       {
         "currency": "GBP",
@@ -7754,6 +7812,12 @@
         "date": "2026-11-18",
         "price": 48.54,
         "ts": "2026-11-18T04:08:46.188439+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-12-07",
+        "price": 48.54,
+        "ts": "2026-12-07T00:37:00.432385+00:00"
       }
     ],
     "title": "Brand New | Dell WB5023 Pro Webcam 2K Ultra HD Resolution",
@@ -7781,7 +7845,7 @@
   },
   "daily|uk|v1|315284304181|616318631479": {
     "article_slug": "best-backpacks-worth-buying-uk",
-    "last_attempt_date": "2026-11-18",
+    "last_attempt_date": "2026-12-07",
     "observations": [
       {
         "currency": "GBP",
@@ -7794,6 +7858,12 @@
         "date": "2026-11-18",
         "price": 26.99,
         "ts": "2026-11-18T04:08:46.188439+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-12-07",
+        "price": 22.94,
+        "ts": "2026-12-07T00:37:00.432385+00:00"
       }
     ],
     "title": "50L Tactical Backpack Inferno® Waterproof MOLLE Large Rucksack Hiking Camping",
@@ -7801,7 +7871,7 @@
   },
   "daily|uk|v1|316610373560|0": {
     "article_slug": "best-printers-worth-buying-uk",
-    "last_attempt_date": "2026-11-19",
+    "last_attempt_date": "2026-12-07",
     "observations": [
       {
         "currency": "GBP",
@@ -7817,7 +7887,7 @@
       }
     ],
     "title": "Epson Expression Home XP-2200 3-In-1 Ink Multifunction Printer, Scanner, Copier,",
-    "tracking_status": "active"
+    "tracking_status": "unavailable"
   },
   "daily|uk|v1|316959523090|0": {
     "article_slug": "best-large-capacity-air-fryers-worth-buying-uk",
@@ -8117,7 +8187,7 @@
   },
   "daily|uk|v1|318520637123|0": {
     "article_slug": "best-printers-worth-buying-uk",
-    "last_attempt_date": "2026-11-19",
+    "last_attempt_date": "2026-12-07",
     "observations": [
       {
         "currency": "GBP",
@@ -8130,6 +8200,12 @@
         "date": "2026-11-19",
         "price": 79.16,
         "ts": "2026-11-19T04:05:04.261429+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-12-07",
+        "price": 61.17,
+        "ts": "2026-12-07T00:37:00.432385+00:00"
       }
     ],
     "title": "Canon PIXMA Tr4755I Wireless Colour 4-In-1 Inkjet Photo Printer - A4 Print, Copy",
@@ -8157,7 +8233,7 @@
   },
   "daily|uk|v1|318843013240|0": {
     "article_slug": "best-soundbars-worth-buying-uk-2026",
-    "last_attempt_date": "2026-11-18",
+    "last_attempt_date": "2026-12-07",
     "observations": [
       {
         "currency": "GBP",
@@ -8194,6 +8270,12 @@
         "date": "2026-11-18",
         "price": 99.99,
         "ts": "2026-11-18T04:08:46.188439+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-12-07",
+        "price": 50.0,
+        "ts": "2026-12-07T00:37:00.432385+00:00"
       }
     ],
     "title": "ULTIMEA Poseidon M30 2.1 Soundbar 240W with Wireless Subwoofer, VoiceMX, BassMX",
@@ -8301,7 +8383,7 @@
   },
   "daily|uk|v1|326545238162|0": {
     "article_slug": "best-webcams-worth-buying-uk",
-    "last_attempt_date": "2026-11-18",
+    "last_attempt_date": "2026-12-07",
     "observations": [
       {
         "currency": "GBP",
@@ -8320,6 +8402,12 @@
         "date": "2026-11-18",
         "price": 19.99,
         "ts": "2026-11-18T04:08:46.188439+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-12-07",
+        "price": 19.99,
+        "ts": "2026-12-07T00:37:00.432385+00:00"
       }
     ],
     "title": "NEW UHD Webcam 4K Streaming with Microphone EPOS Expand Vision 1 PC Laptop Mac",
@@ -9439,7 +9527,7 @@
   },
   "daily|uk|v1|365557537360|0": {
     "article_slug": "best-value-smart-light-switches-worth-buying-uk",
-    "last_attempt_date": "2026-11-18",
+    "last_attempt_date": "2026-12-07",
     "observations": [
       {
         "currency": "GBP",
@@ -9455,7 +9543,7 @@
       }
     ],
     "title": "SONOFF WiFi Smart Touch Switch Wall Light, 1 Gang, T0UK1C (R83)",
-    "tracking_status": "active"
+    "tracking_status": "unavailable"
   },
   "daily|uk|v1|365783939176|0": {
     "article_slug": "best-portable-heaters-worth-buying-uk-2026-daily-2026-11-24",
@@ -9661,7 +9749,7 @@
   },
   "daily|uk|v1|373893463577|0": {
     "article_slug": "best-carpet-cleaners-worth-buying-uk",
-    "last_attempt_date": "2026-11-18",
+    "last_attempt_date": "2026-12-07",
     "observations": [
       {
         "currency": "GBP",
@@ -9686,6 +9774,12 @@
         "date": "2026-11-18",
         "price": 84.99,
         "ts": "2026-11-18T04:08:46.188439+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-12-07",
+        "price": 74.99,
+        "ts": "2026-12-07T00:37:00.432385+00:00"
       }
     ],
     "title": "Vax CWGRV011 Rapid Power Revive Upright Carpet Washer (Machine Only) - USED ITEM",
@@ -9733,7 +9827,7 @@
   },
   "daily|uk|v1|376606568566|0": {
     "article_slug": "best-carpet-cleaners-worth-buying-uk",
-    "last_attempt_date": "2026-11-18",
+    "last_attempt_date": "2026-12-07",
     "observations": [
       {
         "currency": "GBP",
@@ -9758,6 +9852,12 @@
         "date": "2026-11-18",
         "price": 84.99,
         "ts": "2026-11-18T04:08:46.188439+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-12-07",
+        "price": 79.99,
+        "ts": "2026-12-07T00:37:00.432385+00:00"
       }
     ],
     "title": "Vax Platinum Power Max Carpet Upholstery Upright Washer (Machine Only) USED ITEM",
@@ -9779,7 +9879,7 @@
   },
   "daily|uk|v1|376732044516|0": {
     "article_slug": "best-backpacks-worth-buying-uk",
-    "last_attempt_date": "2026-11-18",
+    "last_attempt_date": "2026-12-07",
     "observations": [
       {
         "currency": "GBP",
@@ -9795,7 +9895,7 @@
       }
     ],
     "title": "Dr. Martens Kiev Leather Backpack Women's / Men's Durable Black Laptop Bag",
-    "tracking_status": "active"
+    "tracking_status": "unavailable"
   },
   "daily|uk|v1|377133285722|0": {
     "article_slug": "best-soundbars-worth-buying-uk-2026",
@@ -9929,7 +10029,7 @@
   },
   "daily|uk|v1|386752987132|0": {
     "article_slug": "best-steam-mops-worth-buying-uk",
-    "last_attempt_date": "2026-11-18",
+    "last_attempt_date": "2026-12-07",
     "observations": [
       {
         "currency": "GBP",
@@ -10064,6 +10164,20 @@
     ],
     "title": "Sage The Bambino Plus Espresso Coffee Machine SES500BSS Brushed Stainless Steel-",
     "tracking_status": "unavailable"
+  },
+  "daily|uk|v1|394960269891|0": {
+    "article_slug": "best-coffee-machines-worth-buying-uk-2026",
+    "last_attempt_date": "2026-12-07",
+    "observations": [
+      {
+        "currency": "GBP",
+        "date": "2026-12-07",
+        "price": 374.99,
+        "ts": "2026-12-07T00:37:14.600642+00:00"
+      }
+    ],
+    "title": "Sage The Barista Express SES875BTR Bean to Cup Coffee Machine Black Truffle-",
+    "tracking_status": "active"
   },
   "daily|uk|v1|395510439299|0": {
     "article_slug": "best-mesh-wifi-worth-buying-uk",
@@ -10323,13 +10437,19 @@
   },
   "daily|uk|v1|397935011940|0": {
     "article_slug": "best-hair-straighteners-worth-buying-uk",
-    "last_attempt_date": "2026-11-18",
+    "last_attempt_date": "2026-12-07",
     "observations": [
       {
         "currency": "GBP",
         "date": "2026-11-18",
         "price": 159.0,
         "ts": "2026-11-18T04:08:56.204158+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-12-07",
+        "price": 169.0,
+        "ts": "2026-12-07T00:37:00.432385+00:00"
       }
     ],
     "title": "CLOUD NINE Hair Straightener | Original Iron Gift Set | Free UK Shipping",
@@ -10945,6 +11065,20 @@
       }
     ],
     "title": "Kenwood FDM73.850SS MultiPro OneTouch Food Processor & Blender 3L 1000w Silver",
+    "tracking_status": "active"
+  },
+  "daily|uk|v1|800551881986|0": {
+    "article_slug": "best-coffee-machines-worth-buying-uk-2026",
+    "last_attempt_date": "2026-12-07",
+    "observations": [
+      {
+        "currency": "GBP",
+        "date": "2026-12-07",
+        "price": 109.99,
+        "ts": "2026-12-07T00:37:14.600642+00:00"
+      }
+    ],
+    "title": "De'Longhi EN510.W Pod Coffee Machine Nespresso Lattissima One 1450w 1L White",
     "tracking_status": "active"
   },
   "daily|uk|v1|800564539359|0": {
@@ -12781,7 +12915,7 @@
   },
   "daily|us|v1|147229112770|0": {
     "article_slug": "best-tablets-worth-buying-us",
-    "last_attempt_date": "2026-11-18",
+    "last_attempt_date": "2026-12-07",
     "observations": [
       {
         "currency": "USD",
@@ -12818,6 +12952,12 @@
         "date": "2026-11-18",
         "price": 199.99,
         "ts": "2026-11-18T04:08:56.237857+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-12-07",
+        "price": 199.99,
+        "ts": "2026-12-07T00:37:32.443931+00:00"
       }
     ],
     "title": "Samsung Galaxy Tab A11+ 11\" WiFi Tablet 6GB 128GB Gray SM-X230NZAYXAR 2026 Model",
@@ -12877,7 +13017,7 @@
   },
   "daily|us|v1|147340013598|0": {
     "article_slug": "best-value-video-doorbells-worth-buying-us",
-    "last_attempt_date": "2026-11-18",
+    "last_attempt_date": "2026-12-07",
     "observations": [
       {
         "currency": "USD",
@@ -13031,7 +13171,7 @@
   },
   "daily|us|v1|147608125493|0": {
     "article_slug": "best-tablets-worth-buying-us",
-    "last_attempt_date": "2026-11-18",
+    "last_attempt_date": "2026-12-07",
     "observations": [
       {
         "currency": "USD",
@@ -13076,6 +13216,20 @@
     ],
     "title": "Logitech C920-e Webcam",
     "tracking_status": "ended"
+  },
+  "daily|us|v1|154854304863|454964027724": {
+    "article_slug": "best-tablets-worth-buying-us",
+    "last_attempt_date": "2026-12-07",
+    "observations": [
+      {
+        "currency": "USD",
+        "date": "2026-12-07",
+        "price": 118.99,
+        "ts": "2026-12-07T00:37:32.443931+00:00"
+      }
+    ],
+    "title": "Apple iPad 8 10.2\" 32GB 128GB Gray Silver Gold Tablet WiFi or Cellular - Good",
+    "tracking_status": "active"
   },
   "daily|us|v1|156278220095|0": {
     "article_slug": "best-soundbars-worth-buying-us-2026",
@@ -13597,7 +13751,7 @@
   },
   "daily|us|v1|166781399446|466439488995": {
     "article_slug": "best-backpacks-worth-buying-us",
-    "last_attempt_date": "2026-11-18",
+    "last_attempt_date": "2026-12-07",
     "observations": [
       {
         "currency": "USD",
@@ -13610,6 +13764,12 @@
         "date": "2026-11-18",
         "price": 39.99,
         "ts": "2026-11-18T04:08:56.237857+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-12-07",
+        "price": 39.99,
+        "ts": "2026-12-07T00:37:14.646703+00:00"
       }
     ],
     "title": "30L-70L Large Military Tactical Backpack For Men Molle Daypack 3 Day Bug Out Bag",
@@ -13937,7 +14097,7 @@
   },
   "daily|us|v1|168113514154|0": {
     "article_slug": "best-tyre-inflators-worth-buying-us",
-    "last_attempt_date": "2026-11-18",
+    "last_attempt_date": "2026-12-07",
     "observations": [
       {
         "currency": "USD",
@@ -13965,7 +14125,7 @@
       }
     ],
     "title": "Tire Inflator Portable Air Compressor, 180PSI Air Pump for Car Tires w/ 25000RPM",
-    "tracking_status": "active"
+    "tracking_status": "ended"
   },
   "daily|us|v1|168122935055|0": {
     "article_slug": "best-refurbished-storage-bins-worth-buying-us",
@@ -14041,7 +14201,7 @@
   },
   "daily|us|v1|168453300138|0": {
     "article_slug": "best-tablets-worth-buying-us",
-    "last_attempt_date": "2026-11-18",
+    "last_attempt_date": "2026-12-07",
     "observations": [
       {
         "currency": "USD",
@@ -14072,6 +14232,12 @@
         "date": "2026-11-18",
         "price": 229.99,
         "ts": "2026-11-18T04:08:56.237857+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-12-07",
+        "price": 214.99,
+        "ts": "2026-12-07T00:37:14.646703+00:00"
       }
     ],
     "title": "Lenovo Idea Tab 11\" 2.5K IPS Android Tablet 8GB RAM 128GB UFS",
@@ -14687,7 +14853,7 @@
   },
   "daily|us|v1|187039715339|0": {
     "article_slug": "best-tyre-inflators-worth-buying-us",
-    "last_attempt_date": "2026-11-18",
+    "last_attempt_date": "2026-12-07",
     "observations": [
       {
         "currency": "USD",
@@ -14712,6 +14878,12 @@
         "date": "2026-11-18",
         "price": 29.99,
         "ts": "2026-11-18T04:08:56.237857+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-12-07",
+        "price": 29.99,
+        "ts": "2026-12-07T00:37:14.646703+00:00"
       }
     ],
     "title": "GOOLOO AP150 Tire Inflator Portable Air Compressor, 3X Faster 150PSI Cordless",
@@ -15203,6 +15375,20 @@
       }
     ],
     "title": "Ninja - Professional Plus Food Processor, 1000 Peak Watts, 9-Cup Capacity, 4 ...",
+    "tracking_status": "active"
+  },
+  "daily|us|v1|197794095208|0": {
+    "article_slug": "best-tablets-worth-buying-us",
+    "last_attempt_date": "2026-12-07",
+    "observations": [
+      {
+        "currency": "USD",
+        "date": "2026-12-07",
+        "price": 229.99,
+        "ts": "2026-12-07T00:37:32.443931+00:00"
+      }
+    ],
+    "title": "Lenovo - Idea Tab Plus - 12.1\" 2.5K Tablet - 8GB RAM - 128GB UFS - Luna Grey",
     "tracking_status": "active"
   },
   "daily|us|v1|198243040358|0": {
@@ -15751,7 +15937,7 @@
   },
   "daily|us|v1|198695509319|0": {
     "article_slug": "air-fryers-for-students-us",
-    "last_attempt_date": "2026-11-18",
+    "last_attempt_date": "2026-12-07",
     "observations": [
       {
         "currency": "USD",
@@ -15819,7 +16005,7 @@
   },
   "daily|us|v1|202437217097|502468362071": {
     "article_slug": "best-backpacks-worth-buying-us",
-    "last_attempt_date": "2026-11-18",
+    "last_attempt_date": "2026-12-07",
     "observations": [
       {
         "currency": "USD",
@@ -15835,7 +16021,7 @@
       }
     ],
     "title": "KAUKKO Men Canvas Backpack Rucksack Bag Camping Travel School Satchel Outdoor ",
-    "tracking_status": "active"
+    "tracking_status": "unavailable"
   },
   "daily|us|v1|204158812500|0": {
     "article_slug": "best-ssds-worth-buying-us-2026",
@@ -16357,7 +16543,7 @@
   },
   "daily|us|v1|206708574210|0": {
     "article_slug": "best-portable-gaming-systems-worth-buying-us",
-    "last_attempt_date": "2026-11-18",
+    "last_attempt_date": "2026-12-07",
     "observations": [
       {
         "currency": "USD",
@@ -16367,7 +16553,7 @@
       }
     ],
     "title": "Nintendo Switch V1 32GB Handheld Home Video Game Console Only HAC-001*",
-    "tracking_status": "active"
+    "tracking_status": "unavailable"
   },
   "daily|us|v1|206731280031|0": {
     "article_slug": "best-air-fryers-worth-buying-us-2026",
@@ -17621,7 +17807,7 @@
   },
   "daily|us|v1|256886021765|0": {
     "article_slug": "best-webcams-worth-buying-us",
-    "last_attempt_date": "2026-11-18",
+    "last_attempt_date": "2026-12-07",
     "observations": [
       {
         "currency": "USD",
@@ -17961,7 +18147,7 @@
   },
   "daily|us|v1|267695921738|567499642587": {
     "article_slug": "affordable-homeware-for-students-us",
-    "last_attempt_date": "2026-11-18",
+    "last_attempt_date": "2026-12-07",
     "observations": [
       {
         "currency": "USD",
@@ -17986,6 +18172,12 @@
         "date": "2026-11-18",
         "price": 16.73,
         "ts": "2026-11-18T18:02:11.424370+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-12-07",
+        "price": 16.73,
+        "ts": "2026-12-07T00:37:14.646703+00:00"
       }
     ],
     "title": "Under Bed Storage Bags 1/2Pack Capacity Breathable Foldable Container Bins USA",
@@ -18417,13 +18609,19 @@
   },
   "daily|us|v1|286776695552|588809099691": {
     "article_slug": "affordable-homeware-for-students-us",
-    "last_attempt_date": "2026-11-18",
+    "last_attempt_date": "2026-12-07",
     "observations": [
       {
         "currency": "USD",
         "date": "2026-11-18",
         "price": 16.01,
         "ts": "2026-11-18T18:02:11.424370+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-12-07",
+        "price": 16.01,
+        "ts": "2026-12-07T00:37:14.646703+00:00"
       }
     ],
     "title": "Large Capacity Zippered Under Bed Storage Bag Non-woven Underbed Clothes Storage",
@@ -18517,13 +18715,19 @@
   },
   "daily|us|v1|287307047444|0": {
     "article_slug": "best-refurbished-cordless-drills-worth-buying-us",
-    "last_attempt_date": "2026-11-18",
+    "last_attempt_date": "2026-12-07",
     "observations": [
       {
         "currency": "USD",
         "date": "2026-11-18",
         "price": 86.48,
         "ts": "2026-11-18T19:24:52.556786+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-12-07",
+        "price": 86.48,
+        "ts": "2026-12-07T00:37:14.646703+00:00"
       }
     ],
     "title": "Milwaukee M18 Compact 1/2Inch Drill Driver (Bare Tool) Refurbished",
@@ -18669,13 +18873,19 @@
   },
   "daily|us|v1|287700387719|0": {
     "article_slug": "best-refurbished-cordless-drills-worth-buying-us",
-    "last_attempt_date": "2026-11-18",
+    "last_attempt_date": "2026-12-07",
     "observations": [
       {
         "currency": "USD",
         "date": "2026-11-18",
         "price": 179.99,
         "ts": "2026-11-18T19:24:52.556786+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-12-07",
+        "price": 179.99,
+        "ts": "2026-12-07T00:37:14.646703+00:00"
       }
     ],
     "title": "WX945L WORX 20V Drill Driver & 3-3/8\" Worxsaw Combo Kit-CR",
@@ -21539,7 +21749,7 @@
   },
   "daily|us|v1|354165590164|623531138738": {
     "article_slug": "affordable-homeware-for-students-us",
-    "last_attempt_date": "2026-11-17",
+    "last_attempt_date": "2026-12-07",
     "observations": [
       {
         "currency": "USD",
@@ -21558,6 +21768,12 @@
         "date": "2026-11-17",
         "price": 16.73,
         "ts": "2026-11-17T05:02:07.694897+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-12-07",
+        "price": 16.73,
+        "ts": "2026-12-07T00:37:14.646703+00:00"
       }
     ],
     "title": "1-2PCS Under Bed Storage Bag Containers Clothes Box Underbed Organizer Non-Woven",
@@ -21597,7 +21813,7 @@
   },
   "daily|us|v1|356346299715|625309697559": {
     "article_slug": "affordable-homeware-for-students-us",
-    "last_attempt_date": "2026-11-17",
+    "last_attempt_date": "2026-12-07",
     "observations": [
       {
         "currency": "USD",
@@ -21616,6 +21832,12 @@
         "date": "2026-11-17",
         "price": 12.95,
         "ts": "2026-11-17T05:02:07.694897+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-12-07",
+        "price": 12.95,
+        "ts": "2026-12-07T00:37:14.646703+00:00"
       }
     ],
     "title": "90L Large Laundry Basket Laundry Hamper Bag Washing Bin Clothes Bag Collapsible",
@@ -22369,7 +22591,7 @@
   },
   "daily|us|v1|374274658971|0": {
     "article_slug": "best-carpet-cleaners-worth-buying-us",
-    "last_attempt_date": "2026-11-17",
+    "last_attempt_date": "2026-12-07",
     "observations": [
       {
         "currency": "USD",
@@ -22388,6 +22610,12 @@
         "date": "2026-11-17",
         "price": 536.0,
         "ts": "2026-11-17T05:02:07.694897+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-12-07",
+        "price": 503.84,
+        "ts": "2026-12-07T00:37:14.646703+00:00"
       }
     ],
     "title": "Multifuction Hotel Carpet Cleaning Washing Machine Carpet Extractor Cleaners 30L",
@@ -22841,7 +23069,7 @@
   },
   "daily|us|v1|385826161635|0": {
     "article_slug": "best-video-doorbells-worth-buying-us",
-    "last_attempt_date": "2026-11-17",
+    "last_attempt_date": "2026-12-07",
     "observations": [
       {
         "currency": "USD",
@@ -22866,6 +23094,12 @@
         "date": "2026-11-17",
         "price": 39.99,
         "ts": "2026-11-17T05:02:07.694897+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-12-07",
+        "price": 79.99,
+        "ts": "2026-12-07T00:37:14.646703+00:00"
       }
     ],
     "title": "eufy Video Doorbell Camera C31 2K FHD Security Phone Door Ring Intercom |Refurb",
@@ -24575,7 +24809,7 @@
   },
   "daily|us|v1|407300581202|0": {
     "article_slug": "affordable-homeware-for-students-us",
-    "last_attempt_date": "2026-11-17",
+    "last_attempt_date": "2026-12-07",
     "observations": [
       {
         "currency": "USD",
@@ -24594,6 +24828,12 @@
         "date": "2026-11-17",
         "price": 21.02,
         "ts": "2026-11-17T05:02:07.694897+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-12-07",
+        "price": 21.02,
+        "ts": "2026-12-07T00:37:14.646703+00:00"
       }
     ],
     "title": "15in Collapsible Laundry Basket Plastic Hamper Foldable Storage Bin With Handles",
@@ -24612,6 +24852,20 @@
     ],
     "title": "adidas Amplifier Backpack Unisex Size OSFA   SB1158-KL2307",
     "tracking_status": "ended"
+  },
+  "daily|us|v1|407329168658|0": {
+    "article_slug": "best-tablets-worth-buying-us",
+    "last_attempt_date": "2026-12-07",
+    "observations": [
+      {
+        "currency": "USD",
+        "date": "2026-12-07",
+        "price": 65.0,
+        "ts": "2026-12-07T00:37:32.443931+00:00"
+      }
+    ],
+    "title": "TCL Tab 8 LE 8-Inch Android Tablet 32GB Storage Unlocked 4G LTE - Openbox New",
+    "tracking_status": "active"
   },
   "daily|us|v1|407361738179|677547061021": {
     "article_slug": "best-portable-gaming-systems-worth-buying-us",

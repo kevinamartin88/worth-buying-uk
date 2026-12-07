@@ -1,9 +1,9 @@
 {
   "uk": {
-    "authority_cluster": "Cleaning & Home Climate",
+    "authority_cluster": "Kitchen & Small Appliances",
     "content_action": "refreshed",
-    "date": "2026-12-05",
-    "day": "Saturday",
+    "date": "2026-12-07",
+    "day": "Monday",
     "demand_score": null,
     "google_cached": false,
     "google_observed_at": null,
@@ -17,18 +17,18 @@
     "shopping_current": null,
     "shopping_momentum": null,
     "shopping_relative_to_anchor": null,
-    "slug": "best-robot-vacuum-cleaners-worth-buying-uk-2026",
-    "title": "4 Robot Vacuum Cleaners to Compare in the UK (2026): £110–£255",
-    "topic": "robot-vacuums",
+    "slug": "best-coffee-machines-worth-buying-uk-2026",
+    "title": "4 Coffee Machines to Compare in the UK (2026): £100–£375",
+    "topic": "coffee-machines",
     "trend_traffic": null,
-    "weekend_focus": "saturday-home-diy",
-    "weekend_priority": true
+    "weekend_focus": null,
+    "weekend_priority": false
   },
   "us": {
-    "authority_cluster": "Cleaning & Home Climate",
+    "authority_cluster": "Consumer Tech",
     "content_action": "refreshed",
-    "date": "2026-12-05",
-    "day": "Saturday",
+    "date": "2026-12-07",
+    "day": "Monday",
     "demand_score": null,
     "google_cached": false,
     "google_observed_at": null,
@@ -42,11 +42,11 @@
     "shopping_current": null,
     "shopping_momentum": null,
     "shopping_relative_to_anchor": null,
-    "slug": "best-steam-mops-worth-buying-us",
-    "title": "4 Steam Mops to Compare in the USA (2026): $40–$134",
-    "topic": "steam-mops",
+    "slug": "best-tablets-worth-buying-us",
+    "title": "4 Tablets to Compare in the USA (2026): $65–$230",
+    "topic": "tablets",
     "trend_traffic": null,
-    "weekend_focus": "saturday-home-diy",
-    "weekend_priority": true
+    "weekend_focus": null,
+    "weekend_priority": false
   }
 }
