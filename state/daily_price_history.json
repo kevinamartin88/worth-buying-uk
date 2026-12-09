@@ -1205,7 +1205,7 @@
   },
   "daily|uk|v1|128131238944|0": {
     "article_slug": "best-cordless-drills-worth-buying-uk",
-    "last_attempt_date": "2026-11-20",
+    "last_attempt_date": "2026-12-09",
     "observations": [
       {
         "currency": "GBP",
@@ -1236,6 +1236,12 @@
         "date": "2026-11-20",
         "price": 83.89,
         "ts": "2026-11-20T03:56:43.457620+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-12-09",
+        "price": 83.89,
+        "ts": "2026-12-09T00:35:03.088939+00:00"
       }
     ],
     "title": "BLACK+DECKER 18V Li-Ion Hammer Drill BDCHD18KB 2.0Ah, Case & Charger",
@@ -1513,7 +1519,7 @@
   },
   "daily|uk|v1|136880714511|0": {
     "article_slug": "air-fryers-for-students-uk",
-    "last_attempt_date": "2026-11-20",
+    "last_attempt_date": "2026-12-09",
     "observations": [
       {
         "currency": "GBP",
@@ -1541,11 +1547,11 @@
       }
     ],
     "title": "George Home GHAFN011B4B 9L Multi-Basket Air Fryer Touch Screen Stainless Steel",
-    "tracking_status": "active"
+    "tracking_status": "unavailable"
   },
   "daily|uk|v1|136880735758|0": {
     "article_slug": "air-fryers-for-students-uk",
-    "last_attempt_date": "2026-11-20",
+    "last_attempt_date": "2026-12-09",
     "observations": [
       {
         "currency": "GBP",
@@ -1673,7 +1679,7 @@
   },
   "daily|uk|v1|137190219990|0": {
     "article_slug": "air-fryers-for-students-uk",
-    "last_attempt_date": "2026-11-20",
+    "last_attempt_date": "2026-12-09",
     "observations": [
       {
         "currency": "GBP",
@@ -1719,11 +1725,11 @@
       }
     ],
     "title": "George Home SAFN121BL4Q 9.5L Digital Air Fryer Dual Drawer 2400w Black and Wood",
-    "tracking_status": "active"
+    "tracking_status": "unavailable"
   },
   "daily|uk|v1|137268972796|0": {
     "article_slug": "air-fryers-for-students-uk",
-    "last_attempt_date": "2026-11-20",
+    "last_attempt_date": "2026-12-09",
     "observations": [
       {
         "currency": "GBP",
@@ -1781,7 +1787,7 @@
       }
     ],
     "title": "George Home GHAFN121B5M 8L Dual Drawer Digital Air Fryer 2400w Non-stick Black",
-    "tracking_status": "active"
+    "tracking_status": "unavailable"
   },
   "daily|uk|v1|137309522378|0": {
     "article_slug": "air-fryers-for-students-uk",
@@ -8339,7 +8345,7 @@
   },
   "daily|uk|v1|326111928728|0": {
     "article_slug": "best-soundbars-worth-buying-uk-2026",
-    "last_attempt_date": "2026-11-19",
+    "last_attempt_date": "2026-12-09",
     "observations": [
       {
         "currency": "GBP",
@@ -8376,6 +8382,12 @@
         "date": "2026-11-19",
         "price": 109.0,
         "ts": "2026-11-19T04:05:04.261429+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-12-09",
+        "price": 109.0,
+        "ts": "2026-12-09T00:35:03.088939+00:00"
       }
     ],
     "title": "Bose SOLO 5 Soundbar Sound Bar with Remote PSU  Optical Audio Cable 971",
@@ -8679,7 +8691,7 @@
   },
   "daily|uk|v1|336669548601|0": {
     "article_slug": "easy-grip-cutlery-uk",
-    "last_attempt_date": "2026-11-19",
+    "last_attempt_date": "2026-12-09",
     "observations": [
       {
         "currency": "GBP",
@@ -8689,7 +8701,7 @@
       }
     ],
     "title": "3 Pieces Adaptive Cutlery Set Ergonomic Utensils with Twistable Shaft Easy Grip",
-    "tracking_status": "active"
+    "tracking_status": "ended"
   },
   "daily|uk|v1|336750481720|0": {
     "article_slug": "best-gaming-headsets-worth-buying-uk",
@@ -8783,7 +8795,7 @@
   },
   "daily|uk|v1|336807661334|546136837588": {
     "article_slug": "best-tablets-worth-buying-uk",
-    "last_attempt_date": "2026-11-19",
+    "last_attempt_date": "2026-12-09",
     "observations": [
       {
         "currency": "GBP",
@@ -8820,6 +8832,12 @@
         "date": "2026-11-19",
         "price": 77.65,
         "ts": "2026-11-19T04:05:04.261429+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-12-09",
+        "price": 85.76,
+        "ts": "2026-12-09T00:35:03.088939+00:00"
       }
     ],
     "title": "2026 NEW 16GB+1TB  Wifi 5G Android Tablet 15 Dual Sim GPS 10.36in  20000mAh UK",
@@ -8853,7 +8871,7 @@
   },
   "daily|uk|v1|336833649963|0": {
     "article_slug": "best-soundbars-worth-buying-uk-2026",
-    "last_attempt_date": "2026-11-19",
+    "last_attempt_date": "2026-12-09",
     "observations": [
       {
         "currency": "GBP",
@@ -8890,6 +8908,12 @@
         "date": "2026-11-19",
         "price": 147.0,
         "ts": "2026-11-19T04:05:04.261429+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-12-09",
+        "price": 147.0,
+        "ts": "2026-12-09T00:35:03.088939+00:00"
       }
     ],
     "title": "TCL Q65H 580W HOME CINEMA SOUNDBAR SUBWOOFER DOLBY ATMOS Q65HK RRP£299 No Remote",
@@ -8897,7 +8921,7 @@
   },
   "daily|uk|v1|336900182433|0": {
     "article_slug": "best-portable-gaming-systems-worth-buying-uk",
-    "last_attempt_date": "2026-11-19",
+    "last_attempt_date": "2026-12-09",
     "observations": [
       {
         "currency": "GBP",
@@ -8907,7 +8931,7 @@
       }
     ],
     "title": "ASUS ROG Xbox Ally 2025 Handheld Games Console 512GB SSD 16GB RAM 7 Inch Screen",
-    "tracking_status": "active"
+    "tracking_status": "unavailable"
   },
   "daily|uk|v1|352494270376|0": {
     "article_slug": "best-car-jump-starters-before-winter-uk-2026",
@@ -9003,7 +9027,7 @@
   },
   "daily|uk|v1|358479024834|0": {
     "article_slug": "best-soundbars-worth-buying-uk-2026",
-    "last_attempt_date": "2026-11-19",
+    "last_attempt_date": "2026-12-09",
     "observations": [
       {
         "currency": "GBP",
@@ -9031,7 +9055,7 @@
       }
     ],
     "title": "Majority Bowfell Halo 5.1 DOLBY ATMOS SOUNDBAR Subwoofer",
-    "tracking_status": "active"
+    "tracking_status": "unavailable"
   },
   "daily|uk|v1|358658580846|0": {
     "article_slug": "best-robot-vacuum-cleaners-worth-buying-uk-2026",
@@ -9131,13 +9155,19 @@
   },
   "daily|uk|v1|358892661457|0": {
     "article_slug": "best-portable-gaming-systems-worth-buying-uk",
-    "last_attempt_date": "2026-11-19",
+    "last_attempt_date": "2026-12-09",
     "observations": [
       {
         "currency": "GBP",
         "date": "2026-11-19",
         "price": 49.99,
         "ts": "2026-11-19T04:05:16.890551+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-12-09",
+        "price": 49.99,
+        "ts": "2026-12-09T00:35:03.088939+00:00"
       }
     ],
     "title": "Retro X9 Handheld Game Console - 5.5\" HD Screen, 3000 Games & 9 Emulators",
@@ -9223,7 +9253,7 @@
   },
   "daily|uk|v1|364245399320|635990528642": {
     "article_slug": "best-ssds-worth-buying-uk",
-    "last_attempt_date": "2026-11-19",
+    "last_attempt_date": "2026-12-09",
     "observations": [
       {
         "currency": "GBP",
@@ -9260,6 +9290,12 @@
         "date": "2026-11-19",
         "price": 69.99,
         "ts": "2026-11-19T04:05:04.261429+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-12-09",
+        "price": 59.99,
+        "ts": "2026-12-09T00:35:03.088939+00:00"
       }
     ],
     "title": "Fanxiang 2.5\" SATA SSD 256GB 512GB 1TB 2TB 4TB SSD Solid State Hard Drive Lot",
@@ -9267,7 +9303,7 @@
   },
   "daily|uk|v1|364245951633|0": {
     "article_slug": "prime-big-deal-days-ssds-uk-2026",
-    "last_attempt_date": "2026-11-19",
+    "last_attempt_date": "2026-12-09",
     "observations": [
       {
         "currency": "GBP",
@@ -9304,6 +9340,12 @@
         "date": "2026-11-19",
         "price": 105.99,
         "ts": "2026-11-19T04:05:04.261429+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-12-09",
+        "price": 99.99,
+        "ts": "2026-12-09T00:35:03.088939+00:00"
       }
     ],
     "title": "Fanxiang SSD 1TB 2.5\" SATA SSD 6Gb/s 550MB/S Internal Solid State Hard Drive PC",
@@ -9311,7 +9353,7 @@
   },
   "daily|uk|v1|364521418915|0": {
     "article_slug": "best-car-vacuums-worth-buying-uk",
-    "last_attempt_date": "2026-11-19",
+    "last_attempt_date": "2026-12-09",
     "observations": [
       {
         "currency": "GBP",
@@ -9330,6 +9372,12 @@
         "date": "2026-11-19",
         "price": 19.99,
         "ts": "2026-11-19T04:05:04.261429+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-12-09",
+        "price": 19.99,
+        "ts": "2026-12-09T00:35:03.088939+00:00"
       }
     ],
     "title": "Goodyear Cordless Car Vacuum Cleaner with Hepa Filter | Wet | Dry |USB |Wireless",
@@ -9393,7 +9441,7 @@
   },
   "daily|uk|v1|364624357297|0": {
     "article_slug": "best-tyre-inflators-worth-buying-uk",
-    "last_attempt_date": "2026-11-19",
+    "last_attempt_date": "2026-12-09",
     "observations": [
       {
         "currency": "GBP",
@@ -9418,6 +9466,12 @@
         "date": "2026-11-19",
         "price": 32.99,
         "ts": "2026-11-19T04:05:04.261429+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-12-09",
+        "price": 32.99,
+        "ts": "2026-12-09T00:35:03.088939+00:00"
       }
     ],
     "title": "Goodyear Cordless Car Tyre Inflator Pump LED Portable Air Compressor Digital",
@@ -9439,7 +9493,7 @@
   },
   "daily|uk|v1|365361460352|0": {
     "article_slug": "best-coffee-machines-worth-buying-uk-2026",
-    "last_attempt_date": "2026-11-19",
+    "last_attempt_date": "2026-12-09",
     "observations": [
       {
         "currency": "GBP",
@@ -9476,6 +9530,12 @@
         "date": "2026-11-19",
         "price": 469.99,
         "ts": "2026-11-19T04:05:04.261429+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-12-09",
+        "price": 469.99,
+        "ts": "2026-12-09T00:35:03.088939+00:00"
       }
     ],
     "title": "Sage The Barista Pro SES878BSS Coffee Espresso Machine Brushed Stainless Steel*",
@@ -9913,7 +9973,7 @@
   },
   "daily|uk|v1|377474533503|0": {
     "article_slug": "easy-grip-cutlery-uk",
-    "last_attempt_date": "2026-11-19",
+    "last_attempt_date": "2026-12-09",
     "observations": [
       {
         "currency": "GBP",
@@ -9941,7 +10001,7 @@
       }
     ],
     "title": "3 Pieces Adaptive Cutlery Set Easy Grip Cutlery with Rubberized Handles Flexible",
-    "tracking_status": "active"
+    "tracking_status": "ended"
   },
   "daily|uk|v1|384169464922|0": {
     "article_slug": "best-bluetooth-speakers-worth-buying-uk",
@@ -10097,6 +10157,20 @@
       }
     ],
     "title": "HOMCOM Fabric Office Chair, Computer Desk Chair for Home, Light Grey",
+    "tracking_status": "active"
+  },
+  "daily|uk|v1|388810294759|0": {
+    "article_slug": "best-cordless-vacuums-worth-buying-uk-2026",
+    "last_attempt_date": "2026-12-09",
+    "observations": [
+      {
+        "currency": "GBP",
+        "date": "2026-12-09",
+        "price": 149.99,
+        "ts": "2026-12-09T00:35:15.747760+00:00"
+      }
+    ],
+    "title": "Hoover Turbo Sense Cordless Vacuum Cleaner with Anti Hair Wrap - HF610H",
     "tracking_status": "active"
   },
   "daily|uk|v1|389165812269|656471342292": {
@@ -11151,6 +11225,20 @@
     "title": "Hoover Cordless Vacuum Cleaner Stick HF1 Max Pet EasyClean HF1M10P - BOX DAMAGED",
     "tracking_status": "unavailable"
   },
+  "daily|uk|v1|800571421807|0": {
+    "article_slug": "best-cordless-vacuums-worth-buying-uk-2026",
+    "last_attempt_date": "2026-12-09",
+    "observations": [
+      {
+        "currency": "GBP",
+        "date": "2026-12-09",
+        "price": 99.0,
+        "ts": "2026-12-09T00:35:15.747760+00:00"
+      }
+    ],
+    "title": "Hoover Cordless Vacuum Cleaner Stick MAX Flexi EasyClean HF1M10HX - BOX DAMAGED",
+    "tracking_status": "active"
+  },
   "daily|uk|v1|800630472915|0": {
     "article_slug": "best-robot-vacuum-cleaners-worth-buying-uk-2026",
     "last_attempt_date": "2026-12-05",
@@ -11163,6 +11251,20 @@
       }
     ],
     "title": "HOOVER HG250HP HG2 Hydro Pro Robot Vacuum Cleaner and Mop Turbo Ultra-Slim Black",
+    "tracking_status": "active"
+  },
+  "daily|uk|v1|800669389095|0": {
+    "article_slug": "best-cordless-vacuums-worth-buying-uk-2026",
+    "last_attempt_date": "2026-12-09",
+    "observations": [
+      {
+        "currency": "GBP",
+        "date": "2026-12-09",
+        "price": 99.0,
+        "ts": "2026-12-09T00:35:15.747760+00:00"
+      }
+    ],
+    "title": "Hoover Cordless Vacuum Cleaner HF3 DynamicClean HF310H BOX DAMAGED",
     "tracking_status": "active"
   },
   "daily|uk|v1|800690387253|0": {
@@ -11231,13 +11333,19 @@
   },
   "daily|uk|v1|820053076703|0": {
     "article_slug": "best-portable-gaming-systems-worth-buying-uk",
-    "last_attempt_date": "2026-11-19",
+    "last_attempt_date": "2026-12-09",
     "observations": [
       {
         "currency": "GBP",
         "date": "2026-11-19",
         "price": 50.99,
         "ts": "2026-11-19T04:05:16.890551+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-12-09",
+        "price": 50.99,
+        "ts": "2026-12-09T00:35:03.088939+00:00"
       }
     ],
     "title": "SF3500 Handheld Retro Game Console 20000+ Games 5\" IPS Screen Portable Gaming",
@@ -11271,7 +11379,7 @@
   },
   "daily|uk|v1|820349939804|0": {
     "article_slug": "best-portable-gaming-systems-worth-buying-uk",
-    "last_attempt_date": "2026-11-19",
+    "last_attempt_date": "2026-12-09",
     "observations": [
       {
         "currency": "GBP",
@@ -11281,7 +11389,7 @@
       }
     ],
     "title": "ASUS ROG Ally Handheld Video Gaming Console 512GB 7-inch White (RC71L-NH001W)",
-    "tracking_status": "active"
+    "tracking_status": "ended"
   },
   "daily|uk|v1|840014461665|0": {
     "article_slug": "best-dash-cams-worth-buying-uk-2026-daily-2026-11-30",
@@ -11295,6 +11403,20 @@
       }
     ],
     "title": "LAMTTO 4K WiFi Dash Cam UHD 2160P+1080P Front and Rear Dual Lens Car DVR Camera",
+    "tracking_status": "active"
+  },
+  "daily|uk|v1|840068749090|0": {
+    "article_slug": "best-cordless-vacuums-worth-buying-uk-2026",
+    "last_attempt_date": "2026-12-09",
+    "observations": [
+      {
+        "currency": "GBP",
+        "date": "2026-12-09",
+        "price": 99.99,
+        "ts": "2026-12-09T00:35:15.747760+00:00"
+      }
+    ],
+    "title": "Shark WandVac Deluxe Pet Pro Cordless Handheld Vacuum | OPEN BOX | WV501UKOR",
     "tracking_status": "active"
   },
   "daily|uk|v1|840085699823|0": {
@@ -12831,7 +12953,7 @@
   },
   "daily|us|v1|146502308083|0": {
     "article_slug": "best-value-cordless-drills-worth-buying-us",
-    "last_attempt_date": "2026-11-19",
+    "last_attempt_date": "2026-12-09",
     "observations": [
       {
         "currency": "USD",
@@ -12844,6 +12966,12 @@
         "date": "2026-11-19",
         "price": 36.89,
         "ts": "2026-11-19T04:05:16.922730+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-12-09",
+        "price": 39.45,
+        "ts": "2026-12-09T00:35:15.798467+00:00"
       }
     ],
     "title": "Hammer Drill Cordless Brushless Impact Driver Combo Kit With 2 Battery & Charger",
@@ -12851,7 +12979,7 @@
   },
   "daily|us|v1|146599201986|0": {
     "article_slug": "small-bedroom-air-purifiers-us",
-    "last_attempt_date": "2026-11-19",
+    "last_attempt_date": "2026-12-09",
     "observations": [
       {
         "currency": "USD",
@@ -12864,6 +12992,12 @@
         "date": "2026-11-19",
         "price": 27.13,
         "ts": "2026-11-19T04:05:16.922730+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-12-09",
+        "price": 29.01,
+        "ts": "2026-12-09T00:35:15.798467+00:00"
       }
     ],
     "title": "Home HEPA Air Purifier Large Room Air Cleaner for Allergies Smoke Mold Odor Dust",
@@ -13591,7 +13725,7 @@
   },
   "daily|us|v1|158335476822|0": {
     "article_slug": "small-bedroom-air-purifiers-us",
-    "last_attempt_date": "2026-11-19",
+    "last_attempt_date": "2026-12-09",
     "observations": [
       {
         "currency": "USD",
@@ -13607,7 +13741,7 @@
       }
     ],
     "title": "Levoit Core Mini-P Air Purifier LAP-C161-WUS Personal Desktop NIB BRAND NEW",
-    "tracking_status": "active"
+    "tracking_status": "ended"
   },
   "daily|us|v1|164808049794|464290224764": {
     "article_slug": "best-security-cameras-worth-buying-us",
@@ -13777,13 +13911,19 @@
   },
   "daily|us|v1|166825108371|0": {
     "article_slug": "best-portable-heaters-worth-buying-us-2026",
-    "last_attempt_date": "2026-11-19",
+    "last_attempt_date": "2026-12-09",
     "observations": [
       {
         "currency": "USD",
         "date": "2026-11-19",
         "price": 33.99,
         "ts": "2026-11-19T04:05:30.483064+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-12-09",
+        "price": 33.99,
+        "ts": "2026-12-09T00:35:15.798467+00:00"
       }
     ],
     "title": "H-Q600BK 600W Portable Quartz Space Heater",
@@ -14140,6 +14280,20 @@
     ],
     "title": "Akro-Mills Metal 24-Drawer Storage Organizer Cabinet Bin With 1,2,3 Compartments",
     "tracking_status": "ended"
+  },
+  "daily|us|v1|168296970134|0": {
+    "article_slug": "best-power-banks-worth-buying-us",
+    "last_attempt_date": "2026-12-09",
+    "observations": [
+      {
+        "currency": "USD",
+        "date": "2026-12-09",
+        "price": 26.99,
+        "ts": "2026-12-09T00:35:28.516065+00:00"
+      }
+    ],
+    "title": "JUOVI Black Power Bank 20000mAh 45W Charging Portable External Battery Backup US",
+    "tracking_status": "active"
   },
   "daily|us|v1|168310739877|467834930780": {
     "article_slug": "best-smartwatches-worth-buying-us",
@@ -18893,13 +19047,19 @@
   },
   "daily|us|v1|294169926707|0": {
     "article_slug": "best-refurbished-cordless-drills-worth-buying-us",
-    "last_attempt_date": "2026-11-18",
+    "last_attempt_date": "2026-12-09",
     "observations": [
       {
         "currency": "USD",
         "date": "2026-11-18",
         "price": 340.44,
         "ts": "2026-11-18T19:24:52.556786+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-12-09",
+        "price": 340.44,
+        "ts": "2026-12-09T00:35:15.798467+00:00"
       }
     ],
     "title": "Makita XT268T 18V LXT Li-Ion Brushless 2-Piece Combo Kit (Certified Refurbished)",
@@ -19193,6 +19353,34 @@
     "title": "20-Amp Smart Car Battery Charger, 12V/20A 24V/10A.Lithium,Lifepo4, Lead-Acid AGM",
     "tracking_status": "active"
   },
+  "daily|us|v1|305619602482|0": {
+    "article_slug": "best-power-banks-worth-buying-us",
+    "last_attempt_date": "2026-12-09",
+    "observations": [
+      {
+        "currency": "USD",
+        "date": "2026-12-09",
+        "price": 32.39,
+        "ts": "2026-12-09T00:35:28.516065+00:00"
+      }
+    ],
+    "title": "Power Bank 20000mAh 45W Charging Portable External Battery Backup For Cell Phone",
+    "tracking_status": "active"
+  },
+  "daily|us|v1|305665438872|0": {
+    "article_slug": "best-power-banks-worth-buying-us",
+    "last_attempt_date": "2026-12-09",
+    "observations": [
+      {
+        "currency": "USD",
+        "date": "2026-12-09",
+        "price": 32.39,
+        "ts": "2026-12-09T00:35:28.516065+00:00"
+      }
+    ],
+    "title": "20000mAh Portable Power Bank 45W PD Charging External Battery Charger For Phone",
+    "tracking_status": "active"
+  },
   "daily|us|v1|305941684227|0": {
     "article_slug": "best-food-processors-worth-buying-us",
     "last_attempt_date": "2026-11-23",
@@ -19219,15 +19407,35 @@
     "title": "Hamilton Beach 70450 White 8 Cup Bowl Food Processor",
     "tracking_status": "active"
   },
+  "daily|us|v1|306293892491|0": {
+    "article_slug": "best-power-banks-worth-buying-us",
+    "last_attempt_date": "2026-12-09",
+    "observations": [
+      {
+        "currency": "USD",
+        "date": "2026-12-09",
+        "price": 26.13,
+        "ts": "2026-12-09T00:35:28.516065+00:00"
+      }
+    ],
+    "title": "Power Bank 20000mAh Charging Portable External External Battery For Cell Phone",
+    "tracking_status": "active"
+  },
   "daily|us|v1|306610608346|0": {
     "article_slug": "affordable-homeware-for-students-us",
-    "last_attempt_date": "2026-11-18",
+    "last_attempt_date": "2026-12-09",
     "observations": [
       {
         "currency": "USD",
         "date": "2026-11-18",
         "price": 21.52,
         "ts": "2026-11-18T18:02:07.734994+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-12-09",
+        "price": 22.63,
+        "ts": "2026-12-09T00:35:15.798467+00:00"
       }
     ],
     "title": "Large Capacity 100L Laundry Hamper with Wheels Foldable Cart, Bamboo Handles Lid",
@@ -20699,7 +20907,7 @@
   },
   "daily|us|v1|325373028338|0": {
     "article_slug": "best-webcams-worth-buying-us",
-    "last_attempt_date": "2026-11-18",
+    "last_attempt_date": "2026-12-09",
     "observations": [
       {
         "currency": "USD",
@@ -20718,6 +20926,12 @@
         "date": "2026-11-18",
         "price": 69.99,
         "ts": "2026-11-18T04:08:56.237857+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-12-09",
+        "price": 79.99,
+        "ts": "2026-12-09T00:35:15.798467+00:00"
       }
     ],
     "title": "Anker 2K USB Webcam PowerConf C200 AI-Noise Canceling Stereo Mic Privacy Cover",
@@ -20759,13 +20973,19 @@
   },
   "daily|us|v1|326407540837|515524505513": {
     "article_slug": "affordable-homeware-for-students-us",
-    "last_attempt_date": "2026-11-18",
+    "last_attempt_date": "2026-12-09",
     "observations": [
       {
         "currency": "USD",
         "date": "2026-11-18",
         "price": 10.25,
         "ts": "2026-11-18T18:02:11.424370+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-12-09",
+        "price": 10.25,
+        "ts": "2026-12-09T00:35:15.798467+00:00"
       }
     ],
     "title": "2 pack Flexible Zippered Under Bed Storage Bag Fabric Underbed Clothes Storage",
@@ -20937,7 +21157,7 @@
   },
   "daily|us|v1|327221886817|0": {
     "article_slug": "best-webcams-worth-buying-us",
-    "last_attempt_date": "2026-11-18",
+    "last_attempt_date": "2026-12-09",
     "observations": [
       {
         "currency": "USD",
@@ -21015,13 +21235,19 @@
   },
   "daily|us|v1|327284424055|516059795042": {
     "article_slug": "affordable-homeware-for-students-us",
-    "last_attempt_date": "2026-11-18",
+    "last_attempt_date": "2026-12-09",
     "observations": [
       {
         "currency": "USD",
         "date": "2026-11-18",
         "price": 14.03,
         "ts": "2026-11-18T18:02:11.424370+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-12-09",
+        "price": 14.03,
+        "ts": "2026-12-09T00:35:15.798467+00:00"
       }
     ],
     "title": "Under Bed Storage Bags Foldable Organizer with Clear Window for Clothes",
@@ -21883,13 +22109,19 @@
   },
   "daily|us|v1|357888273105|626328582542": {
     "article_slug": "best-portable-gaming-systems-worth-buying-us",
-    "last_attempt_date": "2026-11-18",
+    "last_attempt_date": "2026-12-09",
     "observations": [
       {
         "currency": "USD",
         "date": "2026-11-18",
         "price": 199.99,
         "ts": "2026-11-18T04:09:05.958523+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-12-09",
+        "price": 219.99,
+        "ts": "2026-12-09T00:35:15.798467+00:00"
       }
     ],
     "title": "Nintendo Switch Gaming Console 32GB + 1 Year Warranty 🛡️ | 2-Day Shipping! 📦✈️",
@@ -21897,7 +22129,7 @@
   },
   "daily|us|v1|358119439057|0": {
     "article_slug": "best-security-cameras-worth-buying-us",
-    "last_attempt_date": "2026-11-18",
+    "last_attempt_date": "2026-12-09",
     "observations": [
       {
         "currency": "USD",
@@ -22077,7 +22309,7 @@
   },
   "daily|us|v1|364117692196|0": {
     "article_slug": "best-soundbars-worth-buying-us-2026",
-    "last_attempt_date": "2026-11-18",
+    "last_attempt_date": "2026-12-09",
     "observations": [
       {
         "currency": "USD",
@@ -22108,6 +22340,12 @@
         "date": "2026-11-18",
         "price": 124.98,
         "ts": "2026-11-18T04:08:56.237857+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-12-09",
+        "price": 124.98,
+        "ts": "2026-12-09T00:35:15.798467+00:00"
       }
     ],
     "title": "Samsung HW-S50B 3.0ch All in One Soundbar with Dolby 5.1 / DTS Virutal:X - Black",
@@ -22309,13 +22547,19 @@
   },
   "daily|us|v1|366557854070|636255893852": {
     "article_slug": "affordable-homeware-for-students-us",
-    "last_attempt_date": "2026-11-18",
+    "last_attempt_date": "2026-12-09",
     "observations": [
       {
         "currency": "USD",
         "date": "2026-11-18",
         "price": 9.44,
         "ts": "2026-11-18T18:02:07.734994+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-12-09",
+        "price": 9.44,
+        "ts": "2026-12-09T00:35:15.798467+00:00"
       }
     ],
     "title": "Mesh Laundry Hamper Large Foldable Dirty Clothes Basket Storage Bin With Handles",
@@ -24237,7 +24481,7 @@
   },
   "daily|us|v1|398383617779|0": {
     "article_slug": "affordable-homeware-for-students-us",
-    "last_attempt_date": "2026-11-18",
+    "last_attempt_date": "2026-12-09",
     "observations": [
       {
         "currency": "USD",
@@ -24265,7 +24509,7 @@
       }
     ],
     "title": "Two-Tone 90L Collapsible Laundry Basket Freestanding Foldable Hamper Soft Handle",
-    "tracking_status": "active"
+    "tracking_status": "ended"
   },
   "daily|us|v1|398397137681|0": {
     "article_slug": "best-slow-cookers-worth-buying-us",
@@ -24369,7 +24613,7 @@
   },
   "daily|us|v1|405860951341|676163171763": {
     "article_slug": "best-portable-gaming-systems-worth-buying-us",
-    "last_attempt_date": "2026-11-18",
+    "last_attempt_date": "2026-12-09",
     "observations": [
       {
         "currency": "USD",
@@ -24379,7 +24623,7 @@
       }
     ],
     "title": "GKD Pixel 2 II Portable Handheld Retro Game Console - US Seller",
-    "tracking_status": "active"
+    "tracking_status": "unavailable"
   },
   "daily|us|v1|406126085372|676454126227": {
     "article_slug": "best-smart-light-switches-worth-buying-us",
@@ -24869,13 +25113,19 @@
   },
   "daily|us|v1|407361738179|677547061021": {
     "article_slug": "best-portable-gaming-systems-worth-buying-us",
-    "last_attempt_date": "2026-11-18",
+    "last_attempt_date": "2026-12-09",
     "observations": [
       {
         "currency": "USD",
         "date": "2026-11-18",
         "price": 59.0,
         "ts": "2026-11-18T04:09:05.958523+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-12-09",
+        "price": 69.0,
+        "ts": "2026-12-09T00:35:15.798467+00:00"
       }
     ],
     "title": "Miyoo Mini Plus + Portable Handheld Retro Game Console - US Seller",
@@ -25149,7 +25399,7 @@
   },
   "daily|us|v1|860039888097|0": {
     "article_slug": "best-coffee-machines-worth-buying-us-2026",
-    "last_attempt_date": "2026-11-18",
+    "last_attempt_date": "2026-12-09",
     "observations": [
       {
         "currency": "USD",
@@ -25174,6 +25424,12 @@
         "date": "2026-11-18",
         "price": 57.04,
         "ts": "2026-11-18T04:08:56.237857+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-12-09",
+        "price": 49.23,
+        "ts": "2026-12-09T00:35:15.798467+00:00"
       }
     ],
     "title": "Drip Coffee Maker - 12-Cup Capacity, Glass Carafe, Black",
@@ -25499,7 +25755,7 @@
   },
   "daily|us|v1|960019391441|0": {
     "article_slug": "best-backpacks-worth-buying-us",
-    "last_attempt_date": "2026-11-18",
+    "last_attempt_date": "2026-12-09",
     "observations": [
       {
         "currency": "USD",
@@ -25515,7 +25771,7 @@
       }
     ],
     "title": "adidas men Defender Backpack",
-    "tracking_status": "active"
+    "tracking_status": "ended"
   },
   "daily|us|v1|960021373865|0": {
     "article_slug": "best-ssds-worth-buying-us-2026",
@@ -25533,13 +25789,19 @@
   },
   "daily|us|v1|960189224937|0": {
     "article_slug": "affordable-homeware-for-students-us",
-    "last_attempt_date": "2026-11-18",
+    "last_attempt_date": "2026-12-09",
     "observations": [
       {
         "currency": "USD",
         "date": "2026-11-18",
         "price": 27.99,
         "ts": "2026-11-18T18:02:07.734994+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-12-09",
+        "price": 34.99,
+        "ts": "2026-12-09T00:35:15.798467+00:00"
       }
     ],
     "title": "Space Saving Collapsible Laundry Basket Foldable White Black Storage Hamper",
