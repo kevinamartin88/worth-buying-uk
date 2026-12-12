@@ -1,9 +1,9 @@
 {
   "uk": {
-    "authority_cluster": "Cleaning & Home Climate",
+    "authority_cluster": "DIY & Garden",
     "content_action": "refreshed",
-    "date": "2026-12-09",
-    "day": "Wednesday",
+    "date": "2026-12-12",
+    "day": "Saturday",
     "demand_score": null,
     "google_cached": false,
     "google_observed_at": null,
@@ -17,18 +17,18 @@
     "shopping_current": null,
     "shopping_momentum": null,
     "shopping_relative_to_anchor": null,
-    "slug": "best-cordless-vacuums-worth-buying-uk-2026",
-    "title": "4 Cordless Vacuum Cleaners to Compare in the UK (2026): £99–£150",
-    "topic": "cordless-vacuums",
+    "slug": "best-pressure-washers-worth-buying-uk",
+    "title": "4 Pressure Washers to Compare in the UK (2026): £101–£150",
+    "topic": "pressure-washers",
     "trend_traffic": null,
-    "weekend_focus": null,
-    "weekend_priority": false
+    "weekend_focus": "saturday-home-diy",
+    "weekend_priority": true
   },
   "us": {
-    "authority_cluster": "Consumer Tech",
-    "content_action": "created",
-    "date": "2026-12-09",
-    "day": "Wednesday",
+    "authority_cluster": "Cleaning & Home Climate",
+    "content_action": "refreshed",
+    "date": "2026-12-12",
+    "day": "Saturday",
     "demand_score": null,
     "google_cached": false,
     "google_observed_at": null,
@@ -42,11 +42,11 @@
     "shopping_current": null,
     "shopping_momentum": null,
     "shopping_relative_to_anchor": null,
-    "slug": "best-power-banks-worth-buying-us",
-    "title": "4 Power Banks to Compare in the USA (2026): $26–$32",
-    "topic": "power-banks",
+    "slug": "best-storage-bins-worth-buying-us-2026",
+    "title": "4 Storage Bins & Organizers to Compare in the USA (2026): $34–$88",
+    "topic": "storage-bins",
     "trend_traffic": null,
-    "weekend_focus": null,
-    "weekend_priority": false
+    "weekend_focus": "saturday-home-diy",
+    "weekend_priority": true
   }
 }

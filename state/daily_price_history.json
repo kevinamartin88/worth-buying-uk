@@ -925,6 +925,20 @@
     "title": "Heavy Duty 2200PSI Petrol Pressure Washer 7HP 5 Nozzles 10M Hose Jet Wash PPW01",
     "tracking_status": "active"
   },
+  "daily|uk|v1|127872614469|0": {
+    "article_slug": "best-pressure-washers-worth-buying-uk",
+    "last_attempt_date": "2026-12-12",
+    "observations": [
+      {
+        "currency": "GBP",
+        "date": "2026-12-12",
+        "price": 149.99,
+        "ts": "2026-12-12T00:40:22.574579+00:00"
+      }
+    ],
+    "title": "Heavy Duty 2200PSI Petrol Pressure Washer 7HP 5 Nozzles 10M Hose Jet Wash PPW04",
+    "tracking_status": "active"
+  },
   "daily|uk|v1|127878891919|0": {
     "article_slug": "best-leaf-blowers-worth-buying-uk",
     "last_attempt_date": "2026-11-26",
@@ -1249,7 +1263,7 @@
   },
   "daily|uk|v1|128178601135|0": {
     "article_slug": "best-loungewear-worth-buying-uk",
-    "last_attempt_date": "2026-11-21",
+    "last_attempt_date": "2026-12-12",
     "observations": [
       {
         "currency": "GBP",
@@ -1262,6 +1276,12 @@
         "date": "2026-11-21",
         "price": 21.0,
         "ts": "2026-11-21T03:53:43.950398+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-12-12",
+        "price": 21.0,
+        "ts": "2026-12-12T00:40:11.364195+00:00"
       }
     ],
     "title": "Pretty You London Luxuriously Soft Loungewear Jogger Set Black Size 8-10",
@@ -1817,7 +1837,7 @@
   },
   "daily|uk|v1|137320777589|0": {
     "article_slug": "air-fryers-for-students-uk",
-    "last_attempt_date": "2026-11-20",
+    "last_attempt_date": "2026-12-12",
     "observations": [
       {
         "currency": "GBP",
@@ -2161,7 +2181,7 @@
   },
   "daily|uk|v1|146567146148|0": {
     "article_slug": "air-fryers-for-students-uk",
-    "last_attempt_date": "2026-11-20",
+    "last_attempt_date": "2026-12-12",
     "observations": [
       {
         "currency": "GBP",
@@ -2180,6 +2200,12 @@
         "date": "2026-11-20",
         "price": 31.99,
         "ts": "2026-11-20T03:56:43.457620+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-12-12",
+        "price": 31.99,
+        "ts": "2026-12-12T00:40:11.364195+00:00"
       }
     ],
     "title": "EMtronics EMDAF45L Digital Large 4.5L Air Fryer with 60 Minute Timer - Black",
@@ -2515,7 +2541,7 @@
   },
   "daily|uk|v1|147514969154|0": {
     "article_slug": "air-fryers-for-students-uk",
-    "last_attempt_date": "2026-11-20",
+    "last_attempt_date": "2026-12-12",
     "observations": [
       {
         "currency": "GBP",
@@ -2534,6 +2560,12 @@
         "date": "2026-11-20",
         "price": 39.99,
         "ts": "2026-11-20T03:56:43.457620+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-12-12",
+        "price": 39.99,
+        "ts": "2026-12-12T00:40:11.364195+00:00"
       }
     ],
     "title": "EMtronics EMDAF45LWH Digital Large 4.5L Air Fryer with 60 Minute Timer - White",
@@ -2671,7 +2703,7 @@
   },
   "daily|uk|v1|153016383996|0": {
     "article_slug": "best-cordless-drills-worth-buying-uk",
-    "last_attempt_date": "2026-11-20",
+    "last_attempt_date": "2026-12-12",
     "observations": [
       {
         "currency": "GBP",
@@ -2702,6 +2734,12 @@
         "date": "2026-11-20",
         "price": 22.99,
         "ts": "2026-11-20T03:56:43.457620+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-12-12",
+        "price": 22.99,
+        "ts": "2026-12-12T00:40:11.364195+00:00"
       }
     ],
     "title": "Terratek Cordless Drill 18V Driver Set Battery Charger Electric Screwdriver Kit",
@@ -3049,7 +3087,7 @@
   },
   "daily|uk|v1|167408808628|0": {
     "article_slug": "best-streaming-devices-worth-buying-uk",
-    "last_attempt_date": "2026-11-20",
+    "last_attempt_date": "2026-12-12",
     "observations": [
       {
         "currency": "GBP",
@@ -3077,7 +3115,7 @@
       }
     ],
     "title": "Smart Streamer 5-Device Backlit Universal Remote",
-    "tracking_status": "active"
+    "tracking_status": "unavailable"
   },
   "daily|uk|v1|167547716183|0": {
     "article_slug": "best-steam-mops-worth-buying-uk",
@@ -5091,7 +5129,7 @@
   },
   "daily|uk|v1|227270118662|0": {
     "article_slug": "best-value-storage-bins-worth-buying-uk",
-    "last_attempt_date": "2026-11-20",
+    "last_attempt_date": "2026-12-12",
     "observations": [
       {
         "currency": "GBP",
@@ -5125,7 +5163,7 @@
       }
     ],
     "title": "Foldable Storage Boxes with Lids Grey Fabric Organizer Closet Bins-5 Pack",
-    "tracking_status": "active"
+    "tracking_status": "ended"
   },
   "daily|uk|v1|227413569112|0": {
     "article_slug": "best-pressure-washers-worth-buying-uk",
@@ -5163,7 +5201,7 @@
   },
   "daily|uk|v1|227551683034|0": {
     "article_slug": "air-fryers-for-students-uk",
-    "last_attempt_date": "2026-11-20",
+    "last_attempt_date": "2026-12-12",
     "observations": [
       {
         "currency": "GBP",
@@ -5185,7 +5223,7 @@
       }
     ],
     "title": "Swiss Home PETIT Air Fryer 2.5L 1200W Black SH-6653 Compact Healthy Cooker Boxed",
-    "tracking_status": "active"
+    "tracking_status": "ended"
   },
   "daily|uk|v1|227578359561|0": {
     "article_slug": "best-power-banks-worth-buying-uk-2026-daily-2026-11-27",
@@ -5199,6 +5237,20 @@
       }
     ],
     "title": "FX 20000mAh Power Bank USB-C 3A Fast Output Portable Battery Charger Black",
+    "tracking_status": "active"
+  },
+  "daily|uk|v1|227590849557|0": {
+    "article_slug": "best-pressure-washers-worth-buying-uk",
+    "last_attempt_date": "2026-12-12",
+    "observations": [
+      {
+        "currency": "GBP",
+        "date": "2026-12-12",
+        "price": 104.99,
+        "ts": "2026-12-12T00:40:22.574579+00:00"
+      }
+    ],
+    "title": "Titan Pressure Washer Electric TTB1288PRW 155bar Home Car Jet Cleaner 2200W",
     "tracking_status": "active"
   },
   "daily|uk|v1|232840418762|0": {
@@ -5529,7 +5581,7 @@
   },
   "daily|uk|v1|236923081484|0": {
     "article_slug": "best-soundbars-worth-buying-uk-2026",
-    "last_attempt_date": "2026-11-20",
+    "last_attempt_date": "2026-12-12",
     "observations": [
       {
         "currency": "GBP",
@@ -5539,7 +5591,7 @@
       }
     ],
     "title": "JBL BAR 2.1 Deep Bass (MK2) 2.1-channel Wireless Soundbar with Subwoofer",
-    "tracking_status": "active"
+    "tracking_status": "ended"
   },
   "daily|uk|v1|236973117877|537387202922": {
     "article_slug": "best-luggage-worth-buying-uk",
@@ -6361,7 +6413,7 @@
   },
   "daily|uk|v1|277202861854|0": {
     "article_slug": "best-streaming-devices-worth-buying-uk",
-    "last_attempt_date": "2026-11-20",
+    "last_attempt_date": "2026-12-12",
     "observations": [
       {
         "currency": "GBP",
@@ -6386,6 +6438,12 @@
         "date": "2026-11-20",
         "price": 22.81,
         "ts": "2026-11-20T03:56:43.457620+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-12-12",
+        "price": 20.9,
+        "ts": "2026-12-12T00:40:11.364195+00:00"
       }
     ],
     "title": "RCA RCS03WB Universal Rechargeable 3-Device Streaming Remote Control",
@@ -6393,7 +6451,7 @@
   },
   "daily|uk|v1|277352299657|0": {
     "article_slug": "best-slow-cookers-worth-buying-uk",
-    "last_attempt_date": "2026-11-20",
+    "last_attempt_date": "2026-12-12",
     "observations": [
       {
         "currency": "GBP",
@@ -6436,6 +6494,12 @@
         "date": "2026-11-20",
         "price": 42.99,
         "ts": "2026-11-20T03:56:43.457620+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-12-12",
+        "price": 42.99,
+        "ts": "2026-12-12T00:40:11.364195+00:00"
       }
     ],
     "title": "Salter 6.5L Digital Slow Cooker – LED Display, 3 Heat Settings, Timer, 320W",
@@ -6575,7 +6639,7 @@
   },
   "daily|uk|v1|278071107409|0": {
     "article_slug": "best-wifi-routers-worth-buying-uk",
-    "last_attempt_date": "2026-11-20",
+    "last_attempt_date": "2026-12-12",
     "observations": [
       {
         "currency": "GBP",
@@ -6594,6 +6658,12 @@
         "date": "2026-11-20",
         "price": 112.99,
         "ts": "2026-11-20T03:56:43.457620+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-12-12",
+        "price": 112.99,
+        "ts": "2026-12-12T00:40:11.364195+00:00"
       }
     ],
     "title": "TP-Link Archer AX72 AX5400 Dual-Band Stream Gigabit Wi-Fi 6 Router 4.8Gbps UK",
@@ -6999,7 +7069,7 @@
   },
   "daily|uk|v1|287262407431|0": {
     "article_slug": "air-fryers-for-students-uk",
-    "last_attempt_date": "2026-11-20",
+    "last_attempt_date": "2026-12-12",
     "observations": [
       {
         "currency": "GBP",
@@ -7018,6 +7088,12 @@
         "date": "2026-11-20",
         "price": 39.99,
         "ts": "2026-11-20T03:56:43.457620+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-12-12",
+        "price": 35.99,
+        "ts": "2026-12-12T00:40:11.364195+00:00"
       }
     ],
     "title": "LIVIVO Electric Deep Fat Fryer White Compact Chip Fryer with Odour Filter",
@@ -7265,13 +7341,19 @@
   },
   "daily|uk|v1|296669307301|0": {
     "article_slug": "best-soundbars-worth-buying-uk-2026",
-    "last_attempt_date": "2026-11-20",
+    "last_attempt_date": "2026-12-12",
     "observations": [
       {
         "currency": "GBP",
         "date": "2026-11-20",
         "price": 94.0,
         "ts": "2026-11-20T03:56:55.446270+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-12-12",
+        "price": 109.0,
+        "ts": "2026-12-12T00:40:11.364195+00:00"
       }
     ],
     "title": "TCL S55HK Pro Super Bass 220 Watt Bluetooth Soundbar - Black",
@@ -7381,7 +7463,7 @@
   },
   "daily|uk|v1|298045897594|0": {
     "article_slug": "best-soundbars-worth-buying-uk-2026",
-    "last_attempt_date": "2026-11-20",
+    "last_attempt_date": "2026-12-12",
     "observations": [
       {
         "currency": "GBP",
@@ -7391,7 +7473,7 @@
       }
     ],
     "title": "LG US80TR 580 Watt Bluetooth Soundbar - Black",
-    "tracking_status": "active"
+    "tracking_status": "ended"
   },
   "daily|uk|v1|298152465105|0": {
     "article_slug": "best-beauty-sets-worth-buying-uk",
@@ -7831,7 +7913,7 @@
   },
   "daily|uk|v1|314931709668|0": {
     "article_slug": "best-hedge-trimmers-worth-buying-uk",
-    "last_attempt_date": "2026-11-20",
+    "last_attempt_date": "2026-12-12",
     "observations": [
       {
         "currency": "GBP",
@@ -7844,6 +7926,12 @@
         "date": "2026-11-20",
         "price": 129.94,
         "ts": "2026-11-20T03:56:43.457620+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-12-12",
+        "price": 125.34,
+        "ts": "2026-12-12T00:40:11.364195+00:00"
       }
     ],
     "title": "Makita DUH507Z 18V LXT Cordless 50cm Hedge Trimmer Electric Break Bare",
@@ -7947,7 +8035,7 @@
   },
   "daily|uk|v1|317790542952|0": {
     "article_slug": "best-hedge-trimmers-worth-buying-uk",
-    "last_attempt_date": "2026-11-20",
+    "last_attempt_date": "2026-12-12",
     "observations": [
       {
         "currency": "GBP",
@@ -7960,6 +8048,12 @@
         "date": "2026-11-20",
         "price": 236.16,
         "ts": "2026-11-20T03:56:43.457620+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-12-12",
+        "price": 217.99,
+        "ts": "2026-12-12T00:40:11.364195+00:00"
       }
     ],
     "title": "Dewalt DCMPH566N 18v XR Brushless Pole Hedge Trimmer 55cm Long Reach 3.35m Bare",
@@ -7967,7 +8061,7 @@
   },
   "daily|uk|v1|317809552897|0": {
     "article_slug": "air-fryers-for-students-uk",
-    "last_attempt_date": "2026-11-20",
+    "last_attempt_date": "2026-12-12",
     "observations": [
       {
         "currency": "GBP",
@@ -8022,6 +8116,12 @@
         "date": "2026-11-20",
         "price": 12.52,
         "ts": "2026-11-20T03:56:43.457620+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-12-12",
+        "price": 12.52,
+        "ts": "2026-12-12T00:40:11.364195+00:00"
       }
     ],
     "title": "3Pcs 4.7-6.2L Silicone Air Fryer Liner Suit for Philips Airfryer 6.2L (Na230/09;",
@@ -8029,7 +8129,7 @@
   },
   "daily|uk|v1|317871731597|0": {
     "article_slug": "best-hedge-trimmers-worth-buying-uk",
-    "last_attempt_date": "2026-11-20",
+    "last_attempt_date": "2026-12-12",
     "observations": [
       {
         "currency": "GBP",
@@ -8042,6 +8142,12 @@
         "date": "2026-11-20",
         "price": 135.59,
         "ts": "2026-11-20T03:56:43.457620+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-12-12",
+        "price": 130.79,
+        "ts": "2026-12-12T00:40:11.364195+00:00"
       }
     ],
     "title": "Dewalt DCMHT562N XR Cordless 55cm Hedge Trimmer Cutter 19mm Cutting Width - Bare",
@@ -9959,13 +10065,19 @@
   },
   "daily|uk|v1|377133285722|0": {
     "article_slug": "best-soundbars-worth-buying-uk-2026",
-    "last_attempt_date": "2026-11-20",
+    "last_attempt_date": "2026-12-12",
     "observations": [
       {
         "currency": "GBP",
         "date": "2026-11-20",
         "price": 249.0,
         "ts": "2026-11-20T03:56:55.446270+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-12-12",
+        "price": 279.0,
+        "ts": "2026-12-12T00:40:11.364195+00:00"
       }
     ],
     "title": "JBL Bar 300MK2  - 5.0 Channel All-in-One Bluetooth Soundbar for TV, Dolby Atmos",
@@ -10507,6 +10619,20 @@
       }
     ],
     "title": "Iegeek 5MP Indoor Home Security Camera 2.4 / 5GHz Night Vision 360 PTZ SC1 2PCS",
+    "tracking_status": "active"
+  },
+  "daily|uk|v1|397751263918|0": {
+    "article_slug": "best-pressure-washers-worth-buying-uk",
+    "last_attempt_date": "2026-12-12",
+    "observations": [
+      {
+        "currency": "GBP",
+        "date": "2026-12-12",
+        "price": 101.15,
+        "ts": "2026-12-12T00:40:22.574579+00:00"
+      }
+    ],
+    "title": "Scheppach HCE2600 Electric Portable Patio Car Driveway Pressure Washer 2400W 5m",
     "tracking_status": "active"
   },
   "daily|uk|v1|397935011940|0": {
@@ -11553,6 +11679,20 @@
       }
     ],
     "title": "2KW Tilting Electric Industrial Workshop Garage Home Office Space Fan Heater NEW",
+    "tracking_status": "active"
+  },
+  "daily|uk|v1|920079623472|0": {
+    "article_slug": "best-pressure-washers-worth-buying-uk",
+    "last_attempt_date": "2026-12-12",
+    "observations": [
+      {
+        "currency": "GBP",
+        "date": "2026-12-12",
+        "price": 119.2,
+        "ts": "2026-12-12T00:40:22.574579+00:00"
+      }
+    ],
+    "title": "Scheppach HCE3000 Electric Portable Patio Car Driveway Pressure Washer 2400W 8m",
     "tracking_status": "active"
   },
   "daily|uk|v1|920155526741|0": {
@@ -15115,7 +15255,7 @@
   },
   "daily|us|v1|187581754551|0": {
     "article_slug": "best-value-cordless-drills-worth-buying-us",
-    "last_attempt_date": "2026-11-19",
+    "last_attempt_date": "2026-12-12",
     "observations": [
       {
         "currency": "USD",
@@ -15128,6 +15268,12 @@
         "date": "2026-11-19",
         "price": 26.9,
         "ts": "2026-11-19T04:05:16.922730+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-12-12",
+        "price": 26.9,
+        "ts": "2026-12-12T00:40:22.637796+00:00"
       }
     ],
     "title": "20V Max Cordless Drill Driver Kit 2 Batteries 330In-lbs Torque LED Light",
@@ -15271,6 +15417,20 @@
       }
     ],
     "title": "Bendable Adaptive Utensils For Elderly Arthritis Disabled Non-Slip Fork Spoon",
+    "tracking_status": "active"
+  },
+  "daily|us|v1|188430495930|695927263101": {
+    "article_slug": "best-storage-bins-worth-buying-us-2026",
+    "last_attempt_date": "2026-12-12",
+    "observations": [
+      {
+        "currency": "USD",
+        "date": "2026-12-12",
+        "price": 53.92,
+        "ts": "2026-12-12T00:40:34.577289+00:00"
+      }
+    ],
+    "title": "Durable Plastic Storage Bins W/ Lids Home Office Organization 5 Pack Totes New",
     "tracking_status": "active"
   },
   "daily|us|v1|188475159370|0": {
@@ -16587,7 +16747,7 @@
   },
   "daily|us|v1|206658594712|0": {
     "article_slug": "small-bedroom-air-purifiers-us",
-    "last_attempt_date": "2026-11-19",
+    "last_attempt_date": "2026-12-12",
     "observations": [
       {
         "currency": "USD",
@@ -16600,6 +16760,12 @@
         "date": "2026-11-19",
         "price": 39.98,
         "ts": "2026-11-19T04:05:16.922730+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-12-12",
+        "price": 39.98,
+        "ts": "2026-12-12T00:40:22.637796+00:00"
       }
     ],
     "title": "Levoit Core Mini True HEPA Air Purifier - White (LAP-C161-AUSW)",
@@ -17089,7 +17255,7 @@
   },
   "daily|us|v1|227114621218|0": {
     "article_slug": "small-bedroom-air-purifiers-us",
-    "last_attempt_date": "2026-11-19",
+    "last_attempt_date": "2026-12-12",
     "observations": [
       {
         "currency": "USD",
@@ -17102,6 +17268,12 @@
         "date": "2026-11-19",
         "price": 17.99,
         "ts": "2026-11-19T04:05:16.922730+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-12-12",
+        "price": 17.99,
+        "ts": "2026-12-12T00:40:22.637796+00:00"
       }
     ],
     "title": "Air Purifiers For Large Room Medical Grade HEPA Air Purifier Smoke Odor Pet Home",
@@ -17861,7 +18033,7 @@
   },
   "daily|us|v1|237110715860|0": {
     "article_slug": "best-printers-worth-buying-us",
-    "last_attempt_date": "2026-11-19",
+    "last_attempt_date": "2026-12-12",
     "observations": [
       {
         "currency": "USD",
@@ -17883,7 +18055,7 @@
       }
     ],
     "title": "Canon PIXMA TR7125 Wireless Multi-function Home Printer 7178C024",
-    "tracking_status": "active"
+    "tracking_status": "unavailable"
   },
   "daily|us|v1|237127910527|0": {
     "article_slug": "best-storage-bins-worth-buying-us-2026",
@@ -17929,6 +18101,20 @@
       }
     ],
     "title": "Shark Steam Pickup 3-in-1 Steam Mop",
+    "tracking_status": "active"
+  },
+  "daily|us|v1|237213962702|0": {
+    "article_slug": "best-storage-bins-worth-buying-us-2026",
+    "last_attempt_date": "2026-12-12",
+    "observations": [
+      {
+        "currency": "USD",
+        "date": "2026-12-12",
+        "price": 87.99,
+        "ts": "2026-12-12T00:40:34.577289+00:00"
+      }
+    ],
+    "title": "31 Qt Clear/Red Plastic Holiday Storage Bins with Latching Lids 4 Pack",
     "tracking_status": "active"
   },
   "daily|us|v1|255889459585|0": {
@@ -19525,13 +19711,19 @@
   },
   "daily|us|v1|307171053131|0": {
     "article_slug": "best-portable-heaters-worth-buying-us-2026",
-    "last_attempt_date": "2026-11-19",
+    "last_attempt_date": "2026-12-12",
     "observations": [
       {
         "currency": "USD",
         "date": "2026-11-19",
         "price": 49.99,
         "ts": "2026-11-19T04:05:30.483064+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-12-12",
+        "price": 49.99,
+        "ts": "2026-12-12T00:40:22.637796+00:00"
       }
     ],
     "title": "Lasko 1500-Watt Pro-Ceramic Utility Electric Portable Heater with Pivot Power",
@@ -19687,7 +19879,7 @@
   },
   "daily|us|v1|313501406620|0": {
     "article_slug": "best-ssds-worth-buying-us-2026",
-    "last_attempt_date": "2026-11-19",
+    "last_attempt_date": "2026-12-12",
     "observations": [
       {
         "currency": "USD",
@@ -19736,6 +19928,12 @@
         "date": "2026-11-19",
         "price": 40.0,
         "ts": "2026-11-19T14:01:36.100574+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-12-12",
+        "price": 35.99,
+        "ts": "2026-12-12T00:40:22.637796+00:00"
       }
     ],
     "title": "Netac 256GB SSD 2.5'' SATA III 6Gb/s Internal Solid State Drive 500MB/s PC/Latop",
@@ -20953,7 +21151,7 @@
   },
   "daily|us|v1|325576221275|0": {
     "article_slug": "small-bedroom-air-purifiers-us",
-    "last_attempt_date": "2026-11-19",
+    "last_attempt_date": "2026-12-12",
     "observations": [
       {
         "currency": "USD",
@@ -20966,6 +21164,12 @@
         "date": "2026-11-19",
         "price": 89.99,
         "ts": "2026-11-19T04:05:16.922730+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-12-12",
+        "price": 69.99,
+        "ts": "2026-12-12T00:40:22.637796+00:00"
       }
     ],
     "title": "Levoit - Core 200S-P Smart Air Purifier - Gray",
@@ -21529,13 +21733,19 @@
   },
   "daily|us|v1|333661458019|0": {
     "article_slug": "best-portable-heaters-worth-buying-us-2026",
-    "last_attempt_date": "2026-11-19",
+    "last_attempt_date": "2026-12-12",
     "observations": [
       {
         "currency": "USD",
         "date": "2026-11-19",
         "price": 37.95,
         "ts": "2026-11-19T04:05:30.483064+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-12-12",
+        "price": 37.95,
+        "ts": "2026-12-12T00:40:22.637796+00:00"
       }
     ],
     "title": "1500W Portable Electric Heater for Indoor Bedroom PTC Ceramic Heater with Remote",
@@ -21685,7 +21895,7 @@
   },
   "daily|us|v1|336581273947|0": {
     "article_slug": "best-car-vacuums-worth-buying-us",
-    "last_attempt_date": "2026-11-19",
+    "last_attempt_date": "2026-12-12",
     "observations": [
       {
         "currency": "USD",
@@ -21713,11 +21923,11 @@
       }
     ],
     "title": "Handheld Cordless Vacuum Cleaner 25KPA Portable 120W HEPA Filter Home Car Pet",
-    "tracking_status": "active"
+    "tracking_status": "ended"
   },
   "daily|us|v1|336581480191|0": {
     "article_slug": "best-cordless-vacuums-worth-buying-us-2026",
-    "last_attempt_date": "2026-11-19",
+    "last_attempt_date": "2026-12-12",
     "observations": [
       {
         "currency": "USD",
@@ -21742,6 +21952,12 @@
         "date": "2026-11-19",
         "price": 76.79,
         "ts": "2026-11-19T04:05:16.922730+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-12-12",
+        "price": 76.79,
+        "ts": "2026-12-12T00:40:22.637796+00:00"
       }
     ],
     "title": "Cordless Vacuum Cleaner 45Kpa Stick Lightweight Hardwood Floor Carpet Pet Hair",
@@ -21783,7 +21999,7 @@
   },
   "daily|us|v1|336713817703|0": {
     "article_slug": "small-bedroom-air-purifiers-us",
-    "last_attempt_date": "2026-11-19",
+    "last_attempt_date": "2026-12-12",
     "observations": [
       {
         "currency": "USD",
@@ -21796,6 +22012,12 @@
         "date": "2026-11-19",
         "price": 17.27,
         "ts": "2026-11-19T04:05:16.922730+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-12-12",
+        "price": 14.4,
+        "ts": "2026-12-12T00:40:22.637796+00:00"
       }
     ],
     "title": "Air Purifiers for Home Bedroom Up to 1250 Ft² - H14 Air Purifier with Aroma & Sl",
@@ -22251,7 +22473,7 @@
   },
   "daily|us|v1|358899065925|0": {
     "article_slug": "best-car-vacuums-worth-buying-us",
-    "last_attempt_date": "2026-11-19",
+    "last_attempt_date": "2026-12-12",
     "observations": [
       {
         "currency": "USD",
@@ -22276,6 +22498,12 @@
         "date": "2026-11-19",
         "price": 27.99,
         "ts": "2026-11-19T04:05:16.922730+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-12-12",
+        "price": 22.39,
+        "ts": "2026-12-12T00:40:22.637796+00:00"
       }
     ],
     "title": "Ofuzzi H8 Apex Car Vacuum Cleaner, Portable Handheld Vacuum with 12000Pa High Po",
@@ -22373,7 +22601,7 @@
   },
   "daily|us|v1|365108915539|0": {
     "article_slug": "best-car-vacuums-worth-buying-us",
-    "last_attempt_date": "2026-11-19",
+    "last_attempt_date": "2026-12-12",
     "observations": [
       {
         "currency": "USD",
@@ -22386,6 +22614,12 @@
         "date": "2026-11-19",
         "price": 24.95,
         "ts": "2026-11-19T04:05:16.922730+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-12-12",
+        "price": 24.95,
+        "ts": "2026-12-12T00:40:22.637796+00:00"
       }
     ],
     "title": "3in1 Car Home 120W Vacuum Cleaner Air Blower Cordless Handheld Rechargeable Mini",
@@ -22477,7 +22711,7 @@
   },
   "daily|us|v1|366539049062|0": {
     "article_slug": "best-ssds-worth-buying-us-2026",
-    "last_attempt_date": "2026-11-19",
+    "last_attempt_date": "2026-12-12",
     "observations": [
       {
         "currency": "USD",
@@ -22514,6 +22748,12 @@
         "date": "2026-11-19",
         "price": 66.0,
         "ts": "2026-11-19T04:05:16.922730+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-12-12",
+        "price": 55.0,
+        "ts": "2026-12-12T00:40:22.637796+00:00"
       }
     ],
     "title": "Fikwot 512GB SATA SSD 2.5'' SSD SATA III 6Gb/s Internal Solid State Drive 560MBs",
@@ -22979,7 +23219,7 @@
   },
   "daily|us|v1|377277422892|0": {
     "article_slug": "best-security-cameras-worth-buying-us",
-    "last_attempt_date": "2026-11-19",
+    "last_attempt_date": "2026-12-12",
     "observations": [
       {
         "currency": "USD",
@@ -23013,7 +23253,7 @@
       }
     ],
     "title": "Wireless Outdoor Solar Security Camera System 4MP 4 Cameras 360°PTZ Night Vision",
-    "tracking_status": "active"
+    "tracking_status": "unavailable"
   },
   "daily|us|v1|377277422893|0": {
     "article_slug": "best-security-cameras-worth-buying-us",
@@ -23061,7 +23301,7 @@
   },
   "daily|us|v1|377342620580|0": {
     "article_slug": "best-air-fryers-worth-buying-us-2026",
-    "last_attempt_date": "2026-11-19",
+    "last_attempt_date": "2026-12-12",
     "observations": [
       {
         "currency": "USD",
@@ -23487,7 +23727,7 @@
   },
   "daily|us|v1|388650102327|0": {
     "article_slug": "best-tablets-worth-buying-us",
-    "last_attempt_date": "2026-11-19",
+    "last_attempt_date": "2026-12-12",
     "observations": [
       {
         "currency": "USD",
@@ -23518,6 +23758,12 @@
         "date": "2026-11-19",
         "price": 69.88,
         "ts": "2026-11-19T04:05:16.922730+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-12-12",
+        "price": 75.47,
+        "ts": "2026-12-12T00:40:22.637796+00:00"
       }
     ],
     "title": "2026 Tablet 10 inch Android 14 Tablet 8+64GB 1280x800 IPS Touchscreen 5000mAh",
@@ -23589,7 +23835,7 @@
   },
   "daily|us|v1|389716495494|0": {
     "article_slug": "best-value-video-doorbells-worth-buying-us",
-    "last_attempt_date": "2026-11-19",
+    "last_attempt_date": "2026-12-12",
     "observations": [
       {
         "currency": "USD",
@@ -23623,7 +23869,7 @@
       }
     ],
     "title": "eufy Video Doorbell Add-On Chime Indoor Chime For eufy Doorbell E340/C30/C31",
-    "tracking_status": "active"
+    "tracking_status": "unavailable"
   },
   "daily|us|v1|389765280109|0": {
     "article_slug": "best-air-fryers-worth-buying-us-2026",
@@ -23785,7 +24031,7 @@
   },
   "daily|us|v1|394152972167|0": {
     "article_slug": "best-storage-bins-worth-buying-us-2026",
-    "last_attempt_date": "2026-11-25",
+    "last_attempt_date": "2026-12-12",
     "observations": [
       {
         "currency": "USD",
@@ -23810,6 +24056,12 @@
         "date": "2026-11-25",
         "price": 39.99,
         "ts": "2026-11-25T00:35:44.690147+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-12-12",
+        "price": 34.28,
+        "ts": "2026-12-12T00:40:34.577289+00:00"
       }
     ],
     "title": "Sterilite 5.7 Qt. Large Plastic Stackable Storage Bin w/ Clear Latch Lid, 6 Pack",
@@ -23843,13 +24095,19 @@
   },
   "daily|us|v1|394729840009|0": {
     "article_slug": "best-coffee-machines-worth-buying-us-2026",
-    "last_attempt_date": "2026-11-19",
+    "last_attempt_date": "2026-12-12",
     "observations": [
       {
         "currency": "USD",
         "date": "2026-11-19",
         "price": 62.99,
         "ts": "2026-11-19T14:01:42.319395+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-12-12",
+        "price": 59.99,
+        "ts": "2026-12-12T00:40:22.637796+00:00"
       }
     ],
     "title": "Haden Coffee Machine, 12 Cup Programmable Drip Coffee Maker, Ivory & Chrome",
@@ -23883,7 +24141,7 @@
   },
   "daily|us|v1|396270909687|0": {
     "article_slug": "best-storage-bins-worth-buying-us-2026",
-    "last_attempt_date": "2026-11-26",
+    "last_attempt_date": "2026-12-12",
     "observations": [
       {
         "currency": "USD",
@@ -23908,6 +24166,12 @@
         "date": "2026-11-26",
         "price": 60.99,
         "ts": "2026-11-26T00:34:51.199307+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-12-12",
+        "price": 60.99,
+        "ts": "2026-12-12T00:40:34.577289+00:00"
       }
     ],
     "title": "Sterilite 15 Quart Latching Storage Box, Stackable Bin with Latch Lid, 12 Pack",
@@ -25331,7 +25595,7 @@
   },
   "daily|us|v1|820272525544|0": {
     "article_slug": "best-portable-heaters-worth-buying-us-2026",
-    "last_attempt_date": "2026-11-19",
+    "last_attempt_date": "2026-12-12",
     "observations": [
       {
         "currency": "USD",
@@ -25341,7 +25605,7 @@
       }
     ],
     "title": "Dr Infrared Heater DR-968 Portable Space Heater, 1500-Watt, Cherry",
-    "tracking_status": "active"
+    "tracking_status": "ended"
   },
   "daily|us|v1|840074468103|696218261953": {
     "article_slug": "best-electric-toothbrushes-worth-buying-us",
