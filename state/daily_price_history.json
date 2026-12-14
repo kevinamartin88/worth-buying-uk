@@ -1917,7 +1917,7 @@
   },
   "daily|uk|v1|137907964028|0": {
     "article_slug": "best-loungewear-worth-buying-uk",
-    "last_attempt_date": "2026-11-21",
+    "last_attempt_date": "2026-12-14",
     "observations": [
       {
         "currency": "GBP",
@@ -1930,6 +1930,12 @@
         "date": "2026-11-21",
         "price": 21.5,
         "ts": "2026-11-21T03:53:43.950398+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-12-14",
+        "price": 21.5,
+        "ts": "2026-12-14T00:43:52.732421+00:00"
       }
     ],
     "title": "Womens brown soft cord loungewear set",
@@ -3841,7 +3847,7 @@
   },
   "daily|uk|v1|186615842719|0": {
     "article_slug": "best-seasonal-hobby-kits-worth-buying-uk",
-    "last_attempt_date": "2026-11-21",
+    "last_attempt_date": "2026-12-14",
     "observations": [
       {
         "currency": "GBP",
@@ -3851,7 +3857,7 @@
       }
     ],
     "title": "New 251pc Craft Model Hobby Tool Kit For Airfix Warhammer Hornby Modellers Set 9",
-    "tracking_status": "active"
+    "tracking_status": "ended"
   },
   "daily|uk|v1|186839037770|0": {
     "article_slug": "best-tablets-worth-buying-uk",
@@ -3905,7 +3911,7 @@
   },
   "daily|uk|v1|186909119502|0": {
     "article_slug": "best-seasonal-hobby-kits-worth-buying-uk",
-    "last_attempt_date": "2026-11-21",
+    "last_attempt_date": "2026-12-14",
     "observations": [
       {
         "currency": "GBP",
@@ -3915,7 +3921,7 @@
       }
     ],
     "title": "New 106pc Craft Model Hobby Tool Kit Set For Airfix Warhammer Hornby Modellers",
-    "tracking_status": "active"
+    "tracking_status": "ended"
   },
   "daily|uk|v1|186966348557|0": {
     "article_slug": "best-hair-dryers-worth-buying-uk",
@@ -5281,13 +5287,19 @@
   },
   "daily|uk|v1|233890033972|0": {
     "article_slug": "best-seasonal-hobby-kits-worth-buying-uk",
-    "last_attempt_date": "2026-11-21",
+    "last_attempt_date": "2026-12-14",
     "observations": [
       {
         "currency": "GBP",
         "date": "2026-11-21",
         "price": 19.99,
         "ts": "2026-11-21T03:53:53.687147+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-12-14",
+        "price": 19.99,
+        "ts": "2026-12-14T00:43:52.732421+00:00"
       }
     ],
     "title": "160pc Electric Rotary Mini Drill & Bit Set Jewellery Making Craft Hobby Tool Kit",
@@ -6953,6 +6965,20 @@
     "title": "48V Cordless Drill Driver Kit 2 Speed w/ 2x2.0ah Battery Charger & Case - Orange",
     "tracking_status": "active"
   },
+  "daily|uk|v1|286904496423|0": {
+    "article_slug": "best-dehumidifiers-worth-buying-uk-2026",
+    "last_attempt_date": "2026-12-14",
+    "observations": [
+      {
+        "currency": "GBP",
+        "date": "2026-12-14",
+        "price": 29.99,
+        "ts": "2026-12-14T00:44:05.041189+00:00"
+      }
+    ],
+    "title": "1000ML Mini Dehumidifier Portable Quiet Home Air Dryer for Mould Moisture Damp",
+    "tracking_status": "active"
+  },
   "daily|uk|v1|286909518601|0": {
     "article_slug": "best-portable-heaters-worth-buying-uk-2026-daily-2026-11-24",
     "last_attempt_date": "2026-11-24",
@@ -7240,6 +7266,20 @@
     ],
     "title": "VonHaus Workshop Storage Bins - 45pcs Wall Mount Storage Organiser for Garage",
     "tracking_status": "ended"
+  },
+  "daily|uk|v1|287660161593|0": {
+    "article_slug": "best-dehumidifiers-worth-buying-uk-2026",
+    "last_attempt_date": "2026-12-14",
+    "observations": [
+      {
+        "currency": "GBP",
+        "date": "2026-12-14",
+        "price": 99.99,
+        "ts": "2026-12-14T00:44:05.041189+00:00"
+      }
+    ],
+    "title": "White 16L Dehumidifier Digital LED Display Mould Moisture Damp Portable Wheeled",
+    "tracking_status": "active"
   },
   "daily|uk|v1|294069594244|0": {
     "article_slug": "best-lawn-mowers-worth-buying-uk",
@@ -7859,6 +7899,20 @@
     "title": "Samsung UE50U8000H 50 Inch LED 4K Ultra HD Smart TV Bluetooth WiFi",
     "tracking_status": "active"
   },
+  "daily|uk|v1|307019637458|0": {
+    "article_slug": "best-dehumidifiers-worth-buying-uk-2026",
+    "last_attempt_date": "2026-12-14",
+    "observations": [
+      {
+        "currency": "GBP",
+        "date": "2026-12-14",
+        "price": 32.99,
+        "ts": "2026-12-14T00:44:05.041189+00:00"
+      }
+    ],
+    "title": "1800ml Dehumidifier Electric LED Light for Home Condensation Moisture Damp 22.5W",
+    "tracking_status": "active"
+  },
   "daily|uk|v1|307167720274|0": {
     "article_slug": "easy-grip-cutlery-uk",
     "last_attempt_date": "2026-12-07",
@@ -8155,7 +8209,7 @@
   },
   "daily|uk|v1|318042236130|0": {
     "article_slug": "air-fryers-for-students-uk",
-    "last_attempt_date": "2026-11-21",
+    "last_attempt_date": "2026-12-14",
     "observations": [
       {
         "currency": "GBP",
@@ -8213,7 +8267,7 @@
       }
     ],
     "title": "KAHEIGN 3Pcs Silicone Air Fryer Liners for Ninja Flex Drawer AF500UK, 2Pcs 5.2L",
-    "tracking_status": "active"
+    "tracking_status": "unavailable"
   },
   "daily|uk|v1|318414619206|0": {
     "article_slug": "best-bluetooth-speakers-worth-buying-uk",
@@ -8243,7 +8297,7 @@
   },
   "daily|uk|v1|318495567333|0": {
     "article_slug": "air-fryers-for-students-uk",
-    "last_attempt_date": "2026-11-21",
+    "last_attempt_date": "2026-12-14",
     "observations": [
       {
         "currency": "GBP",
@@ -8292,6 +8346,12 @@
         "date": "2026-11-21",
         "price": 11.16,
         "ts": "2026-11-21T03:53:43.950398+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-12-14",
+        "price": 11.16,
+        "ts": "2026-12-14T00:43:52.732421+00:00"
       }
     ],
     "title": "100PCS Air Fryer Liners for Tefal Easy Fry 5.2L/3.1L, Tower 5.2L/3.3L, Lakeland",
@@ -8659,7 +8719,7 @@
   },
   "daily|uk|v1|334832955549|0": {
     "article_slug": "best-streaming-devices-worth-buying-uk",
-    "last_attempt_date": "2026-11-21",
+    "last_attempt_date": "2026-12-14",
     "observations": [
       {
         "currency": "GBP",
@@ -8687,7 +8747,7 @@
       }
     ],
     "title": "One For All 5 Device Backlit URC7945 Smart Streamer Remote",
-    "tracking_status": "active"
+    "tracking_status": "ended"
   },
   "daily|uk|v1|335506472882|0": {
     "article_slug": "best-battery-chargers-worth-buying-uk-2026-daily-2026-11-26",
@@ -8705,7 +8765,7 @@
   },
   "daily|uk|v1|336412057154|545916266312": {
     "article_slug": "best-loungewear-worth-buying-uk",
-    "last_attempt_date": "2026-11-21",
+    "last_attempt_date": "2026-12-14",
     "observations": [
       {
         "currency": "GBP",
@@ -8718,6 +8778,12 @@
         "date": "2026-11-21",
         "price": 21.95,
         "ts": "2026-11-21T03:53:43.950398+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-12-14",
+        "price": 18.66,
+        "ts": "2026-12-14T00:43:52.732421+00:00"
       }
     ],
     "title": "Brand New Ladies Fluffy Knit Lounge Set Grey Tracksuit XS S M L XL",
@@ -8951,7 +9017,7 @@
   },
   "daily|uk|v1|336813720643|0": {
     "article_slug": "air-fryers-for-students-uk",
-    "last_attempt_date": "2026-11-21",
+    "last_attempt_date": "2026-12-14",
     "observations": [
       {
         "currency": "GBP",
@@ -8970,6 +9036,12 @@
         "date": "2026-11-21",
         "price": 31.9,
         "ts": "2026-11-21T03:53:43.950398+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-12-14",
+        "price": 31.9,
+        "ts": "2026-12-14T00:43:52.732421+00:00"
       }
     ],
     "title": "Daewoo 2.5L Compact Air Fryer 1000W Black with Timer & Temp Control",
@@ -9727,13 +9799,19 @@
   },
   "daily|uk|v1|365813011641|0": {
     "article_slug": "best-seasonal-hobby-kits-worth-buying-uk",
-    "last_attempt_date": "2026-11-21",
+    "last_attempt_date": "2026-12-14",
     "observations": [
       {
         "currency": "GBP",
         "date": "2026-11-21",
         "price": 26.99,
         "ts": "2026-11-21T03:53:53.687147+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-12-14",
+        "price": 21.97,
+        "ts": "2026-12-14T00:43:52.732421+00:00"
       }
     ],
     "title": "162pc Electric Rotary Mini Drill & Bit Set Jewellery Making Craft Hobby Tool Kit",
@@ -9741,7 +9819,7 @@
   },
   "daily|uk|v1|365867899913|0": {
     "article_slug": "best-tvs-worth-buying-uk-2026",
-    "last_attempt_date": "2026-11-21",
+    "last_attempt_date": "2026-12-14",
     "observations": [
       {
         "currency": "GBP",
@@ -9755,7 +9833,7 @@
   },
   "daily|uk|v1|366046119481|0": {
     "article_slug": "best-tvs-worth-buying-uk-2026",
-    "last_attempt_date": "2026-11-21",
+    "last_attempt_date": "2026-12-14",
     "observations": [
       {
         "currency": "GBP",
@@ -9769,7 +9847,7 @@
   },
   "daily|uk|v1|366046119566|0": {
     "article_slug": "best-tvs-worth-buying-uk-2026",
-    "last_attempt_date": "2026-11-21",
+    "last_attempt_date": "2026-12-14",
     "observations": [
       {
         "currency": "GBP",
@@ -9783,7 +9861,7 @@
   },
   "daily|uk|v1|366046122252|0": {
     "article_slug": "best-tvs-worth-buying-uk-2026",
-    "last_attempt_date": "2026-11-21",
+    "last_attempt_date": "2026-12-14",
     "observations": [
       {
         "currency": "GBP",
@@ -9829,7 +9907,7 @@
   },
   "daily|uk|v1|366624077554|0": {
     "article_slug": "best-coffee-machines-worth-buying-uk-2026",
-    "last_attempt_date": "2026-11-21",
+    "last_attempt_date": "2026-12-14",
     "observations": [
       {
         "currency": "GBP",
@@ -9866,6 +9944,12 @@
         "date": "2026-11-21",
         "price": 64.99,
         "ts": "2026-11-21T03:53:43.950398+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-12-14",
+        "price": 69.99,
+        "ts": "2026-12-14T00:43:52.732421+00:00"
       }
     ],
     "title": "De'Longhi EC230.BK Ground Espresso Coffee Machine Maker Stilosa 1L 1100w Black",
@@ -9873,7 +9957,7 @@
   },
   "daily|uk|v1|366627390415|0": {
     "article_slug": "air-fryers-for-students-uk",
-    "last_attempt_date": "2026-11-21",
+    "last_attempt_date": "2026-12-14",
     "observations": [
       {
         "currency": "GBP",
@@ -9901,7 +9985,7 @@
   },
   "daily|uk|v1|366715779749|0": {
     "article_slug": "best-tvs-worth-buying-uk-2026",
-    "last_attempt_date": "2026-11-21",
+    "last_attempt_date": "2026-12-14",
     "observations": [
       {
         "currency": "GBP",
@@ -10143,7 +10227,7 @@
   },
   "daily|uk|v1|386118922277|0": {
     "article_slug": "best-security-cameras-worth-buying-uk",
-    "last_attempt_date": "2026-11-21",
+    "last_attempt_date": "2026-12-14",
     "observations": [
       {
         "currency": "GBP",
@@ -10180,6 +10264,12 @@
         "date": "2026-11-21",
         "price": 31.99,
         "ts": "2026-11-21T03:53:43.950398+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-12-14",
+        "price": 34.99,
+        "ts": "2026-12-14T00:43:52.732421+00:00"
       }
     ],
     "title": "ieGeek Outdoor 3MP Battery Security Camera Wireless WiFi CCTV System for Home,UK",
@@ -10301,7 +10391,7 @@
   },
   "daily|uk|v1|389741281452|0": {
     "article_slug": "best-cordless-vacuums-worth-buying-uk-2026",
-    "last_attempt_date": "2026-11-21",
+    "last_attempt_date": "2026-12-14",
     "observations": [
       {
         "currency": "GBP",
@@ -10314,14 +10404,20 @@
         "date": "2026-10-20",
         "price": 89.99,
         "ts": "2026-10-20T02:42:04.999207+01:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-12-14",
+        "price": 99.99,
+        "ts": "2026-12-14T00:43:52.732421+00:00"
       }
     ],
     "title": "Hoover Cordless Vacuum Cleaner Stick Hoover HF1 MAX EasyClean HF1M10H - 39401129",
-    "tracking_status": "unavailable"
+    "tracking_status": "active"
   },
   "daily|uk|v1|393244557000|0": {
     "article_slug": "best-coffee-machines-worth-buying-uk-2026",
-    "last_attempt_date": "2026-11-21",
+    "last_attempt_date": "2026-12-14",
     "observations": [
       {
         "currency": "GBP",
@@ -11205,6 +11301,20 @@
       }
     ],
     "title": "ieGeek Outdoor 360° Wireless Solar Security Camera Home Wifi Battery PTZ CCTV",
+    "tracking_status": "active"
+  },
+  "daily|uk|v1|800278311161|0": {
+    "article_slug": "best-dehumidifiers-worth-buying-uk-2026",
+    "last_attempt_date": "2026-12-14",
+    "observations": [
+      {
+        "currency": "GBP",
+        "date": "2026-12-14",
+        "price": 100.79,
+        "ts": "2026-12-14T00:44:05.041189+00:00"
+      }
+    ],
+    "title": "Princess Smart Dehumidifier Matt Black Removes Damp Mould Laundry Drying 12L/Day",
     "tracking_status": "active"
   },
   "daily|uk|v1|800484897301|0": {
@@ -13507,7 +13617,7 @@
   },
   "daily|us|v1|156278220095|0": {
     "article_slug": "best-soundbars-worth-buying-us-2026",
-    "last_attempt_date": "2026-11-20",
+    "last_attempt_date": "2026-12-14",
     "observations": [
       {
         "currency": "USD",
@@ -13517,11 +13627,11 @@
       }
     ],
     "title": "LG  Wireless 3.1.3ch Dolby Atmos Soundbar with Wireless Subwoofer",
-    "tracking_status": "active"
+    "tracking_status": "unavailable"
   },
   "daily|us|v1|157395706031|0": {
     "article_slug": "best-soundbars-worth-buying-us-2026",
-    "last_attempt_date": "2026-11-20",
+    "last_attempt_date": "2026-12-14",
     "observations": [
       {
         "currency": "USD",
@@ -13558,6 +13668,12 @@
         "date": "2026-11-20",
         "price": 366.0,
         "ts": "2026-11-20T03:57:07.244696+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-12-14",
+        "price": 366.0,
+        "ts": "2026-12-14T00:44:05.088095+00:00"
       }
     ],
     "title": "JBL Bar 500MK2 750W Peak 5.1-Ch Dolby Atmos Soundbar w/ Wireless Subwoofer",
@@ -13963,6 +14079,20 @@
       }
     ],
     "title": "Cuisinart Burr Grind & Brew 12 Cup Automatic Coffee Maker, Stainless 12 Cup, New",
+    "tracking_status": "active"
+  },
+  "daily|us|v1|166187733148|0": {
+    "article_slug": "best-security-cameras-worth-buying-us",
+    "last_attempt_date": "2026-12-14",
+    "observations": [
+      {
+        "currency": "USD",
+        "date": "2026-12-14",
+        "price": 39.99,
+        "ts": "2026-12-14T00:44:16.933207+00:00"
+      }
+    ],
+    "title": "ANRAN Wireless Solar Battery Powered Wifi Home Security Camera System Outdoor IR",
     "tracking_status": "active"
   },
   "daily|us|v1|166293611867|0": {
@@ -15185,7 +15315,7 @@
   },
   "daily|us|v1|187376950418|0": {
     "article_slug": "best-soundbars-worth-buying-us-2026",
-    "last_attempt_date": "2026-11-20",
+    "last_attempt_date": "2026-12-14",
     "observations": [
       {
         "currency": "USD",
@@ -15222,6 +15352,12 @@
         "date": "2026-11-20",
         "price": 298.0,
         "ts": "2026-11-20T03:57:07.244696+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-12-14",
+        "price": 298.0,
+        "ts": "2026-12-14T00:44:05.088095+00:00"
       }
     ],
     "title": "Samsung HW-Q600F Q-series 3.1.2 ch Soundbar w/ Wireless Subwoofer (2025)",
@@ -15615,7 +15751,7 @@
   },
   "daily|us|v1|189059999810|0": {
     "article_slug": "best-coffee-machines-worth-buying-us-2026",
-    "last_attempt_date": "2026-11-20",
+    "last_attempt_date": "2026-12-14",
     "observations": [
       {
         "currency": "USD",
@@ -15631,7 +15767,7 @@
       }
     ],
     "title": "OXO BREW 8-Cup Coffee Maker - Stainless Steel",
-    "tracking_status": "unavailable"
+    "tracking_status": "ended"
   },
   "daily|us|v1|191989294122|0": {
     "article_slug": "best-storage-bins-worth-buying-us-2026",
@@ -17281,7 +17417,7 @@
   },
   "daily|us|v1|227224642760|0": {
     "article_slug": "best-large-capacity-air-fryers-worth-buying-us",
-    "last_attempt_date": "2026-11-20",
+    "last_attempt_date": "2026-12-14",
     "observations": [
       {
         "currency": "USD",
@@ -17318,6 +17454,12 @@
         "date": "2026-11-20",
         "price": 169.49,
         "ts": "2026-11-20T03:56:55.490586+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-12-14",
+        "price": 186.01,
+        "ts": "2026-12-14T00:44:05.088095+00:00"
       }
     ],
     "title": "Nuwave Brio 15.5Qt Air Fryer Rotisserie Oven X-Large Family Size Powerful 1800W",
@@ -17575,7 +17717,7 @@
   },
   "daily|us|v1|236233132863|0": {
     "article_slug": "best-coffee-machines-worth-buying-us-2026",
-    "last_attempt_date": "2026-11-20",
+    "last_attempt_date": "2026-12-14",
     "observations": [
       {
         "currency": "USD",
@@ -17588,10 +17730,16 @@
         "date": "2026-10-08",
         "price": 59.99,
         "ts": "2026-10-08T03:39:00.480706+01:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-12-14",
+        "price": 59.99,
+        "ts": "2026-12-14T00:44:05.088095+00:00"
       }
     ],
     "title": "Nespresso Vertuo Pop+ Combination Espresso and Coffee Maker - Black/Gold (/RT...",
-    "tracking_status": "unavailable"
+    "tracking_status": "active"
   },
   "daily|us|v1|236334902375|0": {
     "article_slug": "best-luggage-worth-buying-us",
@@ -17709,13 +17857,19 @@
   },
   "daily|us|v1|236507877106|0": {
     "article_slug": "best-soundbars-worth-buying-us-2026",
-    "last_attempt_date": "2026-11-20",
+    "last_attempt_date": "2026-12-14",
     "observations": [
       {
         "currency": "USD",
         "date": "2026-11-20",
         "price": 128.99,
         "ts": "2026-11-20T03:57:07.244696+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-12-14",
+        "price": 128.99,
+        "ts": "2026-12-14T00:44:05.088095+00:00"
       }
     ],
     "title": "Samsung 2.1Ch Soundbar with Subwoofer Dolby Audio/DTS Virtual:X HW-B53CF/ZA",
@@ -17931,7 +18085,7 @@
   },
   "daily|us|v1|237056338989|0": {
     "article_slug": "approved-retailer-slow-cookers-us-2026-10-05",
-    "last_attempt_date": "2026-11-20",
+    "last_attempt_date": "2026-12-14",
     "observations": [
       {
         "currency": "USD",
@@ -18175,7 +18329,7 @@
   },
   "daily|us|v1|257583841598|0": {
     "article_slug": "best-slow-cookers-worth-buying-us",
-    "last_attempt_date": "2026-11-20",
+    "last_attempt_date": "2026-12-14",
     "observations": [
       {
         "currency": "USD",
@@ -18221,7 +18375,7 @@
   },
   "daily|us|v1|257721495284|0": {
     "article_slug": "best-cordless-vacuums-worth-buying-us-2026",
-    "last_attempt_date": "2026-11-20",
+    "last_attempt_date": "2026-12-14",
     "observations": [
       {
         "currency": "USD",
@@ -18309,7 +18463,7 @@
   },
   "daily|us|v1|266692431952|0": {
     "article_slug": "best-wireless-earbuds-worth-buying-us",
-    "last_attempt_date": "2026-11-20",
+    "last_attempt_date": "2026-12-14",
     "observations": [
       {
         "currency": "USD",
@@ -18346,6 +18500,12 @@
         "date": "2026-11-20",
         "price": 69.0,
         "ts": "2026-11-20T03:56:55.490586+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-12-14",
+        "price": 69.0,
+        "ts": "2026-12-14T00:44:05.088095+00:00"
       }
     ],
     "title": "STATUS Between 3ANC Wireless Earbuds (CERTIFIED REFURBISHED) - ONYX",
@@ -18447,7 +18607,7 @@
   },
   "daily|us|v1|267383770453|0": {
     "article_slug": "best-cordless-vacuums-worth-buying-us-2026",
-    "last_attempt_date": "2026-11-20",
+    "last_attempt_date": "2026-12-14",
     "observations": [
       {
         "currency": "USD",
@@ -18460,6 +18620,12 @@
         "date": "2026-11-20",
         "price": 82.36,
         "ts": "2026-11-20T14:55:56.800111+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-12-14",
+        "price": 96.9,
+        "ts": "2026-12-14T00:44:05.088095+00:00"
       }
     ],
     "title": "VEVOR Cordless Vacuum Cleaner 40KPA Max Suction for Animal Hair Carpet Hardwood",
@@ -18745,7 +18911,7 @@
   },
   "daily|us|v1|277719757635|0": {
     "article_slug": "best-cordless-vacuums-worth-buying-us-2026",
-    "last_attempt_date": "2026-11-20",
+    "last_attempt_date": "2026-12-14",
     "observations": [
       {
         "currency": "USD",
@@ -18785,7 +18951,7 @@
       }
     ],
     "title": "Dyson Outsize Plus Extra Cordless Vacuum Cleaner | Nickel | Refurbished",
-    "tracking_status": "active"
+    "tracking_status": "unavailable"
   },
   "daily|us|v1|277813381542|2560776369869": {
     "article_slug": "best-ssds-worth-buying-us-2026",
@@ -18821,7 +18987,7 @@
   },
   "daily|us|v1|277970132863|0": {
     "article_slug": "best-cordless-vacuums-worth-buying-us-2026",
-    "last_attempt_date": "2026-11-20",
+    "last_attempt_date": "2026-12-14",
     "observations": [
       {
         "currency": "USD",
@@ -18995,7 +19161,7 @@
   },
   "daily|us|v1|286800588710|0": {
     "article_slug": "best-lawn-mowers-worth-buying-us",
-    "last_attempt_date": "2026-11-20",
+    "last_attempt_date": "2026-12-14",
     "observations": [
       {
         "currency": "USD",
@@ -19014,6 +19180,12 @@
         "date": "2026-11-20",
         "price": 249.99,
         "ts": "2026-11-20T03:56:55.490586+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-12-14",
+        "price": 279.99,
+        "ts": "2026-12-14T00:44:05.088095+00:00"
       }
     ],
     "title": "Worx Nitro 40V 16\" Cordless Push Lawn Mower with Brushless Motor (WG737)",
@@ -19021,7 +19193,7 @@
   },
   "daily|us|v1|286971931684|0": {
     "article_slug": "best-car-phone-mounts-worth-buying-us",
-    "last_attempt_date": "2026-11-20",
+    "last_attempt_date": "2026-12-14",
     "observations": [
       {
         "currency": "USD",
@@ -19034,6 +19206,12 @@
         "date": "2026-11-20",
         "price": 9.9,
         "ts": "2026-11-20T03:56:55.490586+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-12-14",
+        "price": 9.9,
+        "ts": "2026-12-14T00:44:05.088095+00:00"
       }
     ],
     "title": "Car Windshield 14'' Long Mount Holder Suction Cup Gooseneck 360°Cell Phone Stand",
@@ -19817,7 +19995,7 @@
   },
   "daily|us|v1|307241313558|0": {
     "article_slug": "best-cordless-vacuums-worth-buying-us-2026",
-    "last_attempt_date": "2026-11-20",
+    "last_attempt_date": "2026-12-14",
     "observations": [
       {
         "currency": "USD",
@@ -19833,7 +20011,7 @@
       }
     ],
     "title": "Black & Decker Powerseries 20V Cordless Stick Vacuum Cleaner BHFEA520J New",
-    "tracking_status": "active"
+    "tracking_status": "ended"
   },
   "daily|us|v1|307250020370|0": {
     "article_slug": "air-fryers-for-students-us",
@@ -20694,6 +20872,20 @@
     ],
     "title": "Tomeem Food Processor 600W, 12 Cup, Chop, Puree, Slice, Shred & Knead Dough",
     "tracking_status": "unavailable"
+  },
+  "daily|us|v1|318125700376|0": {
+    "article_slug": "best-security-cameras-worth-buying-us",
+    "last_attempt_date": "2026-12-14",
+    "observations": [
+      {
+        "currency": "USD",
+        "date": "2026-12-14",
+        "price": 55.92,
+        "ts": "2026-12-14T00:44:16.933207+00:00"
+      }
+    ],
+    "title": "4-Pack 2.4G WiFi 3MP Security Camera System Smart Outdoor Color Night Vision",
+    "tracking_status": "active"
   },
   "daily|us|v1|318181056019|616724865540": {
     "article_slug": "best-air-fryers-worth-buying-us-2026",
@@ -23061,7 +23253,7 @@
   },
   "daily|us|v1|366815138530|0": {
     "article_slug": "best-ssds-worth-buying-us-2026",
-    "last_attempt_date": "2026-11-20",
+    "last_attempt_date": "2026-12-14",
     "observations": [
       {
         "currency": "USD",
@@ -23071,7 +23263,7 @@
       }
     ],
     "title": "Crucial MX500 500GB 2.5\" SATA III Internal SSD Drive CT500MX500SSD1",
-    "tracking_status": "active"
+    "tracking_status": "ended"
   },
   "daily|us|v1|374274658971|0": {
     "article_slug": "best-carpet-cleaners-worth-buying-us",
@@ -23953,7 +24145,7 @@
   },
   "daily|us|v1|391950862594|0": {
     "article_slug": "best-security-cameras-worth-buying-us",
-    "last_attempt_date": "2026-11-20",
+    "last_attempt_date": "2026-12-14",
     "observations": [
       {
         "currency": "USD",
@@ -23984,6 +24176,12 @@
         "date": "2026-11-20",
         "price": 62.99,
         "ts": "2026-11-20T03:56:55.490586+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-12-14",
+        "price": 64.99,
+        "ts": "2026-12-14T00:44:05.088095+00:00"
       }
     ],
     "title": "ANRAN Home Security Camera System Solar Panel 360° PTZ Wireless 5MP Outdoor IP65",
@@ -24179,7 +24377,7 @@
   },
   "daily|us|v1|396302962904|0": {
     "article_slug": "best-slow-cookers-worth-buying-us",
-    "last_attempt_date": "2026-11-20",
+    "last_attempt_date": "2026-12-14",
     "observations": [
       {
         "currency": "USD",
@@ -24222,6 +24420,12 @@
         "date": "2026-11-20",
         "price": 90.99,
         "ts": "2026-11-20T03:56:55.490586+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-12-14",
+        "price": 89.99,
+        "ts": "2026-12-14T00:44:05.088095+00:00"
       }
     ],
     "title": "Inkbird Slow Cooker Sous Vide Machine ISV-300W WiFi Food Saver Vacuum Sealer Dry",
@@ -25315,6 +25519,20 @@
     "title": "Portable Heavy Duty 12V 150PSI Car Tyre Auto Tire Inflator Pump Air Compressor",
     "tracking_status": "active"
   },
+  "daily|us|v1|407267053131|0": {
+    "article_slug": "best-security-cameras-worth-buying-us",
+    "last_attempt_date": "2026-12-14",
+    "observations": [
+      {
+        "currency": "USD",
+        "date": "2026-12-14",
+        "price": 45.49,
+        "ts": "2026-12-14T00:44:16.933207+00:00"
+      }
+    ],
+    "title": "Reolink RLC-520A 5MP PoE Outdoor Security Camera Smart Detection Night Vision",
+    "tracking_status": "active"
+  },
   "daily|us|v1|407300581202|0": {
     "article_slug": "affordable-homeware-for-students-us",
     "last_attempt_date": "2026-12-07",
@@ -25749,6 +25967,20 @@
       }
     ],
     "title": "6-Piece Weighted Bendable Adaptive Utensil Set for Hand Tremors Grey",
+    "tracking_status": "active"
+  },
+  "daily|us|v1|860096634096|0": {
+    "article_slug": "best-security-cameras-worth-buying-us",
+    "last_attempt_date": "2026-12-14",
+    "observations": [
+      {
+        "currency": "USD",
+        "date": "2026-12-14",
+        "price": 46.99,
+        "ts": "2026-12-14T00:44:16.933207+00:00"
+      }
+    ],
+    "title": "4-Pack Wireless 5G WiFi Security Camera System Smart Outdoor Night Vision 1080P",
     "tracking_status": "active"
   },
   "daily|us|v1|860148024623|0": {
