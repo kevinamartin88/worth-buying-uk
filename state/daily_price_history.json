@@ -77,7 +77,7 @@
   },
   "daily|uk|v1|115918707795|0": {
     "article_slug": "best-mesh-wifi-worth-buying-uk",
-    "last_attempt_date": "2026-11-22",
+    "last_attempt_date": "2026-12-16",
     "observations": [
       {
         "currency": "GBP",
@@ -96,6 +96,12 @@
         "date": "2026-11-22",
         "price": 39.95,
         "ts": "2026-11-22T02:58:52.824813+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-12-16",
+        "price": 39.95,
+        "ts": "2026-12-16T00:34:05.108090+00:00"
       }
     ],
     "title": "Google Nest Wi-Fi Router | GA00595 | Mesh Wifi system | White",
@@ -167,7 +173,7 @@
   },
   "daily|uk|v1|117218276686|0": {
     "article_slug": "best-tablets-worth-buying-uk",
-    "last_attempt_date": "2026-11-22",
+    "last_attempt_date": "2026-12-16",
     "observations": [
       {
         "currency": "GBP",
@@ -181,7 +187,7 @@
   },
   "daily|uk|v1|117221169668|0": {
     "article_slug": "best-tvs-worth-buying-uk-2026",
-    "last_attempt_date": "2026-11-22",
+    "last_attempt_date": "2026-12-16",
     "observations": [
       {
         "currency": "GBP",
@@ -227,7 +233,7 @@
       }
     ],
     "title": "TCL 50V6D-UK 50 Inch LED 4K Ultra HD Smart TV Bluetooth WiFi",
-    "tracking_status": "active"
+    "tracking_status": "unavailable"
   },
   "daily|uk|v1|117371553299|0": {
     "article_slug": "best-tvs-worth-buying-uk-2026",
@@ -641,7 +647,7 @@
   },
   "daily|uk|v1|127542080313|0": {
     "article_slug": "best-mesh-wifi-worth-buying-uk",
-    "last_attempt_date": "2026-11-22",
+    "last_attempt_date": "2026-12-16",
     "observations": [
       {
         "currency": "GBP",
@@ -660,6 +666,12 @@
         "date": "2026-11-22",
         "price": 249.88,
         "ts": "2026-11-22T02:58:52.824813+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-12-16",
+        "price": 249.88,
+        "ts": "2026-12-16T00:34:05.108090+00:00"
       }
     ],
     "title": "Linksys Velop Pro 6E Tri-Band Mesh WiFi System 3 Pack AXE5400 Large Area Coverag",
@@ -825,13 +837,19 @@
   },
   "daily|uk|v1|127866000689|429066860212": {
     "article_slug": "best-non-slip-hangers-worth-buying-uk-2026-daily-2026-11-22",
-    "last_attempt_date": "2026-11-22",
+    "last_attempt_date": "2026-12-16",
     "observations": [
       {
         "currency": "GBP",
         "date": "2026-11-22",
         "price": 8.29,
         "ts": "2026-11-22T02:59:04.231080+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-12-16",
+        "price": 8.29,
+        "ts": "2026-12-16T00:34:05.108090+00:00"
       }
     ],
     "title": "5/10Pc Strong Metal Stainless Steel Hangers Heavy Duty Coat Hanger Non Slip 42cm",
@@ -3277,13 +3295,19 @@
   },
   "daily|uk|v1|168129955343|467729058528": {
     "article_slug": "best-non-slip-hangers-worth-buying-uk-2026-daily-2026-11-22",
-    "last_attempt_date": "2026-11-22",
+    "last_attempt_date": "2026-12-16",
     "observations": [
       {
         "currency": "GBP",
         "date": "2026-11-22",
         "price": 9.99,
         "ts": "2026-11-22T02:59:04.231080+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-12-16",
+        "price": 8.99,
+        "ts": "2026-12-16T00:34:05.108090+00:00"
       }
     ],
     "title": "40PCS Non Slip Strong Metal Clip Hangers Chrome Clothes Trouser Coat Skirt Rack",
@@ -4531,7 +4555,7 @@
   },
   "daily|uk|v1|205670257977|0": {
     "article_slug": "best-gaming-headsets-worth-buying-uk",
-    "last_attempt_date": "2026-11-22",
+    "last_attempt_date": "2026-12-16",
     "observations": [
       {
         "currency": "GBP",
@@ -4556,6 +4580,12 @@
         "date": "2026-11-22",
         "price": 169.0,
         "ts": "2026-11-22T02:58:52.824813+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-12-16",
+        "price": 169.0,
+        "ts": "2026-12-16T00:34:05.108090+00:00"
       }
     ],
     "title": "Steelseries Arctis Nova Pro Wireless Gaming Headset PS5 PC Switch + Base Station",
@@ -4563,7 +4593,7 @@
   },
   "daily|uk|v1|205820662263|0": {
     "article_slug": "best-gaming-headsets-worth-buying-uk",
-    "last_attempt_date": "2026-11-22",
+    "last_attempt_date": "2026-12-16",
     "observations": [
       {
         "currency": "GBP",
@@ -4588,6 +4618,12 @@
         "date": "2026-11-22",
         "price": 72.99,
         "ts": "2026-11-22T02:58:52.824813+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-12-16",
+        "price": 72.99,
+        "ts": "2026-12-16T00:34:05.108090+00:00"
       }
     ],
     "title": "SteelSeries Arctis Nova 5 Wireless Gaming Headset for PS5 PS4 PC Switch Mobile",
@@ -4639,7 +4675,7 @@
   },
   "daily|uk|v1|206080495925|0": {
     "article_slug": "best-gaming-headsets-worth-buying-uk",
-    "last_attempt_date": "2026-11-22",
+    "last_attempt_date": "2026-12-16",
     "observations": [
       {
         "currency": "GBP",
@@ -4664,6 +4700,12 @@
         "date": "2026-11-22",
         "price": 75.99,
         "ts": "2026-11-22T02:58:52.824813+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-12-16",
+        "price": 75.99,
+        "ts": "2026-12-16T00:34:05.108090+00:00"
       }
     ],
     "title": "Razer Kraken V4 Wireless Gaming Headset RGB THX Spatial Audio Black PC PS5",
@@ -5627,7 +5669,7 @@
   },
   "daily|uk|v1|256601164566|0": {
     "article_slug": "best-mesh-wifi-worth-buying-uk",
-    "last_attempt_date": "2026-11-22",
+    "last_attempt_date": "2026-12-16",
     "observations": [
       {
         "currency": "GBP",
@@ -5649,7 +5691,7 @@
       }
     ],
     "title": "TP-Link Deco BE8 19 Gbps Tri-Band WiFi 7 Whole Home Mesh System 10 Gbps 2 pack",
-    "tracking_status": "active"
+    "tracking_status": "unavailable"
   },
   "daily|uk|v1|256611252644|0": {
     "article_slug": "best-slow-cookers-worth-buying-uk",
@@ -5857,13 +5899,19 @@
   },
   "daily|uk|v1|257222509735|0": {
     "article_slug": "best-non-slip-hangers-worth-buying-uk-2026-daily-2026-11-22",
-    "last_attempt_date": "2026-11-22",
+    "last_attempt_date": "2026-12-16",
     "observations": [
       {
         "currency": "GBP",
         "date": "2026-11-22",
         "price": 15.29,
         "ts": "2026-11-22T02:59:04.231080+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-12-16",
+        "price": 16.99,
+        "ts": "2026-12-16T00:34:05.108090+00:00"
       }
     ],
     "title": "Dyzi 20-Pack Natural Wooden Clothes Hangers with Non-Slip Bar",
@@ -6683,7 +6731,7 @@
   },
   "daily|uk|v1|278080827909|0": {
     "article_slug": "best-air-purifiers-worth-buying-uk",
-    "last_attempt_date": "2026-11-22",
+    "last_attempt_date": "2026-12-16",
     "observations": [
       {
         "currency": "GBP",
@@ -6732,6 +6780,12 @@
         "date": "2026-11-22",
         "price": 59.99,
         "ts": "2026-11-22T02:58:52.824813+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-12-16",
+        "price": 59.99,
+        "ts": "2026-12-16T00:34:05.108090+00:00"
       }
     ],
     "title": "Philips GoPure In-Car Air Purifier GP5212 New & Boxed",
@@ -6739,7 +6793,7 @@
   },
   "daily|uk|v1|278081309946|0": {
     "article_slug": "best-large-capacity-air-fryers-worth-buying-uk",
-    "last_attempt_date": "2026-11-22",
+    "last_attempt_date": "2026-12-16",
     "observations": [
       {
         "currency": "GBP",
@@ -6788,6 +6842,12 @@
         "date": "2026-11-22",
         "price": 64.99,
         "ts": "2026-11-22T02:58:52.824813+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-12-16",
+        "price": 64.99,
+        "ts": "2026-12-16T00:34:05.108090+00:00"
       }
     ],
     "title": "VonShef Air Fryer 6L - Large Family Size, Nordic Design with Timer - Fika Range",
@@ -6929,7 +6989,7 @@
   },
   "daily|uk|v1|286809554532|0": {
     "article_slug": "best-cordless-drills-worth-buying-uk",
-    "last_attempt_date": "2026-11-22",
+    "last_attempt_date": "2026-12-16",
     "observations": [
       {
         "currency": "GBP",
@@ -6960,6 +7020,12 @@
         "date": "2026-11-22",
         "price": 27.99,
         "ts": "2026-11-22T02:58:52.824813+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-12-16",
+        "price": 27.99,
+        "ts": "2026-12-16T00:34:05.108090+00:00"
       }
     ],
     "title": "48V Cordless Drill Driver Kit 2 Speed w/ 2x2.0ah Battery Charger & Case - Orange",
@@ -7127,7 +7193,7 @@
   },
   "daily|uk|v1|287317176472|0": {
     "article_slug": "best-large-capacity-air-fryers-worth-buying-uk",
-    "last_attempt_date": "2026-11-22",
+    "last_attempt_date": "2026-12-16",
     "observations": [
       {
         "currency": "GBP",
@@ -7170,6 +7236,12 @@
         "date": "2026-11-22",
         "price": 64.99,
         "ts": "2026-11-22T02:58:52.824813+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-12-16",
+        "price": 64.99,
+        "ts": "2026-12-16T00:34:05.108090+00:00"
       }
     ],
     "title": "VonShef Air Fryer 6L - Large Family Size, 10-in-1, Healthy Cooking - Fika Range",
@@ -7197,13 +7269,19 @@
   },
   "daily|uk|v1|287484978694|589396533762": {
     "article_slug": "best-non-slip-hangers-worth-buying-uk-2026-daily-2026-11-22",
-    "last_attempt_date": "2026-11-22",
+    "last_attempt_date": "2026-12-16",
     "observations": [
       {
         "currency": "GBP",
         "date": "2026-11-22",
         "price": 55.57,
         "ts": "2026-11-22T02:59:04.231080+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-12-16",
+        "price": 58.49,
+        "ts": "2026-12-16T00:34:05.108090+00:00"
       }
     ],
     "title": "Non Slip Metal Clothes Hangers Heavy Duty Wardrobe Coat Clothes Drying Hanger",
@@ -7421,7 +7499,7 @@
   },
   "daily|uk|v1|296936293078|594677298569": {
     "article_slug": "best-air-purifiers-worth-buying-uk",
-    "last_attempt_date": "2026-11-22",
+    "last_attempt_date": "2026-12-16",
     "observations": [
       {
         "currency": "GBP",
@@ -7470,6 +7548,12 @@
         "date": "2026-11-22",
         "price": 49.99,
         "ts": "2026-11-22T02:58:52.824813+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-12-16",
+        "price": 49.99,
+        "ts": "2026-12-16T00:34:05.108090+00:00"
       }
     ],
     "title": "Medify Air Purifier MA-25 Includes True Hepa Filter Black Nightlight In Black",
@@ -7687,6 +7771,20 @@
     "title": "Strong Car Vacuum Cleaner Blower Cordless Strong Suction Handheld Cleaning Home",
     "tracking_status": "ended"
   },
+  "daily|uk|v1|298737809378|0": {
+    "article_slug": "best-tvs-worth-buying-uk-2026",
+    "last_attempt_date": "2026-12-16",
+    "observations": [
+      {
+        "currency": "GBP",
+        "date": "2026-12-16",
+        "price": 179.69,
+        "ts": "2026-12-16T00:34:18.345738+00:00"
+      }
+    ],
+    "title": "LG 50\" 50UR73006LA Smart 4K UHD HDR10 LED TV {Screen Lines/Missing Stand}",
+    "tracking_status": "active"
+  },
   "daily|uk|v1|298739739128|0": {
     "article_slug": "prime-big-deal-days-ssds-uk-2026",
     "last_attempt_date": "2026-10-18",
@@ -7749,7 +7847,7 @@
   },
   "daily|uk|v1|305902341598|0": {
     "article_slug": "best-cordless-drills-worth-buying-uk",
-    "last_attempt_date": "2026-11-22",
+    "last_attempt_date": "2026-12-16",
     "observations": [
       {
         "currency": "GBP",
@@ -7780,6 +7878,12 @@
         "date": "2026-11-22",
         "price": 27.99,
         "ts": "2026-11-22T02:58:52.824813+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-12-16",
+        "price": 27.99,
+        "ts": "2026-12-16T00:34:05.108090+00:00"
       }
     ],
     "title": "48V Cordless Drill Combi Driver High Power Electric Screwdriver Set 2 Battery",
@@ -8039,7 +8143,7 @@
   },
   "daily|uk|v1|316959523090|0": {
     "article_slug": "best-large-capacity-air-fryers-worth-buying-uk",
-    "last_attempt_date": "2026-11-22",
+    "last_attempt_date": "2026-12-16",
     "observations": [
       {
         "currency": "GBP",
@@ -8085,7 +8189,7 @@
       }
     ],
     "title": "Air Fryer Oven Combi, Rotisserie and Grill, Large Family Size 12L with 16 Pre-Se",
-    "tracking_status": "active"
+    "tracking_status": "unavailable"
   },
   "daily|uk|v1|317790542952|0": {
     "article_slug": "best-hedge-trimmers-worth-buying-uk",
@@ -9305,6 +9409,20 @@
     "title": "11L Double Stack Air Fryer, Family Size Digital with 2x5.5L Baskets Cook",
     "tracking_status": "active"
   },
+  "daily|uk|v1|358722016415|0": {
+    "article_slug": "best-tvs-worth-buying-uk-2026",
+    "last_attempt_date": "2026-12-16",
+    "observations": [
+      {
+        "currency": "GBP",
+        "date": "2026-12-16",
+        "price": 233.3,
+        "ts": "2026-12-16T00:34:18.345738+00:00"
+      }
+    ],
+    "title": "LG QNED72 43\" QNED AI 4K HDR Smart TV 2026 - REFURB-A",
+    "tracking_status": "active"
+  },
   "daily|uk|v1|358833944989|0": {
     "article_slug": "best-tvs-worth-buying-uk-2026",
     "last_attempt_date": "2026-11-19",
@@ -9997,6 +10115,20 @@
     "title": "LG 50 Inch Smart TV 4K 50NU8E0B3LA UHD HDR LED Nano AI TV Black",
     "tracking_status": "unavailable"
   },
+  "daily|uk|v1|366814011995|0": {
+    "article_slug": "best-tvs-worth-buying-uk-2026",
+    "last_attempt_date": "2026-12-16",
+    "observations": [
+      {
+        "currency": "GBP",
+        "date": "2026-12-16",
+        "price": 260.49,
+        "ts": "2026-12-16T00:34:18.345738+00:00"
+      }
+    ],
+    "title": "Samsung Smart TV 43 Inch 4K UE43M70HAKXXU Ultra HD HDR Mini LED TV Black",
+    "tracking_status": "active"
+  },
   "daily|uk|v1|373893463577|0": {
     "article_slug": "best-carpet-cleaners-worth-buying-uk",
     "last_attempt_date": "2026-12-07",
@@ -10389,6 +10521,20 @@
     "title": "ieGeek Doorbell Camera Wireless, No Monthly Fee,WiFi Video Doorbell,SD Card,UK",
     "tracking_status": "active"
   },
+  "daily|uk|v1|389284975403|0": {
+    "article_slug": "best-tvs-worth-buying-uk-2026",
+    "last_attempt_date": "2026-12-16",
+    "observations": [
+      {
+        "currency": "GBP",
+        "date": "2026-12-16",
+        "price": 229.99,
+        "ts": "2026-12-16T00:34:18.345738+00:00"
+      }
+    ],
+    "title": "Polaroid P50URF1315U 50 Inch Smart TV Roku 4K Ultra HD LED UHD Ultra Slim Frame",
+    "tracking_status": "active"
+  },
   "daily|uk|v1|389741281452|0": {
     "article_slug": "best-cordless-vacuums-worth-buying-uk-2026",
     "last_attempt_date": "2026-12-14",
@@ -10675,7 +10821,7 @@
   },
   "daily|uk|v1|397746603338|0": {
     "article_slug": "best-security-cameras-worth-buying-uk",
-    "last_attempt_date": "2026-11-21",
+    "last_attempt_date": "2026-12-16",
     "observations": [
       {
         "currency": "GBP",
@@ -10712,6 +10858,12 @@
         "date": "2026-11-21",
         "price": 31.99,
         "ts": "2026-11-21T03:53:43.950398+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-12-16",
+        "price": 31.99,
+        "ts": "2026-12-16T00:34:05.108090+00:00"
       }
     ],
     "title": "Iegeek 5MP Indoor Home Security Camera 2.4 / 5GHz Night Vision 360 PTZ SC1 2PCS",
@@ -11901,7 +12053,7 @@
   },
   "daily|us|v1|115616630395|417139470690": {
     "article_slug": "best-air-fryers-worth-buying-us-2026",
-    "last_attempt_date": "2026-11-21",
+    "last_attempt_date": "2026-12-16",
     "observations": [
       {
         "currency": "USD",
@@ -11944,6 +12096,12 @@
         "date": "2026-11-21",
         "price": 29.99,
         "ts": "2026-11-21T21:30:03.641553+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-12-16",
+        "price": 29.99,
+        "ts": "2026-12-16T00:34:18.402573+00:00"
       }
     ],
     "title": "UTEN Air Fryer XXL 1700W 4.2QT/5.8QT/6.9QT Oven Hot Electric Air Fryer Cooker US",
@@ -11951,7 +12109,7 @@
   },
   "daily|us|v1|115616630395|417139470691": {
     "article_slug": "best-air-fryers-worth-buying-us-2026",
-    "last_attempt_date": "2026-11-21",
+    "last_attempt_date": "2026-12-16",
     "observations": [
       {
         "currency": "USD",
@@ -11994,6 +12152,12 @@
         "date": "2026-11-21",
         "price": 40.84,
         "ts": "2026-11-21T21:30:03.641553+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-12-16",
+        "price": 40.84,
+        "ts": "2026-12-16T00:34:18.402573+00:00"
       }
     ],
     "title": "UTEN Air Fryer XXL 1700W 4.2QT/5.8QT/6.9QT Oven Hot Electric Air Fryer Cooker US",
@@ -12027,7 +12191,7 @@
   },
   "daily|us|v1|117526285709|0": {
     "article_slug": "best-ssds-worth-buying-us-2026",
-    "last_attempt_date": "2026-11-21",
+    "last_attempt_date": "2026-12-16",
     "observations": [
       {
         "currency": "USD",
@@ -12043,11 +12207,11 @@
       }
     ],
     "title": "Samsung 860 PRO 512GB 2.5\" SATA SSD MZ-76P512 - 91% Health",
-    "tracking_status": "active"
+    "tracking_status": "unavailable"
   },
   "daily|us|v1|126785282007|0": {
     "article_slug": "air-fryers-for-students-us",
-    "last_attempt_date": "2026-11-21",
+    "last_attempt_date": "2026-12-16",
     "observations": [
       {
         "currency": "USD",
@@ -12084,6 +12248,12 @@
         "date": "2026-11-21",
         "price": 31.76,
         "ts": "2026-11-21T21:30:03.641553+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-12-16",
+        "price": 31.76,
+        "ts": "2026-12-16T00:34:18.402573+00:00"
       }
     ],
     "title": "Uten 4.2Qt Electric Air Fryer XL Large Capacity with Timer & Temperature Control",
@@ -12225,7 +12395,7 @@
   },
   "daily|us|v1|128021889205|0": {
     "article_slug": "best-large-capacity-air-fryers-worth-buying-us",
-    "last_attempt_date": "2026-11-21",
+    "last_attempt_date": "2026-12-16",
     "observations": [
       {
         "currency": "USD",
@@ -12271,7 +12441,7 @@
       }
     ],
     "title": "Effortless 10.2 QT Air Fryer - 1700W, Stain Resistant, Family-Friendly Design",
-    "tracking_status": "active"
+    "tracking_status": "unavailable"
   },
   "daily|us|v1|128110620411|0": {
     "article_slug": "air-fryers-for-students-us",
@@ -12307,7 +12477,7 @@
   },
   "daily|us|v1|128116695179|0": {
     "article_slug": "best-ssds-worth-buying-us-2026",
-    "last_attempt_date": "2026-11-21",
+    "last_attempt_date": "2026-12-16",
     "observations": [
       {
         "currency": "USD",
@@ -12395,7 +12565,7 @@
   },
   "daily|us|v1|135030277743|0": {
     "article_slug": "best-lawn-mowers-worth-buying-us",
-    "last_attempt_date": "2026-11-21",
+    "last_attempt_date": "2026-12-16",
     "observations": [
       {
         "currency": "USD",
@@ -12414,6 +12584,12 @@
         "date": "2026-11-21",
         "price": 104.99,
         "ts": "2026-11-21T21:30:03.641553+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-12-16",
+        "price": 119.99,
+        "ts": "2026-12-16T00:34:18.402573+00:00"
       }
     ],
     "title": "LawnMaster MEB1114K Electric Corded Lawn Mower 15-Inch 11AMP",
@@ -12719,7 +12895,7 @@
   },
   "daily|us|v1|136009238820|0": {
     "article_slug": "best-wifi-routers-worth-buying-us",
-    "last_attempt_date": "2026-11-21",
+    "last_attempt_date": "2026-12-16",
     "observations": [
       {
         "currency": "USD",
@@ -12738,6 +12914,12 @@
         "date": "2026-11-21",
         "price": 129.99,
         "ts": "2026-11-21T21:30:03.641553+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-12-16",
+        "price": 159.99,
+        "ts": "2026-12-16T00:34:18.402573+00:00"
       }
     ],
     "title": "NETGEAR RS300-100NAR Nighthawk RS300 WiFi 7 Router, Black-Certified Refurbished",
@@ -14259,7 +14441,7 @@
   },
   "daily|us|v1|167017878525|0": {
     "article_slug": "best-gaming-headsets-worth-buying-us",
-    "last_attempt_date": "2026-11-21",
+    "last_attempt_date": "2026-12-16",
     "observations": [
       {
         "currency": "USD",
@@ -14284,6 +14466,12 @@
         "date": "2026-11-21",
         "price": 99.16,
         "ts": "2026-11-21T03:54:04.708043+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-12-16",
+        "price": 99.99,
+        "ts": "2026-12-16T00:34:18.402573+00:00"
       }
     ],
     "title": "HEADSET-PRO X 2 LIGHTSPEED Wireless Gaming Headset-WHITE-2.4GHZ- 981-001268",
@@ -14291,7 +14479,7 @@
   },
   "daily|us|v1|167017920270|0": {
     "article_slug": "best-gaming-headsets-worth-buying-us",
-    "last_attempt_date": "2026-11-21",
+    "last_attempt_date": "2026-12-16",
     "observations": [
       {
         "currency": "USD",
@@ -14316,6 +14504,12 @@
         "date": "2026-11-21",
         "price": 75.0,
         "ts": "2026-11-21T03:54:04.708043+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-12-16",
+        "price": 75.0,
+        "ts": "2026-12-16T00:34:18.402573+00:00"
       }
     ],
     "title": "Logitech - G PRO X Wireless Gaming Headset for PC - Black",
@@ -14425,13 +14619,19 @@
   },
   "daily|us|v1|167192715223|0": {
     "article_slug": "best-gaming-headsets-worth-buying-us",
-    "last_attempt_date": "2026-11-21",
+    "last_attempt_date": "2026-12-16",
     "observations": [
       {
         "currency": "USD",
         "date": "2026-11-21",
         "price": 171.0,
         "ts": "2026-11-21T03:54:04.708043+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-12-16",
+        "price": 162.0,
+        "ts": "2026-12-16T00:34:18.402573+00:00"
       }
     ],
     "title": "Logitech Astro A50 X LIGHTSPEED Wireless Gaming Headset Base Black",
@@ -16748,6 +16948,20 @@
     ],
     "title": "Shark - Pet Cordless Stick Vacuum with XL Dust Cup, LED Headlights, Up to 40 ...",
     "tracking_status": "unavailable"
+  },
+  "daily|us|v1|206332514716|0": {
+    "article_slug": "best-video-doorbells-worth-buying-us",
+    "last_attempt_date": "2026-12-16",
+    "observations": [
+      {
+        "currency": "USD",
+        "date": "2026-12-16",
+        "price": 52.0,
+        "ts": "2026-12-16T00:34:31.987700+00:00"
+      }
+    ],
+    "title": "Tapo D210 2K Wireless Video Doorbell w Chime Audio Night Vision",
+    "tracking_status": "active"
   },
   "daily|us|v1|206374590891|0": {
     "article_slug": "best-slow-cookers-worth-buying-us",
@@ -23627,6 +23841,20 @@
     "title": "Soundcore P30i Wireless Earbuds Smart Noise Cancelling Headphones 2-in-1 Case",
     "tracking_status": "active"
   },
+  "daily|us|v1|384518661049|0": {
+    "article_slug": "best-video-doorbells-worth-buying-us",
+    "last_attempt_date": "2026-12-16",
+    "observations": [
+      {
+        "currency": "USD",
+        "date": "2026-12-16",
+        "price": 49.99,
+        "ts": "2026-12-16T00:34:31.987700+00:00"
+      }
+    ],
+    "title": "eufy Wi-Fi Wireless Video Doorbell C30 2K Security Camera Smart Doorbell",
+    "tracking_status": "active"
+  },
   "daily|us|v1|385196485739|0": {
     "article_slug": "best-robot-vacuum-cleaners-worth-buying-us-2026",
     "last_attempt_date": "2026-11-25",
@@ -23779,6 +24007,20 @@
       }
     ],
     "title": "eufy Video Doorbell Camera C31 2K FHD Security Phone Door Ring Intercom |Refurb",
+    "tracking_status": "active"
+  },
+  "daily|us|v1|386321792903|0": {
+    "article_slug": "best-video-doorbells-worth-buying-us",
+    "last_attempt_date": "2026-12-16",
+    "observations": [
+      {
+        "currency": "USD",
+        "date": "2026-12-16",
+        "price": 89.99,
+        "ts": "2026-12-16T00:34:31.987700+00:00"
+      }
+    ],
+    "title": "eufy E340 Security Video Doorbell 2K HD Dual Cameras with Delivery Guard |Refurb",
     "tracking_status": "active"
   },
   "daily|us|v1|386950187492|0": {
@@ -24062,6 +24304,20 @@
     ],
     "title": "eufy Video Doorbell Add-On Chime Indoor Chime For eufy Doorbell E340/C30/C31",
     "tracking_status": "unavailable"
+  },
+  "daily|us|v1|389725502541|0": {
+    "article_slug": "best-video-doorbells-worth-buying-us",
+    "last_attempt_date": "2026-12-16",
+    "observations": [
+      {
+        "currency": "USD",
+        "date": "2026-12-16",
+        "price": 112.49,
+        "ts": "2026-12-16T00:34:31.987700+00:00"
+      }
+    ],
+    "title": "eufy Video Doorbell Dual Cameras E340 With Chime 2K Full HD Color Night  |Refurb",
+    "tracking_status": "active"
   },
   "daily|us|v1|389765280109|0": {
     "article_slug": "best-air-fryers-worth-buying-us-2026",
@@ -24567,7 +24823,7 @@
   },
   "daily|us|v1|397238692452|0": {
     "article_slug": "best-coffee-machines-worth-buying-us-2026",
-    "last_attempt_date": "2026-11-20",
+    "last_attempt_date": "2026-12-16",
     "observations": [
       {
         "currency": "USD",
@@ -24604,6 +24860,12 @@
         "date": "2026-11-20",
         "price": 59.99,
         "ts": "2026-11-20T03:56:55.490586+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-12-16",
+        "price": 59.99,
+        "ts": "2026-12-16T00:34:18.402573+00:00"
       }
     ],
     "title": "Keurig K-Express Single Serve 3 Brew size 42oz Black Coffee Maker",
@@ -24655,7 +24917,7 @@
   },
   "daily|us|v1|397763230185|666088884753": {
     "article_slug": "best-air-fryers-worth-buying-us-2026",
-    "last_attempt_date": "2026-11-20",
+    "last_attempt_date": "2026-12-16",
     "observations": [
       {
         "currency": "USD",
@@ -24686,6 +24948,12 @@
         "date": "2026-11-20",
         "price": 56.36,
         "ts": "2026-11-20T03:56:55.490586+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-12-16",
+        "price": 56.36,
+        "ts": "2026-12-16T00:34:18.402573+00:00"
       }
     ],
     "title": "6.34QT Stainless Steel Air Fryer w/Window,8 Food Presets,Temperature/Time Adjust",
@@ -24825,7 +25093,7 @@
   },
   "daily|us|v1|398184800058|0": {
     "article_slug": "air-fryers-for-students-us",
-    "last_attempt_date": "2026-11-20",
+    "last_attempt_date": "2026-12-16",
     "observations": [
       {
         "currency": "USD",
@@ -24865,7 +25133,7 @@
   },
   "daily|us|v1|398205251971|0": {
     "article_slug": "best-coffee-machines-worth-buying-us-2026",
-    "last_attempt_date": "2026-11-20",
+    "last_attempt_date": "2026-12-16",
     "observations": [
       {
         "currency": "USD",
@@ -24881,7 +25149,7 @@
       }
     ],
     "title": "bella PRO MultiBrew 12-Cup Drip & Single-Serve Coffee Maker Stainless Steel NEW!",
-    "tracking_status": "active"
+    "tracking_status": "unavailable"
   },
   "daily|us|v1|398257980843|0": {
     "article_slug": "best-cordless-vacuums-worth-buying-us-2026",
@@ -25265,7 +25533,7 @@
   },
   "daily|us|v1|406894539615|0": {
     "article_slug": "best-tablets-worth-buying-us",
-    "last_attempt_date": "2026-11-20",
+    "last_attempt_date": "2026-12-16",
     "observations": [
       {
         "currency": "USD",
@@ -25296,6 +25564,12 @@
         "date": "2026-11-20",
         "price": 109.0,
         "ts": "2026-11-20T03:56:55.490586+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-12-16",
+        "price": 119.9,
+        "ts": "2026-12-16T00:34:18.402573+00:00"
       }
     ],
     "title": "Android 16 Tablet 10.1 inch 36GB RAM 256GB ROM 6000mAh WiFi 6 BT 5.4 Dual Camera",
@@ -25615,7 +25889,7 @@
   },
   "daily|us|v1|800053282309|0": {
     "article_slug": "small-bedroom-air-purifiers-us",
-    "last_attempt_date": "2026-11-20",
+    "last_attempt_date": "2026-12-16",
     "observations": [
       {
         "currency": "USD",
@@ -25628,6 +25902,12 @@
         "date": "2026-11-20",
         "price": 67.28,
         "ts": "2026-11-20T03:56:55.490586+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-12-16",
+        "price": 89.83,
+        "ts": "2026-12-16T00:34:18.402573+00:00"
       }
     ],
     "title": "🔥Air Purifier for Home Bedroom Office Large Room Up to 2400Ft² Dust W/ 2 Filter",
@@ -25985,13 +26265,19 @@
   },
   "daily|us|v1|860148024623|0": {
     "article_slug": "best-cordless-vacuums-worth-buying-us-2026",
-    "last_attempt_date": "2026-11-20",
+    "last_attempt_date": "2026-12-16",
     "observations": [
       {
         "currency": "USD",
         "date": "2026-11-20",
         "price": 369.0,
         "ts": "2026-11-20T14:55:56.800111+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-12-16",
+        "price": 399.0,
+        "ts": "2026-12-16T00:34:18.402573+00:00"
       }
     ],
     "title": "Tineco Floor One S9 Artist Pro Wet Dry Vacuum Cleaner, 25kPa Suction, 360° Smoot",
@@ -26047,7 +26333,7 @@
   },
   "daily|us|v1|880057222276|0": {
     "article_slug": "best-air-fryers-worth-buying-us-2026",
-    "last_attempt_date": "2026-11-20",
+    "last_attempt_date": "2026-12-16",
     "observations": [
       {
         "currency": "USD",
@@ -26057,7 +26343,7 @@
       }
     ],
     "title": "Instant Pot 5.3qt Air Fryer with Odor Erase + Clearcook",
-    "tracking_status": "active"
+    "tracking_status": "ended"
   },
   "daily|us|v1|920004862277|0": {
     "article_slug": "best-coffee-machines-worth-buying-us-2026",
@@ -26177,7 +26463,7 @@
   },
   "daily|us|v1|920153983276|0": {
     "article_slug": "best-ssds-worth-buying-us-2026",
-    "last_attempt_date": "2026-11-20",
+    "last_attempt_date": "2026-12-16",
     "observations": [
       {
         "currency": "USD",
@@ -26187,7 +26473,7 @@
       }
     ],
     "title": "Samsung V-NAND SSD 860 MZ-76P512 512GB 2.5\" SATA III SSD MZ7KH512HAJQ",
-    "tracking_status": "active"
+    "tracking_status": "ended"
   },
   "daily|us|v1|940018743291|0": {
     "article_slug": "best-stand-mixers-worth-buying-us",
