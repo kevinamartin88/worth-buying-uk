@@ -864,15 +864,15 @@
   },
   "best-tvs-worth-buying-uk-2026": {
     "baseline": true,
-    "bluesky_cid": "bafyreieatcqjx42nm3zqtfwflturkqsklq2rsbhjnv4way2t53pwzdleca",
-    "bluesky_uri": "at://did:plc:gpidjepgxnwtzfcyl3np2mgn/app.bsky.feed.post/3mxcn2wmoir2r",
-    "bluesky_url": "https://bsky.app/profile/worthbuyinguk.bsky.social/post/3mxcn2wmoir2r",
+    "bluesky_cid": "bafyreif5foll7jrgutruyxqgqg65pr7ivh5d3ea6bzswiodgdu2h3s2ic4",
+    "bluesky_uri": "at://did:plc:gpidjepgxnwtzfcyl3np2mgn/app.bsky.feed.post/3n4qq5xg4y52e",
+    "bluesky_url": "https://bsky.app/profile/worthbuyinguk.bsky.social/post/3n4qq5xg4y52e",
     "buffer_post_id": null,
     "image_path": "assets/ai/uk/best-tvs-worth-buying-uk-2026.jpg",
-    "promotion_token": "2026-10-07:uk:best-tvs-worth-buying-uk-2026",
-    "source_sha": "2026-10-07-tvs-uk-daily-v6",
+    "promotion_token": "2026-12-16:uk:best-tvs-worth-buying-uk-2026",
+    "source_sha": "2026-12-16-tvs-uk-daily-v7",
     "status": "published",
-    "title": "Best TVs Worth Buying in the UK (2026)",
+    "title": "TV Buying Guide UK: Screen Size, Gaming & Refurbished Checks",
     "url": "https://www.worthbuyinguk.co.uk/2026/09/best-tvs-worth-buying-in-uk-2026.html"
   },
   "best-tyre-inflators-worth-buying-uk": {
