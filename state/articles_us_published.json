@@ -393,16 +393,16 @@
   },
   "best-carpet-cleaners-worth-buying-us": {
     "daily_featured_date": "2026-12-19",
-    "hero_image_url": "https://raw.githubusercontent.com/kevinamartin88/worth-buying-uk/main/assets/ai/us/best-carpet-cleaners-worth-buying-us.jpg?v=53e3a78896a73d9d",
+    "hero_image_url": "https://raw.githubusercontent.com/kevinamartin88/worth-buying-uk/main/assets/ai/us/best-carpet-cleaners-worth-buying-us.jpg?v=6934d0b8a623de10",
     "image_required": true,
     "post_id": "5431684588991226188",
     "promotion_token": "2026-12-19:us:best-carpet-cleaners-worth-buying-us",
-    "publish_fingerprint": "c4f76e95d94b32a0d17116df055a923e5b6f46efe3c28663a7edbd462de4fefc",
+    "publish_fingerprint": "6fea039d729e8c0966a58a85be68d260a32ca3c39603e63fd9925abbe9fa0e8d",
     "seo_revision": "published-seo-v1",
     "source_file": "best-carpet-cleaners-worth-buying-us.json",
-    "source_sha": "2026-12-19-carpet-cleaners-us-daily-v7",
+    "source_sha": "2026-12-19-carpet-cleaners-us-daily-v7-qa-2026-12-21",
     "status": "published",
-    "title": "4 Carpet Cleaners to Compare in the USA (2026): $100–$352",
+    "title": "Carpet Cleaners USA: Spot Cleaner, Upright or Canister Extractor?",
     "url": "https://www.worthbuyingusa.com/2026/10/best-carpet-cleaners-worth-buying-in.html"
   },
   "best-coffee-machines-worth-buying-us-2026": {
@@ -1304,16 +1304,16 @@
   },
   "best-tyre-inflators-worth-buying-us": {
     "daily_featured_date": "2026-12-21",
-    "hero_image_url": "https://raw.githubusercontent.com/kevinamartin88/worth-buying-uk/main/assets/ai/us/best-tyre-inflators-worth-buying-us.jpg?v=2b9d04560adf62df",
+    "hero_image_url": "https://raw.githubusercontent.com/kevinamartin88/worth-buying-uk/main/assets/ai/us/best-tyre-inflators-worth-buying-us.jpg?v=0f1af3ef9e875a02",
     "image_required": true,
     "post_id": "759294107753831360",
     "promotion_token": "2026-12-21:us:best-tyre-inflators-worth-buying-us",
-    "publish_fingerprint": "59e8c4a40ed06bcd4b09c100dea3c177032af5e9d2d3cd127e02191fe1372bc0",
+    "publish_fingerprint": "57a508ecc7a5fd6d23d972375b2397c0c4b40dcadef56624c1b08d6feb31cfa4",
     "seo_revision": "published-seo-v1",
     "source_file": "best-tyre-inflators-worth-buying-us.json",
-    "source_sha": "2026-12-21-tyre-inflators-us-daily-v7",
+    "source_sha": "2026-12-21-tyre-inflators-us-daily-v7-qa-2026-12-21",
     "status": "published",
-    "title": "4 Tire Inflators to Compare in the USA (2026): $29–$46",
+    "title": "12V vs Cordless Tire Inflators: Two USA Options Compared",
     "url": "https://www.worthbuyingusa.com/2026/10/best-tire-inflators-worth-buying-in-usa.html"
   },
   "best-value-cordless-drills-worth-buying-us": {
