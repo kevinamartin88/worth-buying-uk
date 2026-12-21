@@ -893,7 +893,7 @@
   },
   "daily|uk|v1|127872614408|0": {
     "article_slug": "best-pressure-washers-worth-buying-uk",
-    "last_attempt_date": "2026-11-24",
+    "last_attempt_date": "2026-12-21",
     "observations": [
       {
         "currency": "GBP",
@@ -933,7 +933,7 @@
       }
     ],
     "title": "SwitZer 7HP Petrol Pressure Washer 2200PSI Jet Washer 20M Hose 2L Detergent Tank",
-    "tracking_status": "active"
+    "tracking_status": "unavailable"
   },
   "daily|uk|v1|127872614467|0": {
     "article_slug": "best-pressure-washers-worth-buying-uk",
@@ -1071,6 +1071,20 @@
       }
     ],
     "title": "SONOFF M5 Matter Smart Wall Switch 1/2/3-Gang Push Button Wi-Fi Apple Alexa UK",
+    "tracking_status": "active"
+  },
+  "daily|uk|v1|127926972361|0": {
+    "article_slug": "best-wireless-earbuds-worth-buying-uk",
+    "last_attempt_date": "2026-12-21",
+    "observations": [
+      {
+        "currency": "GBP",
+        "date": "2026-12-21",
+        "price": 20.79,
+        "ts": "2026-12-21T00:37:04.475051+00:00"
+      }
+    ],
+    "title": "TOZO T10 Bluetooth 5.3 Wireless Earbuds IPX8 Waterproof Stereo In Ear Headphones",
     "tracking_status": "active"
   },
   "daily|uk|v1|127940325611|0": {
@@ -1375,7 +1389,7 @@
   },
   "daily|uk|v1|134989189387|0": {
     "article_slug": "best-lawn-mowers-worth-buying-uk",
-    "last_attempt_date": "2026-11-24",
+    "last_attempt_date": "2026-12-21",
     "observations": [
       {
         "currency": "GBP",
@@ -1397,11 +1411,11 @@
       }
     ],
     "title": "Makita DLM432Z Twin 18v / 36v LXT Cordless 43cm Lawn Mower Soft Start - Bare",
-    "tracking_status": "active"
+    "tracking_status": "unavailable"
   },
   "daily|uk|v1|135061417976|0": {
     "article_slug": "best-gaming-mice-worth-buying-uk",
-    "last_attempt_date": "2026-11-24",
+    "last_attempt_date": "2026-12-21",
     "observations": [
       {
         "currency": "GBP",
@@ -1417,7 +1431,7 @@
       }
     ],
     "title": "SteelSeries Rival 600 - Gaming Mouse 12,000 CPI TrueMove 3+ Dual Optical Sensor",
-    "tracking_status": "active"
+    "tracking_status": "unavailable"
   },
   "daily|uk|v1|135568371821|0": {
     "article_slug": "best-smartwatches-worth-buying-uk",
@@ -1529,7 +1543,7 @@
   },
   "daily|uk|v1|136880714004|0": {
     "article_slug": "best-air-fryers-worth-buying-uk-2026",
-    "last_attempt_date": "2026-11-24",
+    "last_attempt_date": "2026-12-21",
     "observations": [
       {
         "currency": "GBP",
@@ -1551,11 +1565,11 @@
       }
     ],
     "title": "George Home GHAFPN161B4B 6L Digital Air Fryer with Pizza Function 2850W Black",
-    "tracking_status": "active"
+    "tracking_status": "unavailable"
   },
   "daily|uk|v1|136880714337|0": {
     "article_slug": "air-fryers-for-students-uk",
-    "last_attempt_date": "2026-11-24",
+    "last_attempt_date": "2026-12-21",
     "observations": [
       {
         "currency": "GBP",
@@ -1589,7 +1603,7 @@
       }
     ],
     "title": "George Home GHAFN111B3Q 9L Dual Basket Digital Air Fryer Touch Screen LED Black",
-    "tracking_status": "active"
+    "tracking_status": "unavailable"
   },
   "daily|uk|v1|136880714511|0": {
     "article_slug": "air-fryers-for-students-uk",
@@ -1663,7 +1677,7 @@
   },
   "daily|uk|v1|136924993872|0": {
     "article_slug": "best-blenders-worth-buying-uk",
-    "last_attempt_date": "2026-11-24",
+    "last_attempt_date": "2026-12-21",
     "observations": [
       {
         "currency": "GBP",
@@ -3143,6 +3157,20 @@
       }
     ],
     "title": "Tower 12-in-1 Steam Mop, TSM12 Multi-Functional, T134001PL, Black & Platinum",
+    "tracking_status": "active"
+  },
+  "daily|uk|v1|166718906913|0": {
+    "article_slug": "best-wireless-earbuds-worth-buying-uk",
+    "last_attempt_date": "2026-12-21",
+    "observations": [
+      {
+        "currency": "GBP",
+        "date": "2026-12-21",
+        "price": 21.99,
+        "ts": "2026-12-21T00:37:04.475051+00:00"
+      }
+    ],
+    "title": "MPOW Wireless Earbuds Bluetooth Headphones Ear Buds Earhooks Sports Earphones",
     "tracking_status": "active"
   },
   "daily|uk|v1|167408808628|0": {
@@ -5435,7 +5463,7 @@
   },
   "daily|uk|v1|236067022620|0": {
     "article_slug": "best-smart-plugs-worth-buying-uk",
-    "last_attempt_date": "2026-11-24",
+    "last_attempt_date": "2026-12-21",
     "observations": [
       {
         "currency": "GBP",
@@ -5454,6 +5482,12 @@
         "date": "2026-11-24",
         "price": 34.99,
         "ts": "2026-11-24T06:54:42.257238+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-12-21",
+        "price": 34.99,
+        "ts": "2026-12-21T00:36:53.380659+00:00"
       }
     ],
     "title": "Smart Plug, Wireless Socket Remote Control Timer Plug Switch 13A",
@@ -7095,13 +7129,19 @@
   },
   "daily|uk|v1|286909518601|0": {
     "article_slug": "best-portable-heaters-worth-buying-uk-2026-daily-2026-11-24",
-    "last_attempt_date": "2026-11-24",
+    "last_attempt_date": "2026-12-21",
     "observations": [
       {
         "currency": "GBP",
         "date": "2026-11-24",
         "price": 28.99,
         "ts": "2026-11-24T06:54:53.350654+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-12-21",
+        "price": 24.99,
+        "ts": "2026-12-21T00:36:53.380659+00:00"
       }
     ],
     "title": "HOMILEC Electric Space Fan Heater 1500W, Portable  Ceramic PTC OSCILLATING GREY",
@@ -7787,7 +7827,7 @@
   },
   "daily|uk|v1|298729682966|0": {
     "article_slug": "best-portable-heaters-worth-buying-uk-2026-daily-2026-11-24",
-    "last_attempt_date": "2026-11-24",
+    "last_attempt_date": "2026-12-21",
     "observations": [
       {
         "currency": "GBP",
@@ -7797,7 +7837,7 @@
       }
     ],
     "title": "HOMCOM Portable Space Heater, 2000W Electric Ceramic Heater with 4 Modes",
-    "tracking_status": "active"
+    "tracking_status": "unavailable"
   },
   "daily|uk|v1|298729703350|595432106242": {
     "article_slug": "best-car-vacuums-worth-buying-uk",
@@ -8543,7 +8583,7 @@
   },
   "daily|uk|v1|318589740161|0": {
     "article_slug": "best-value-storage-bins-worth-buying-uk",
-    "last_attempt_date": "2026-11-24",
+    "last_attempt_date": "2026-12-21",
     "observations": [
       {
         "currency": "GBP",
@@ -8751,7 +8791,7 @@
   },
   "daily|uk|v1|326774568772|0": {
     "article_slug": "best-slow-cookers-worth-buying-uk",
-    "last_attempt_date": "2026-11-24",
+    "last_attempt_date": "2026-12-21",
     "observations": [
       {
         "currency": "GBP",
@@ -9041,7 +9081,7 @@
   },
   "daily|uk|v1|336750481720|0": {
     "article_slug": "best-gaming-headsets-worth-buying-uk",
-    "last_attempt_date": "2026-11-24",
+    "last_attempt_date": "2026-12-21",
     "observations": [
       {
         "currency": "GBP",
@@ -9066,6 +9106,12 @@
         "date": "2026-11-24",
         "price": 179.9,
         "ts": "2026-11-24T06:54:42.257238+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-12-21",
+        "price": 179.9,
+        "ts": "2026-12-21T00:36:53.380659+00:00"
       }
     ],
     "title": "SteelSeries Arctis Nova 7X Gen 2 Wireless 2.4GHz/Bluetooth  Gaming Headset",
@@ -9099,7 +9145,7 @@
   },
   "daily|uk|v1|336760975295|0": {
     "article_slug": "best-power-banks-under-80-worth-buying-uk",
-    "last_attempt_date": "2026-11-24",
+    "last_attempt_date": "2026-12-21",
     "observations": [
       {
         "currency": "GBP",
@@ -9127,7 +9173,7 @@
       }
     ],
     "title": "POWER BANK 20000mAh PD20W Fast Charging USB C 22.5W Portable Charger black",
-    "tracking_status": "active"
+    "tracking_status": "ended"
   },
   "daily|uk|v1|336807661334|546136837588": {
     "article_slug": "best-tablets-worth-buying-uk",
@@ -9352,6 +9398,20 @@
     ],
     "title": "PHILIPS Ambilight 43\" Smart 4K Ultra HD HDR LED TV - REFURB-A",
     "tracking_status": "ended"
+  },
+  "daily|uk|v1|358402601824|0": {
+    "article_slug": "best-wireless-earbuds-worth-buying-uk",
+    "last_attempt_date": "2026-12-21",
+    "observations": [
+      {
+        "currency": "GBP",
+        "date": "2026-12-21",
+        "price": 19.99,
+        "ts": "2026-12-21T00:37:04.475051+00:00"
+      }
+    ],
+    "title": "MPOW Wireless Bluetooth 5.4 Open Ear Earphones Headphones Sports HIFI Earbuds",
+    "tracking_status": "active"
   },
   "daily|uk|v1|358402874644|0": {
     "article_slug": "best-bluetooth-speakers-worth-buying-uk",
@@ -10747,7 +10807,7 @@
   },
   "daily|uk|v1|396206956310|664891158884": {
     "article_slug": "best-tablets-worth-buying-uk",
-    "last_attempt_date": "2026-11-23",
+    "last_attempt_date": "2026-12-21",
     "observations": [
       {
         "currency": "GBP",
@@ -10766,10 +10826,16 @@
         "date": "2026-10-29",
         "price": 289.99,
         "ts": "2026-10-29T02:19:17.111503+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-12-21",
+        "price": 359.99,
+        "ts": "2026-12-21T00:36:53.380659+00:00"
       }
     ],
     "title": "Apple iPad Air 4th Gen 10.9\" 64GB 256GB Unlocked Tablet EXCELLENT CONDITION A++",
-    "tracking_status": "unavailable"
+    "tracking_status": "active"
   },
   "daily|uk|v1|397178813318|0": {
     "article_slug": "best-slow-cookers-worth-buying-uk",
@@ -11025,7 +11091,7 @@
   },
   "daily|uk|v1|398303550934|0": {
     "article_slug": "best-tvs-worth-buying-uk-2026",
-    "last_attempt_date": "2026-11-23",
+    "last_attempt_date": "2026-12-21",
     "observations": [
       {
         "currency": "GBP",
@@ -11077,13 +11143,19 @@
   },
   "daily|uk|v1|405032616618|0": {
     "article_slug": "best-video-doorbells-worth-buying-uk-2026-daily-2026-11-23",
-    "last_attempt_date": "2026-11-23",
+    "last_attempt_date": "2026-12-21",
     "observations": [
       {
         "currency": "GBP",
         "date": "2026-11-23",
         "price": 75.99,
         "ts": "2026-11-23T03:40:48.126282+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-12-21",
+        "price": 75.99,
+        "ts": "2026-12-21T00:36:53.380659+00:00"
       }
     ],
     "title": "eufy Security Video Doorbell E340 Dual Cameras Delivery Guard 2K HD Wireless",
@@ -11271,7 +11343,7 @@
   },
   "daily|uk|v1|407005304654|0": {
     "article_slug": "air-fryers-for-students-uk",
-    "last_attempt_date": "2026-11-23",
+    "last_attempt_date": "2026-12-21",
     "observations": [
       {
         "currency": "GBP",
@@ -11308,6 +11380,12 @@
         "date": "2026-11-23",
         "price": 10.75,
         "ts": "2026-11-23T03:40:36.741903+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-12-21",
+        "price": 11.71,
+        "ts": "2026-12-21T00:36:53.380659+00:00"
       }
     ],
     "title": "120PCS Round Air Fryer Liners - Non-Stick Parchment Paper for 2L & 3L Baskets",
@@ -11381,7 +11459,7 @@
   },
   "daily|uk|v1|407187323461|0": {
     "article_slug": "best-video-doorbells-worth-buying-uk-2026-daily-2026-11-23",
-    "last_attempt_date": "2026-11-23",
+    "last_attempt_date": "2026-12-21",
     "observations": [
       {
         "currency": "GBP",
@@ -11391,7 +11469,7 @@
       }
     ],
     "title": "Eufy Security Video Doorbell C31 2K Battery or Hardwire Powered No Monthly Fee",
-    "tracking_status": "active"
+    "tracking_status": "unavailable"
   },
   "daily|uk|v1|407189764861|0": {
     "article_slug": "best-refurbished-large-capacity-air-fryers-worth-buying-uk",
@@ -11511,7 +11589,7 @@
   },
   "daily|uk|v1|407335731588|0": {
     "article_slug": "best-video-doorbells-worth-buying-uk-2026-daily-2026-11-23",
-    "last_attempt_date": "2026-11-23",
+    "last_attempt_date": "2026-12-21",
     "observations": [
       {
         "currency": "GBP",
@@ -11521,11 +11599,11 @@
       }
     ],
     "title": "eufy Security Video Doorbell E340 (Battery),Dual Cameras, 2K night vision,NO fee",
-    "tracking_status": "active"
+    "tracking_status": "ended"
   },
   "daily|uk|v1|800154077602|0": {
     "article_slug": "best-security-cameras-worth-buying-uk",
-    "last_attempt_date": "2026-11-23",
+    "last_attempt_date": "2026-12-21",
     "observations": [
       {
         "currency": "GBP",
@@ -11562,6 +11640,12 @@
         "date": "2026-11-23",
         "price": 34.49,
         "ts": "2026-11-23T03:40:36.741903+00:00"
+      },
+      {
+        "currency": "GBP",
+        "date": "2026-12-21",
+        "price": 39.99,
+        "ts": "2026-12-21T00:36:53.380659+00:00"
       }
     ],
     "title": "ieGeek Outdoor 360° Wireless Solar Security Camera Home Wifi Battery PTZ CCTV",
@@ -11890,6 +11974,20 @@
     ],
     "title": "ASUS ROG Ally Handheld Video Gaming Console 512GB 7-inch White (RC71L-NH001W)",
     "tracking_status": "ended"
+  },
+  "daily|uk|v1|820417240185|0": {
+    "article_slug": "best-wireless-earbuds-worth-buying-uk",
+    "last_attempt_date": "2026-12-21",
+    "observations": [
+      {
+        "currency": "GBP",
+        "date": "2026-12-21",
+        "price": 64.99,
+        "ts": "2026-12-21T00:37:04.475051+00:00"
+      }
+    ],
+    "title": "NEW Beats Studio Buds Wireless Bluetooth In-Ear Noise Cancelling Earbuds - Black",
+    "tracking_status": "active"
   },
   "daily|uk|v1|840014461665|0": {
     "article_slug": "best-dash-cams-worth-buying-uk-2026-daily-2026-11-30",
@@ -13477,9 +13575,37 @@
     "title": "Shark Vertex Pro IZ682H Cordless Stick Vacuum Black - Open Box",
     "tracking_status": "active"
   },
+  "daily|us|v1|143325011747|0": {
+    "article_slug": "best-tyre-inflators-worth-buying-us",
+    "last_attempt_date": "2026-12-21",
+    "observations": [
+      {
+        "currency": "USD",
+        "date": "2026-12-21",
+        "price": 29.99,
+        "ts": "2026-12-21T00:37:16.142521+00:00"
+      }
+    ],
+    "title": "Heavy Duty Portable Air Compressor Car Tire Inflator Electric Pump Auto 12V",
+    "tracking_status": "active"
+  },
+  "daily|us|v1|144083451612|0": {
+    "article_slug": "best-tyre-inflators-worth-buying-us",
+    "last_attempt_date": "2026-12-21",
+    "observations": [
+      {
+        "currency": "USD",
+        "date": "2026-12-21",
+        "price": 29.99,
+        "ts": "2026-12-21T00:37:16.142521+00:00"
+      }
+    ],
+    "title": "Tire Inflator Car Air Pump Compressor Electric Portable Auto 12V Volt 150 PSI",
+    "tracking_status": "active"
+  },
   "daily|us|v1|144084457567|0": {
     "article_slug": "best-tyre-inflators-worth-buying-us",
-    "last_attempt_date": "2026-12-05",
+    "last_attempt_date": "2026-12-21",
     "observations": [
       {
         "currency": "USD",
@@ -13510,6 +13636,12 @@
         "date": "2026-12-05",
         "price": 28.99,
         "ts": "2026-12-05T00:34:25.944933+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-12-21",
+        "price": 28.99,
+        "ts": "2026-12-21T00:37:16.142521+00:00"
       }
     ],
     "title": "Heavy Duty Portable Air Compressor Car Tire Inflator Electric Auto 12V DC 150PSI",
@@ -16756,6 +16888,20 @@
     ],
     "title": "Dash Deluxe Air Fryer 3Qt",
     "tracking_status": "unavailable"
+  },
+  "daily|us|v1|198738114138|497654149717": {
+    "article_slug": "best-tyre-inflators-worth-buying-us",
+    "last_attempt_date": "2026-12-21",
+    "observations": [
+      {
+        "currency": "USD",
+        "date": "2026-12-21",
+        "price": 45.99,
+        "ts": "2026-12-21T00:37:16.142521+00:00"
+      }
+    ],
+    "title": "24V Cordless Car Tire Inflator Pump Air Compressor LED Digital & Battery+Charger",
+    "tracking_status": "active"
   },
   "daily|us|v1|198747672912|0": {
     "article_slug": "best-electric-shavers-worth-buying-us",
@@ -21963,7 +22109,7 @@
   },
   "daily|us|v1|327165583695|0": {
     "article_slug": "best-blenders-worth-buying-us",
-    "last_attempt_date": "2026-11-21",
+    "last_attempt_date": "2026-12-21",
     "observations": [
       {
         "currency": "USD",
@@ -22011,7 +22157,7 @@
   },
   "daily|us|v1|327256191239|0": {
     "article_slug": "best-security-cameras-worth-buying-us",
-    "last_attempt_date": "2026-11-21",
+    "last_attempt_date": "2026-12-21",
     "observations": [
       {
         "currency": "USD",
@@ -22042,6 +22188,12 @@
         "date": "2026-11-21",
         "price": 99.99,
         "ts": "2026-11-21T21:30:03.641553+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-12-21",
+        "price": 99.89,
+        "ts": "2026-12-21T00:37:04.518215+00:00"
       }
     ],
     "title": "ZOSI 8CH AI H.265+ 5MP Lite DVR 1080P Outdoor CCTV Home Security Camera System",
@@ -22195,7 +22347,7 @@
   },
   "daily|us|v1|327346178650|0": {
     "article_slug": "best-slow-cookers-worth-buying-us",
-    "last_attempt_date": "2026-11-21",
+    "last_attempt_date": "2026-12-21",
     "observations": [
       {
         "currency": "USD",
@@ -22411,7 +22563,7 @@
   },
   "daily|us|v1|335999325826|0": {
     "article_slug": "best-blenders-worth-buying-us",
-    "last_attempt_date": "2026-11-21",
+    "last_attempt_date": "2026-12-21",
     "observations": [
       {
         "currency": "USD",
@@ -22436,6 +22588,12 @@
         "date": "2026-11-21",
         "price": 69.95,
         "ts": "2026-11-21T21:30:03.641553+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-12-21",
+        "price": 76.95,
+        "ts": "2026-12-21T00:37:04.518215+00:00"
       }
     ],
     "title": "Ninja BN401 Nutri-Blender Pro with Auto-iQ, 1100W Motor, (2) 24oz Cups",
@@ -22443,7 +22601,7 @@
   },
   "daily|us|v1|336514451057|0": {
     "article_slug": "best-cordless-vacuums-worth-buying-us-2026",
-    "last_attempt_date": "2026-11-21",
+    "last_attempt_date": "2026-12-21",
     "observations": [
       {
         "currency": "USD",
@@ -22480,6 +22638,12 @@
         "date": "2026-11-21",
         "price": 67.99,
         "ts": "2026-11-21T21:30:03.641553+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-12-21",
+        "price": 67.99,
+        "ts": "2026-12-21T00:37:04.518215+00:00"
       }
     ],
     "title": "6-in-1 Cordless Vacuum Cleaner 50KPA Stick Vacuum Lightweight Rechargeable 45min",
@@ -22487,7 +22651,7 @@
   },
   "daily|us|v1|336549959473|0": {
     "article_slug": "best-cordless-vacuums-worth-buying-us-2026",
-    "last_attempt_date": "2026-11-21",
+    "last_attempt_date": "2026-12-21",
     "observations": [
       {
         "currency": "USD",
@@ -22518,6 +22682,12 @@
         "date": "2026-11-21",
         "price": 78.39,
         "ts": "2026-11-21T21:30:03.641553+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-12-21",
+        "price": 78.39,
+        "ts": "2026-12-21T00:37:04.518215+00:00"
       }
     ],
     "title": "Cordless Vacuum Cleaner 55KPA 55Mins Stick Brushless Motor 500W Hardwood floor",
@@ -22693,7 +22863,7 @@
   },
   "daily|us|v1|336793215539|0": {
     "article_slug": "best-cordless-vacuums-worth-buying-us-2026",
-    "last_attempt_date": "2026-11-21",
+    "last_attempt_date": "2026-12-21",
     "observations": [
       {
         "currency": "USD",
@@ -22724,6 +22894,12 @@
         "date": "2026-11-21",
         "price": 119.99,
         "ts": "2026-11-21T21:30:03.641553+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-12-21",
+        "price": 119.99,
+        "ts": "2026-12-21T00:37:04.518215+00:00"
       }
     ],
     "title": "Cordless Vacuum Cleaner 650W 65KPA 75Mins Self-Standing Stick Vacuum for Home",
@@ -23007,7 +23183,7 @@
   },
   "daily|us|v1|358545500239|0": {
     "article_slug": "best-car-jump-starters-before-winter-us-2026",
-    "last_attempt_date": "2026-11-21",
+    "last_attempt_date": "2026-12-21",
     "observations": [
       {
         "currency": "USD",
@@ -23032,6 +23208,12 @@
         "date": "2026-11-21",
         "price": 55.23,
         "ts": "2026-11-21T21:30:03.641553+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-12-21",
+        "price": 55.23,
+        "ts": "2026-12-21T00:37:04.518215+00:00"
       }
     ],
     "title": "Car Jump Starter 8000A Air Compressor Battery Booster 12V Tire Inflator Kit",
@@ -23039,7 +23221,7 @@
   },
   "daily|us|v1|358787993983|0": {
     "article_slug": "best-large-capacity-air-fryers-worth-buying-us",
-    "last_attempt_date": "2026-11-21",
+    "last_attempt_date": "2026-12-21",
     "observations": [
       {
         "currency": "USD",
@@ -23070,6 +23252,12 @@
         "date": "2026-11-21",
         "price": 98.98,
         "ts": "2026-11-21T21:30:03.641553+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-12-21",
+        "price": 102.79,
+        "ts": "2026-12-21T00:37:04.518215+00:00"
       }
     ],
     "title": "Multifunctional 7.2 QT Air Fryer with Touchscreen – Cook Healthy for Your Family",
@@ -23391,7 +23579,7 @@
   },
   "daily|us|v1|366542686084|0": {
     "article_slug": "best-blenders-worth-buying-us",
-    "last_attempt_date": "2026-11-21",
+    "last_attempt_date": "2026-12-21",
     "observations": [
       {
         "currency": "USD",
@@ -23413,7 +23601,7 @@
       }
     ],
     "title": "Ninja SMOOTHIEiQ 1400PW Blender, 72-oz XL Pitcher, Auto-iQ Preset, Black",
-    "tracking_status": "unavailable"
+    "tracking_status": "ended"
   },
   "daily|us|v1|366557854070|636255893852": {
     "article_slug": "affordable-homeware-for-students-us",
@@ -23783,7 +23971,7 @@
   },
   "daily|us|v1|376289184564|0": {
     "article_slug": "best-car-phone-mounts-worth-buying-us",
-    "last_attempt_date": "2026-11-21",
+    "last_attempt_date": "2026-12-21",
     "observations": [
       {
         "currency": "USD",
@@ -23796,6 +23984,12 @@
         "date": "2026-11-21",
         "price": 17.98,
         "ts": "2026-11-21T03:53:53.737007+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-12-21",
+        "price": 17.98,
+        "ts": "2026-12-21T00:37:04.518215+00:00"
       }
     ],
     "title": "360° Mount Holder Car Windshield Stand For Mobile Cell Phone GPS iPhone Samsung",
@@ -24101,7 +24295,7 @@
   },
   "daily|us|v1|385249593150|0": {
     "article_slug": "best-lawn-mowers-worth-buying-us",
-    "last_attempt_date": "2026-11-21",
+    "last_attempt_date": "2026-12-21",
     "observations": [
       {
         "currency": "USD",
@@ -24120,6 +24314,12 @@
         "date": "2026-11-21",
         "price": 119.99,
         "ts": "2026-11-21T03:53:53.737007+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-12-21",
+        "price": 119.99,
+        "ts": "2026-12-21T00:37:04.518215+00:00"
       }
     ],
     "title": "2-Pack 24x12.00-12 Lawn Mower Tires 4Ply Heavy Duty 24x12-12 24x12x12 Turf Tyre",
@@ -24249,7 +24449,7 @@
   },
   "daily|us|v1|386950187492|0": {
     "article_slug": "best-car-phone-mounts-worth-buying-us",
-    "last_attempt_date": "2026-11-21",
+    "last_attempt_date": "2026-12-21",
     "observations": [
       {
         "currency": "USD",
@@ -24262,6 +24462,12 @@
         "date": "2026-11-21",
         "price": 16.15,
         "ts": "2026-11-21T03:53:53.737007+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-12-21",
+        "price": 16.15,
+        "ts": "2026-12-21T00:37:04.518215+00:00"
       }
     ],
     "title": "New Ball Mount & Magnetic Phone Socket 2 Pack Car Mount Phone Holder",
@@ -24945,7 +25151,7 @@
   },
   "daily|us|v1|396419881868|0": {
     "article_slug": "best-cordless-vacuums-worth-buying-us-2026",
-    "last_attempt_date": "2026-11-21",
+    "last_attempt_date": "2026-12-21",
     "observations": [
       {
         "currency": "USD",
@@ -24988,6 +25194,12 @@
         "date": "2026-11-21",
         "price": 83.99,
         "ts": "2026-11-21T21:29:12.459379+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-12-21",
+        "price": 8.39,
+        "ts": "2026-12-21T00:37:04.518215+00:00"
       }
     ],
     "title": "Cordless Stick Vacuum Cleaner 45KPa 550W LED Motorized Floor Brush 65Mins Handhe",
@@ -25627,13 +25839,19 @@
   },
   "daily|us|v1|406352898776|0": {
     "article_slug": "best-robot-vacuum-cleaners-worth-buying-us-2026-daily-2026-11-21",
-    "last_attempt_date": "2026-11-21",
+    "last_attempt_date": "2026-12-21",
     "observations": [
       {
         "currency": "USD",
         "date": "2026-11-21",
         "price": 139.99,
         "ts": "2026-11-21T21:30:16.682436+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-12-21",
+        "price": 249.99,
+        "ts": "2026-12-21T00:37:04.518215+00:00"
       }
     ],
     "title": "Roborock Q7 Series Robot Vacuum Cleaner, 8000Pa, Dual Anti-Tangle System, LiDAR",
@@ -25641,13 +25859,19 @@
   },
   "daily|us|v1|406368105002|0": {
     "article_slug": "best-robot-vacuum-cleaners-worth-buying-us-2026-daily-2026-11-21",
-    "last_attempt_date": "2026-11-21",
+    "last_attempt_date": "2026-12-21",
     "observations": [
       {
         "currency": "USD",
         "date": "2026-11-21",
         "price": 287.99,
         "ts": "2026-11-21T21:30:16.682436+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-12-21",
+        "price": 319.99,
+        "ts": "2026-12-21T00:37:04.518215+00:00"
       }
     ],
     "title": "Roborock Q10 X5+ Self-Emptying Robot Vacuum Cleaner, 10000Pa, Obstacle Avoidance",
@@ -25655,13 +25879,19 @@
   },
   "daily|us|v1|406463997247|0": {
     "article_slug": "best-robot-vacuum-cleaners-worth-buying-us-2026-daily-2026-11-21",
-    "last_attempt_date": "2026-11-21",
+    "last_attempt_date": "2026-12-21",
     "observations": [
       {
         "currency": "USD",
         "date": "2026-11-21",
         "price": 199.99,
         "ts": "2026-11-21T21:30:16.682436+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-12-21",
+        "price": 359.99,
+        "ts": "2026-12-21T00:37:04.518215+00:00"
       }
     ],
     "title": "Roborock Q7 M5+ Self-Empty Robot Vacuum Cleaner & Mop, 10000Pa, Dual Anti-Tangle",
@@ -25987,7 +26217,7 @@
   },
   "daily|us|v1|407248695131|0": {
     "article_slug": "best-tyre-inflators-worth-buying-us",
-    "last_attempt_date": "2026-11-21",
+    "last_attempt_date": "2026-12-21",
     "observations": [
       {
         "currency": "USD",
@@ -26012,6 +26242,12 @@
         "date": "2026-11-21",
         "price": 32.49,
         "ts": "2026-11-21T03:53:53.737007+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2026-12-21",
+        "price": 34.49,
+        "ts": "2026-12-21T00:37:04.518215+00:00"
       }
     ],
     "title": "Portable Heavy Duty 12V 150PSI Car Tyre Auto Tire Inflator Pump Air Compressor",
@@ -26167,7 +26403,7 @@
   },
   "daily|us|v1|800556776572|0": {
     "article_slug": "air-fryers-for-students-us",
-    "last_attempt_date": "2026-11-21",
+    "last_attempt_date": "2026-12-21",
     "observations": [
       {
         "currency": "USD",
@@ -26655,7 +26891,7 @@
   },
   "daily|us|v1|920017618327|0": {
     "article_slug": "best-coffee-machines-worth-buying-us-2026",
-    "last_attempt_date": "2026-11-21",
+    "last_attempt_date": "2026-12-21",
     "observations": [
       {
         "currency": "USD",
@@ -26677,7 +26913,7 @@
       }
     ],
     "title": "bella PRO - MultiBrew 12-Cup Drip & Single-Serve Coffee Maker - Oatmilk",
-    "tracking_status": "active"
+    "tracking_status": "unavailable"
   },
   "daily|us|v1|920038895513|0": {
     "article_slug": "best-coffee-machines-worth-buying-us-2026",

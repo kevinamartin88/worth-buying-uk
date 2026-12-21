@@ -1,9 +1,9 @@
 {
   "uk": {
-    "authority_cluster": "DIY & Garden",
+    "authority_cluster": "Consumer Tech",
     "content_action": "refreshed",
-    "date": "2026-12-19",
-    "day": "Saturday",
+    "date": "2026-12-21",
+    "day": "Monday",
     "demand_score": null,
     "google_cached": false,
     "google_observed_at": null,
@@ -17,18 +17,18 @@
     "shopping_current": null,
     "shopping_momentum": null,
     "shopping_relative_to_anchor": null,
-    "slug": "best-cordless-drills-worth-buying-uk",
-    "title": "4 Cordless Drills to Compare in the UK (2026): £28–£32",
-    "topic": "cordless-drills",
+    "slug": "best-wireless-earbuds-worth-buying-uk",
+    "title": "4 Wireless Earbuds to Compare in the UK (2026): £19.99–£65",
+    "topic": "wireless-earbuds",
     "trend_traffic": null,
-    "weekend_focus": "saturday-home-diy",
-    "weekend_priority": true
+    "weekend_focus": null,
+    "weekend_priority": false
   },
   "us": {
-    "authority_cluster": "Cleaning & Home Climate",
+    "authority_cluster": "Motoring",
     "content_action": "refreshed",
-    "date": "2026-12-19",
-    "day": "Saturday",
+    "date": "2026-12-21",
+    "day": "Monday",
     "demand_score": null,
     "google_cached": false,
     "google_observed_at": null,
@@ -42,11 +42,11 @@
     "shopping_current": null,
     "shopping_momentum": null,
     "shopping_relative_to_anchor": null,
-    "slug": "best-carpet-cleaners-worth-buying-us",
-    "title": "4 Carpet Cleaners to Compare in the USA (2026): $100–$352",
-    "topic": "carpet-cleaners",
+    "slug": "best-tyre-inflators-worth-buying-us",
+    "title": "4 Tire Inflators to Compare in the USA (2026): $29–$46",
+    "topic": "tyre-inflators",
     "trend_traffic": null,
-    "weekend_focus": "saturday-home-diy",
-    "weekend_priority": true
+    "weekend_focus": null,
+    "weekend_priority": false
   }
 }
