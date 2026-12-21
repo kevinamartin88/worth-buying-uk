@@ -30,7 +30,7 @@
       "tire inflators worth buying 2026",
       "compare tire inflators usa"
     ],
-    "description": "Compare a CERBIOR 12V vehicle-socket inflator with a cordless battery kit: cable reach, charger checks, tire suitability and realistic inflation claims.",
+    "description": "Compare USA tire inflators: a CERBIOR12V vehicle-socket model versus a cordless battery kit, with cable reach, charger, tire and cooling checks.",
     "search_intent": "commercial investigation",
     "related_guide_count": 4,
     "google_demand_signal": null,
@@ -83,6 +83,7 @@
     "method": "Existing retailer specifications compared with task/package checks; primary sources and dated editorial feedback only where model-matched. No claimed hands-on testing.",
     "sources": [
       "https://www.nhtsa.gov/vehicle-safety/tires"
-    ]
+    ],
+    "models_compared": 2
   }
 }
