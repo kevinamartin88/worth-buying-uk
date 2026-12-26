@@ -1,9 +1,9 @@
 {
   "uk": {
-    "authority_cluster": "Consumer Tech",
+    "authority_cluster": "Cleaning & Home Climate",
     "content_action": "refreshed",
-    "date": "2026-12-23",
-    "day": "Wednesday",
+    "date": "2026-12-26",
+    "day": "Saturday",
     "demand_score": null,
     "google_cached": false,
     "google_observed_at": null,
@@ -12,23 +12,23 @@
     "google_source": null,
     "live_ebay_picks": true,
     "monetisation_goal": "qualified-affiliate-click",
-    "pick_count": 4,
+    "pick_count": 3,
     "selection_basis": "seasonal-commercial-fallback",
     "shopping_current": null,
     "shopping_momentum": null,
     "shopping_relative_to_anchor": null,
-    "slug": "best-security-cameras-worth-buying-uk",
-    "title": "4 Home Security Cameras to Compare in the UK (2026): £27–£70",
-    "topic": "security-cameras",
+    "slug": "best-steam-mops-worth-buying-uk",
+    "title": "3 Steam Mops to Compare in the UK (2026): £46–£100",
+    "topic": "steam-mops",
     "trend_traffic": null,
-    "weekend_focus": null,
-    "weekend_priority": false
+    "weekend_focus": "saturday-home-diy",
+    "weekend_priority": true
   },
   "us": {
-    "authority_cluster": "Motoring",
+    "authority_cluster": "DIY & Garden",
     "content_action": "refreshed",
-    "date": "2026-12-23",
-    "day": "Wednesday",
+    "date": "2026-12-26",
+    "day": "Saturday",
     "demand_score": null,
     "google_cached": false,
     "google_observed_at": null,
@@ -42,11 +42,11 @@
     "shopping_current": null,
     "shopping_momentum": null,
     "shopping_relative_to_anchor": null,
-    "slug": "best-car-jump-starters-before-winter-us-2026",
-    "title": "4 Car Jump Starters to Compare in the USA (2026): $47–$66",
-    "topic": "jump-starters",
+    "slug": "best-garden-tool-sets-worth-buying-us",
+    "title": "4 Garden Tool Sets to Compare in the USA (2026): $26–$74",
+    "topic": "garden-tool-sets",
     "trend_traffic": null,
-    "weekend_focus": null,
-    "weekend_priority": false
+    "weekend_focus": "saturday-home-diy",
+    "weekend_priority": true
   }
 }
