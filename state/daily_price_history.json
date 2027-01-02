@@ -13645,7 +13645,7 @@
   },
   "daily|us|v1|135834794086|0": {
     "article_slug": "best-cordless-vacuums-worth-buying-us-2026",
-    "last_attempt_date": "2026-12-01",
+    "last_attempt_date": "2027-01-02",
     "observations": [
       {
         "currency": "USD",
@@ -13736,6 +13736,12 @@
         "date": "2026-12-01",
         "price": 249.0,
         "ts": "2026-12-01T09:45:09.149168+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2027-01-02",
+        "price": 247.0,
+        "ts": "2027-01-02T01:14:04.131138+00:00"
       }
     ],
     "title": "Shark Ip3251 Cordless Vacuum Cleaner Powerdetect Clean/ Empty System Dark Gray",
@@ -14039,7 +14045,7 @@
   },
   "daily|us|v1|137566211111|0": {
     "article_slug": "best-steam-mops-worth-buying-us",
-    "last_attempt_date": "2026-11-26",
+    "last_attempt_date": "2027-01-02",
     "observations": [
       {
         "currency": "USD",
@@ -14181,7 +14187,7 @@
   },
   "daily|us|v1|137881194005|0": {
     "article_slug": "easy-grip-cutlery-us",
-    "last_attempt_date": "2026-11-26",
+    "last_attempt_date": "2027-01-02",
     "observations": [
       {
         "currency": "USD",
@@ -14203,7 +14209,7 @@
       }
     ],
     "title": "Adaptive Utensils Set for Seniors & Disabled - Non-Weighted, 4-Piece Easy Grip",
-    "tracking_status": "active"
+    "tracking_status": "ended"
   },
   "daily|us|v1|137895720741|0": {
     "article_slug": "small-bedroom-air-purifiers-us",
@@ -14218,6 +14224,20 @@
     ],
     "title": "Levoit Bedroom Air Purifier with H13 True HEPA Filter - Model Core 300 Black NIB",
     "tracking_status": "ended"
+  },
+  "daily|us|v1|137928050798|0": {
+    "article_slug": "best-cordless-vacuums-worth-buying-us-2026",
+    "last_attempt_date": "2027-01-02",
+    "observations": [
+      {
+        "currency": "USD",
+        "date": "2027-01-02",
+        "price": 134.99,
+        "ts": "2027-01-02T01:14:04.131138+00:00"
+      }
+    ],
+    "title": "RYOBI ONE+ HP 18V Cordless Pet Stick Vacuum Cleaner (Tool Only)",
+    "tracking_status": "active"
   },
   "daily|us|v1|137975966815|0": {
     "article_slug": "best-cordless-vacuums-worth-buying-us-2026",
@@ -14453,7 +14473,7 @@
   },
   "daily|us|v1|147257850038|0": {
     "article_slug": "best-tablets-worth-buying-us",
-    "last_attempt_date": "2026-11-26",
+    "last_attempt_date": "2027-01-02",
     "observations": [
       {
         "currency": "USD",
@@ -14472,6 +14492,12 @@
         "date": "2026-11-26",
         "price": 699.0,
         "ts": "2026-11-26T00:34:51.199307+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2027-01-02",
+        "price": 699.0,
+        "ts": "2027-01-02T01:13:52.546197+00:00"
       }
     ],
     "title": "Apple iPad Air 13\" M4 Chip WiFi Tablet 128GB Space Gray MH5N4LL/A 2026 Model",
@@ -14479,7 +14505,7 @@
   },
   "daily|us|v1|147269297306|0": {
     "article_slug": "best-smart-plugs-worth-buying-us",
-    "last_attempt_date": "2026-11-26",
+    "last_attempt_date": "2027-01-02",
     "observations": [
       {
         "currency": "USD",
@@ -14498,6 +14524,12 @@
         "date": "2026-11-26",
         "price": 24.89,
         "ts": "2026-11-26T00:34:51.199307+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2027-01-02",
+        "price": 27.98,
+        "ts": "2027-01-02T01:13:52.546197+00:00"
       }
     ],
     "title": "Sylvania Smart Plug WiFi Outlet 4 Pack Alexa Google Timer No Hub Required",
@@ -14519,7 +14551,7 @@
   },
   "daily|us|v1|147419012907|0": {
     "article_slug": "best-large-capacity-air-fryers-worth-buying-us-daily-2026-11-26",
-    "last_attempt_date": "2026-11-26",
+    "last_attempt_date": "2027-01-02",
     "observations": [
       {
         "currency": "USD",
@@ -14565,7 +14597,7 @@
       }
     ],
     "title": "Chefman TurboFry Touch Air Fryer, Large 5-Quart Family Size, One Touch Control",
-    "tracking_status": "active"
+    "tracking_status": "unavailable"
   },
   "daily|us|v1|147512320059|0": {
     "article_slug": "best-large-capacity-air-fryers-worth-buying-us",
@@ -14615,7 +14647,7 @@
   },
   "daily|us|v1|147590425272|0": {
     "article_slug": "best-coffee-machines-worth-buying-us-2026",
-    "last_attempt_date": "2026-11-27",
+    "last_attempt_date": "2027-01-02",
     "observations": [
       {
         "currency": "USD",
@@ -14655,7 +14687,7 @@
       }
     ],
     "title": "ecozy 4-in-1 Espresso Machine, Drip Coffee & 30s Cold Brew 36s Heat-Up Over Ice",
-    "tracking_status": "unavailable"
+    "tracking_status": "ended"
   },
   "daily|us|v1|147608125493|0": {
     "article_slug": "best-tablets-worth-buying-us",
@@ -15325,7 +15357,7 @@
   },
   "daily|us|v1|166881615226|0": {
     "article_slug": "easy-grip-cutlery-us",
-    "last_attempt_date": "2026-11-26",
+    "last_attempt_date": "2027-01-02",
     "observations": [
       {
         "currency": "USD",
@@ -15344,6 +15376,12 @@
         "date": "2026-11-26",
         "price": 14.1,
         "ts": "2026-11-26T00:34:51.199307+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2027-01-02",
+        "price": 14.1,
+        "ts": "2027-01-02T01:13:52.546197+00:00"
       }
     ],
     "title": "UniGrip Easy Grip Adaptive Utensils, Stainless Steel Silverware *AS PICTURED*",
@@ -15535,7 +15573,7 @@
   },
   "daily|us|v1|167125613903|0": {
     "article_slug": "easy-grip-cutlery-us",
-    "last_attempt_date": "2026-11-26",
+    "last_attempt_date": "2027-01-02",
     "observations": [
       {
         "currency": "USD",
@@ -15554,6 +15592,12 @@
         "date": "2026-11-26",
         "price": 42.0,
         "ts": "2026-11-26T00:34:51.199307+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2027-01-02",
+        "price": 42.0,
+        "ts": "2027-01-02T01:13:52.546197+00:00"
       }
     ],
     "title": "Norco Big-Grip Adaptive Eating Bendable Utensil Spoon, Fork, Knife 281600519NC",
@@ -15897,7 +15941,7 @@
   },
   "daily|us|v1|168652277898|0": {
     "article_slug": "best-pressure-washers-worth-buying-us",
-    "last_attempt_date": "2026-11-26",
+    "last_attempt_date": "2027-01-02",
     "observations": [
       {
         "currency": "USD",
@@ -15931,7 +15975,7 @@
       }
     ],
     "title": "Greenworks 1500 PSI 1.2 GPM Cold Water Electric Pressure Washer w/2 Nozzles",
-    "tracking_status": "active"
+    "tracking_status": "ended"
   },
   "daily|us|v1|168664473154|0": {
     "article_slug": "best-air-fryers-worth-buying-us-2026",
@@ -16085,7 +16129,7 @@
   },
   "daily|us|v1|168758058506|0": {
     "article_slug": "air-fryers-for-students-us",
-    "last_attempt_date": "2026-11-26",
+    "last_attempt_date": "2027-01-02",
     "observations": [
       {
         "currency": "USD",
@@ -16101,11 +16145,11 @@
       }
     ],
     "title": "DREO AIR FRYER 100F TO 450 4 QUART HOT OVEN COOKER 50 RECIPES (DR-KAF002) BLACK",
-    "tracking_status": "active"
+    "tracking_status": "ended"
   },
   "daily|us|v1|176654829786|0": {
     "article_slug": "easy-grip-cutlery-us",
-    "last_attempt_date": "2026-11-26",
+    "last_attempt_date": "2027-01-02",
     "observations": [
       {
         "currency": "USD",
@@ -16124,6 +16168,12 @@
         "date": "2026-11-26",
         "price": 46.69,
         "ts": "2026-11-26T00:34:51.199307+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2027-01-02",
+        "price": 46.69,
+        "ts": "2027-01-02T01:13:52.546197+00:00"
       }
     ],
     "title": "Adaptive Flatware Utensils Set 4 Piece Gray Easy Grip For Seniors With Arthritis",
@@ -16257,6 +16307,20 @@
       }
     ],
     "title": "Haden 14 Cup Coffee Maker Cream - Hearth & Hand with Magnolia",
+    "tracking_status": "active"
+  },
+  "daily|us|v1|178392715437|0": {
+    "article_slug": "best-cordless-vacuums-worth-buying-us-2026",
+    "last_attempt_date": "2027-01-02",
+    "observations": [
+      {
+        "currency": "USD",
+        "date": "2027-01-02",
+        "price": 190.39,
+        "ts": "2027-01-02T01:14:04.131138+00:00"
+      }
+    ],
+    "title": "Tineco GO Station Cordless Stick Vacuum ST508 Gray",
     "tracking_status": "active"
   },
   "daily|us|v1|178412229318|0": {
@@ -16691,7 +16755,7 @@
   },
   "daily|us|v1|188338463316|0": {
     "article_slug": "easy-grip-cutlery-us",
-    "last_attempt_date": "2026-11-26",
+    "last_attempt_date": "2027-01-02",
     "observations": [
       {
         "currency": "USD",
@@ -16710,6 +16774,12 @@
         "date": "2026-11-26",
         "price": 20.62,
         "ts": "2026-11-26T00:34:51.199307+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2027-01-02",
+        "price": 21.45,
+        "ts": "2027-01-02T01:13:52.546197+00:00"
       }
     ],
     "title": "Bendable Adaptive Utensils For Elderly Arthritis Disabled Non-Slip Fork Spoon",
@@ -18043,7 +18113,7 @@
   },
   "daily|us|v1|206470706864|0": {
     "article_slug": "best-cordless-drills-under-220-worth-buying-us",
-    "last_attempt_date": "2026-11-27",
+    "last_attempt_date": "2027-01-02",
     "observations": [
       {
         "currency": "USD",
@@ -18429,13 +18499,19 @@
   },
   "daily|us|v1|225523248368|0": {
     "article_slug": "best-dash-cams-worth-buying-us-2026-daily-2026-11-27",
-    "last_attempt_date": "2026-11-27",
+    "last_attempt_date": "2027-01-02",
     "observations": [
       {
         "currency": "USD",
         "date": "2026-11-27",
         "price": 78.39,
         "ts": "2026-11-27T00:35:34.262212+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2027-01-02",
+        "price": 79.99,
+        "ts": "2027-01-02T01:13:52.546197+00:00"
       }
     ],
     "title": "WOLFBOX M40lite 4K 10\" Rear View Mirror Camera, Dash Cam Front and Rear for Car",
@@ -23465,7 +23541,7 @@
   },
   "daily|us|v1|327448407121|0": {
     "article_slug": "best-cordless-vacuums-worth-buying-us-2026",
-    "last_attempt_date": "2026-12-01",
+    "last_attempt_date": "2027-01-02",
     "observations": [
       {
         "currency": "USD",
@@ -23496,6 +23572,12 @@
         "date": "2026-12-01",
         "price": 109.95,
         "ts": "2026-12-01T09:45:09.149168+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2027-01-02",
+        "price": 88.13,
+        "ts": "2027-01-02T01:14:04.131138+00:00"
       }
     ],
     "title": "Shark IX140 Lightweight Cordless Pet Stick Vacuum Blue",
@@ -26455,7 +26537,7 @@
   },
   "daily|us|v1|397480528183|0": {
     "article_slug": "best-cordless-vacuums-worth-buying-us-2026",
-    "last_attempt_date": "2026-11-26",
+    "last_attempt_date": "2027-01-02",
     "observations": [
       {
         "currency": "USD",
@@ -26492,6 +26574,12 @@
         "date": "2026-11-26",
         "price": 99.95,
         "ts": "2026-11-26T00:34:51.199307+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2027-01-02",
+        "price": 41.97,
+        "ts": "2027-01-02T01:13:52.546197+00:00"
       }
     ],
     "title": "Cordless Vacuum Cleaner 500W 40KPa Stick Vacuum Rechargeable LED Screen Pet Hair",
@@ -26741,7 +26829,7 @@
   },
   "daily|us|v1|398257980843|0": {
     "article_slug": "best-cordless-vacuums-worth-buying-us-2026",
-    "last_attempt_date": "2026-11-26",
+    "last_attempt_date": "2027-01-02",
     "observations": [
       {
         "currency": "USD",
@@ -26778,6 +26866,12 @@
         "date": "2026-11-26",
         "price": 500.0,
         "ts": "2026-11-26T00:34:51.199307+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2027-01-02",
+        "price": 15.19,
+        "ts": "2027-01-02T01:13:52.546197+00:00"
       }
     ],
     "title": "Cordless Vacuum Cleaner 20000Pa Powerful Suction Stick Lightweight 30Mins Runtim",
@@ -26851,7 +26945,7 @@
   },
   "daily|us|v1|398401629551|0": {
     "article_slug": "best-air-fryers-worth-buying-us-2026",
-    "last_attempt_date": "2026-11-26",
+    "last_attempt_date": "2027-01-02",
     "observations": [
       {
         "currency": "USD",
@@ -27183,13 +27277,19 @@
   },
   "daily|us|v1|407026418923|0": {
     "article_slug": "best-large-capacity-air-fryers-worth-buying-us-daily-2026-11-26",
-    "last_attempt_date": "2026-11-26",
+    "last_attempt_date": "2027-01-02",
     "observations": [
       {
         "currency": "USD",
         "date": "2026-11-26",
         "price": 93.91,
         "ts": "2026-11-26T00:35:04.961467+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2027-01-02",
+        "price": 135.81,
+        "ts": "2027-01-02T01:13:52.546197+00:00"
       }
     ],
     "title": "6-Quart Digital Air Fryer by Select Brands Family Size One-Touch Control",
@@ -27765,7 +27865,7 @@
   },
   "daily|us|v1|840076746100|0": {
     "article_slug": "best-large-capacity-air-fryers-worth-buying-us-daily-2026-11-26",
-    "last_attempt_date": "2026-11-26",
+    "last_attempt_date": "2027-01-02",
     "observations": [
       {
         "currency": "USD",
@@ -27775,7 +27875,7 @@
       }
     ],
     "title": "Nuwave Brio 15.5Qt Air Fryer Rotisserie Oven, 50°-425°F Temp Controls",
-    "tracking_status": "active"
+    "tracking_status": "ended"
   },
   "daily|us|v1|840137505679|0": {
     "article_slug": "best-air-fryers-worth-buying-us-2026",
@@ -28155,7 +28255,7 @@
   },
   "daily|us|v1|940052322856|2561052876768": {
     "article_slug": "best-hair-dryers-worth-buying-us",
-    "last_attempt_date": "2026-11-26",
+    "last_attempt_date": "2027-01-02",
     "observations": [
       {
         "currency": "USD",
@@ -28168,6 +28268,12 @@
         "date": "2026-11-26",
         "price": 289.99,
         "ts": "2026-11-26T00:34:51.199307+00:00"
+      },
+      {
+        "currency": "USD",
+        "date": "2027-01-02",
+        "price": 199.99,
+        "ts": "2027-01-02T01:13:52.546197+00:00"
       }
     ],
     "title": "Dyson Supersonic r™ Origin Hair Dryer | Refurbished",

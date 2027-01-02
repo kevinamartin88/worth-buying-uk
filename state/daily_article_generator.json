@@ -25,10 +25,10 @@
     "weekend_priority": true
   },
   "us": {
-    "authority_cluster": "Kitchen & Small Appliances",
+    "authority_cluster": "Cleaning & Home Climate",
     "content_action": "refreshed",
-    "date": "2026-12-30",
-    "day": "Wednesday",
+    "date": "2027-01-02",
+    "day": "Saturday",
     "demand_score": null,
     "google_cached": false,
     "google_observed_at": null,
@@ -37,24 +37,16 @@
     "google_source": null,
     "live_ebay_picks": true,
     "monetisation_goal": "qualified-affiliate-click",
-    "pending_edition": {
-      "attempted_topics": [
-        "pressure-washers",
-        "cordless-drills"
-      ],
-      "date": "2027-01-02",
-      "reason": "No comparison with current products and attributed direct affiliate links; retry pending"
-    },
     "pick_count": 4,
     "selection_basis": "seasonal-commercial-fallback",
     "shopping_current": null,
     "shopping_momentum": null,
     "shopping_relative_to_anchor": null,
-    "slug": "best-food-processors-worth-buying-us",
-    "title": "4 Food Processors to Compare in the USA (2026): $32–$272",
-    "topic": "food-processors",
+    "slug": "best-cordless-vacuums-worth-buying-us-2026",
+    "title": "4 Cordless Vacuums to Compare in the USA (2027): $88–$247",
+    "topic": "cordless-vacuums",
     "trend_traffic": null,
-    "weekend_focus": null,
-    "weekend_priority": false
+    "weekend_focus": "saturday-home-diy",
+    "weekend_priority": true
   }
 }
