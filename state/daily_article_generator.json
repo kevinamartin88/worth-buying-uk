@@ -1,9 +1,9 @@
 {
   "uk": {
-    "authority_cluster": "Motoring",
+    "authority_cluster": "Cleaning & Home Climate",
     "content_action": "refreshed",
-    "date": "2026-12-30",
-    "day": "Wednesday",
+    "date": "2027-01-02",
+    "day": "Saturday",
     "demand_score": null,
     "google_cached": false,
     "google_observed_at": null,
@@ -17,12 +17,12 @@
     "shopping_current": null,
     "shopping_momentum": null,
     "shopping_relative_to_anchor": null,
-    "slug": "best-car-jump-starters-before-winter-uk-2026",
-    "title": "4 Car Jump Starters to Compare in the UK (2026): £39–£73",
-    "topic": "jump-starters",
+    "slug": "best-robot-vacuum-cleaners-worth-buying-uk-2026",
+    "title": "4 Robot Vacuum Cleaners to Compare in the UK (2027): £195–£255",
+    "topic": "robot-vacuums",
     "trend_traffic": null,
-    "weekend_focus": null,
-    "weekend_priority": false
+    "weekend_focus": "saturday-home-diy",
+    "weekend_priority": true
   },
   "us": {
     "authority_cluster": "Kitchen & Small Appliances",
@@ -37,6 +37,14 @@
     "google_source": null,
     "live_ebay_picks": true,
     "monetisation_goal": "qualified-affiliate-click",
+    "pending_edition": {
+      "attempted_topics": [
+        "pressure-washers",
+        "cordless-drills"
+      ],
+      "date": "2027-01-02",
+      "reason": "No comparison with current products and attributed direct affiliate links; retry pending"
+    },
     "pick_count": 4,
     "selection_basis": "seasonal-commercial-fallback",
     "shopping_current": null,
